@@ -19,6 +19,19 @@ Candidate gene panel (provisional): SETD5, CHD8, ARID1B, KMT2D, KDM6A, EHMT1, NS
 
 These are candidate sources, not verified usable inputs. Check the paper, accession, dataset identifiers, availability in a pinned Census release, licensing, data modality and metadata before analysis. If the atlas is unavailable, document the blocker and propose an equivalent public fetal dataset; do not silently substitute it.
 
+## Prespecified milestones
+
+### 001A — Technical feasibility
+Use a fixed seed (001) and sample round-robin across donor × tissue × cell type × age strata within one assay and suspension type. Restrict to primary, normal fetal observations. Record exclusions and repeated donors. Require complete donor, tissue, cell type, developmental age, assay and positive full-library counts for retained cells. For progression require verified SETD5 coverage and at least two tissues with a shared age band and cell type, each with ≥3 independent donors contributing ≥30 cells each in that stratum. These are provisional feasibility thresholds, not a power calculation. Report failures even if aggregation succeeds.
+
+### 001B — Expression landscape
+For a larger representative sample, compare like cell types within overlapping age bands and assays. Report age coverage and depth by donor. Do not separate tissue and age effects where confounded. Define breadth as the proportion of eligible tissue strata with median donor detection ≥10% (repeat at 5% and 20%). Report numerator and denominator. For ≥2 tissues report specificity tau = sum(1 − x/max(x))/(n − 1) using median donor pseudobulk CPM per tissue, undefined if all zero. Weight donors equally. Avoid population conclusions from 001A.
+
+### 001C — Comparative analysis
+In an independent, assay- and stage-matched reference, exclude panel genes and select up to ten protein-coding controls per target within 0.25 log2(CPM+1), five percentage points of detection and 20% of transcript length. Rank by scaled Euclidean distance with stable ID tie-breaks. Defer if fewer than five matches or reference metadata are insufficient. Compare breadth and tau descriptively.
+
+Uniform expression motivates testing differential sensitivity. Tissue enrichment motivates replication in matched populations. Stage restriction motivates a timing study. Weak detection requires depth and assay checks and independent validation before interpreting absence. None establishes a dosage mechanism.
+
 ## Cloud task for Codex
 
 Work on a new branch or the provided research branch, preserve existing repository conventions and the Literature Evidence Auditor. Use only public, appropriately licensed processed biological data; do not access or transfer individual clinical/genetic records. No GPU or local workstation. Do not merge to main.
