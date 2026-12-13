@@ -109,6 +109,10 @@ class SourceTests(unittest.TestCase):
             other = url[:-1] + "6"
             self.assertEqual(resolve("url:" + other, [other], PublicFixture())["identity"],
                              "unresolved")
+            version = url + "-2023-07-27T180000.000Z"
+            fetch.return_value = fetch.return_value.replace(url.encode(), version.encode())
+            self.assertEqual(resolve("url:" + version, [], PublicFixture())["identity"], "verified")
+            self.assertEqual(resolve("url:" + url, [], PublicFixture())["identity"], "unresolved")
             fetch.reset_mock()
             resolve("url:" + url + "?redirect", [], PublicFixture())
             fetch.assert_not_called()

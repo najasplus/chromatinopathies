@@ -196,7 +196,7 @@ def resolve(key, original, snapshot):
     kind, value = key.split(":", 1)
     clingen = kind == "url" and re.fullmatch(
         r"https://search\.clinicalgenome\.org/kb/gene-validity/CGGV%3Aassertion_"
-        r"[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}", value
+        r"[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}(?:-\d{4}-\d{2}-\d{2}T\d{6}\.\d{3}Z)?", value
     )
     if not clingen and kind not in {"doi", "pmid", "pmc", "geo"}:
         result["notes"].append("Identifier or source requires manual resolution")
