@@ -1,6 +1,6 @@
 # Experiment 001 — Developmental expression landscape of chromatinopathy genes
 
-Status: proposed; no data retrieved or biological results established.
+Status: 001A completed. Coverage insufficient for 001B. See [findings and reproduction commands](findings.md) and [source record](data_sources.md).
 Date: 2026-12-13
 Scope: cloud-only feasibility and small exploratory pilot.
 
