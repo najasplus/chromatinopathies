@@ -1,0 +1,609 @@
+donor,tissue,cell_type,stage,assay,suspension,cells,library,log_offset,gene,detected_fraction,mean_cp10k,count,cpm
+D01,heart,Schwann cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,331,5.802118375377063,SETD5,0.0,0.0,0,0.0
+D01,heart,Schwann cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,331,5.802118375377063,CHD8,0.0,0.0,0,0.0
+D01,heart,Schwann cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,331,5.802118375377063,ARID1B,0.0,0.0,0,0.0
+D01,heart,Schwann cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,331,5.802118375377063,KMT2D,0.0,0.0,0,0.0
+D01,heart,Schwann cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,331,5.802118375377063,KDM6A,0.0,0.0,0,0.0
+D01,heart,Schwann cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,331,5.802118375377063,EHMT1,0.0,0.0,0,0.0
+D01,heart,Schwann cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,331,5.802118375377063,NSD1,0.0,0.0,0,0.0
+D01,heart,Schwann cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,331,5.802118375377063,CREBBP,0.0,0.0,0,0.0
+D01,heart,cardiac muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,325,177899,12.088971252502658,SETD5,0.05846153846153846,0.9274806870991386,20,112.4233413341278
+D01,heart,cardiac muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,325,177899,12.088971252502658,CHD8,0.024615384615384615,0.4584217514738588,8,44.969336533651116
+D01,heart,cardiac muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,325,177899,12.088971252502658,ARID1B,0.15076923076923077,3.6859163388233886,62,348.51235813579615
+D01,heart,cardiac muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,325,177899,12.088971252502658,KMT2D,0.009230769230769232,0.35438844863700136,5,28.10583533353195
+D01,heart,cardiac muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,325,177899,12.088971252502658,KDM6A,0.052307692307692305,1.2295436581821453,19,106.8021742674214
+D01,heart,cardiac muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,325,177899,12.088971252502658,EHMT1,0.027692307692307693,0.6507234399006011,12,67.45400480047668
+D01,heart,cardiac muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,325,177899,12.088971252502658,NSD1,0.08307692307692308,1.890170660554302,31,174.25617906789807
+D01,heart,cardiac muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,325,177899,12.088971252502658,CREBBP,0.07076923076923076,1.7422900888542954,35,196.74084733472364
+D01,heart,endocardial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,28,16178,9.691407573577898,SETD5,0.10714285714285714,1.3309608019980035,3,185.43701322784028
+D01,heart,endocardial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,28,16178,9.691407573577898,CHD8,0.07142857142857142,1.043701333986041,3,185.43701322784028
+D01,heart,endocardial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,28,16178,9.691407573577898,ARID1B,0.10714285714285714,2.3332435998992316,5,309.06168871306716
+D01,heart,endocardial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,28,16178,9.691407573577898,KMT2D,0.03571428571428571,0.7200460829493087,1,61.81233774261342
+D01,heart,endocardial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,28,16178,9.691407573577898,KDM6A,0.07142857142857142,1.18234171615215,2,123.62467548522685
+D01,heart,endocardial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,28,16178,9.691407573577898,EHMT1,0.07142857142857142,1.763665254019253,2,123.62467548522685
+D01,heart,endocardial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,28,16178,9.691407573577898,NSD1,0.10714285714285714,1.1399983470517743,3,185.43701322784028
+D01,heart,endocardial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,28,16178,9.691407573577898,CREBBP,0.14285714285714285,2.3896222563222733,4,247.2493509704537
+D01,heart,endothelial cell of lymphatic vessel,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,332,5.805134968916488,SETD5,0.0,0.0,0,0.0
+D01,heart,endothelial cell of lymphatic vessel,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,332,5.805134968916488,CHD8,0.0,0.0,0,0.0
+D01,heart,endothelial cell of lymphatic vessel,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,332,5.805134968916488,ARID1B,0.0,0.0,0,0.0
+D01,heart,endothelial cell of lymphatic vessel,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,332,5.805134968916488,KMT2D,0.0,0.0,0,0.0
+D01,heart,endothelial cell of lymphatic vessel,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,332,5.805134968916488,KDM6A,0.0,0.0,0,0.0
+D01,heart,endothelial cell of lymphatic vessel,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,332,5.805134968916488,EHMT1,0.0,0.0,0,0.0
+D01,heart,endothelial cell of lymphatic vessel,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,332,5.805134968916488,NSD1,0.0,0.0,0,0.0
+D01,heart,endothelial cell of lymphatic vessel,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,332,5.805134968916488,CREBBP,1.0,30.120481927710845,1,3012.0481927710844
+D01,heart,endothelial cell of vascular tree,16th week post-fertilization stage,sci-RNA-seq3,nucleus,19,8132,9.003562174748238,SETD5,0.21052631578947367,4.563959782515475,4,491.88391539596654
+D01,heart,endothelial cell of vascular tree,16th week post-fertilization stage,sci-RNA-seq3,nucleus,19,8132,9.003562174748238,CHD8,0.0,0.0,0,0.0
+D01,heart,endothelial cell of vascular tree,16th week post-fertilization stage,sci-RNA-seq3,nucleus,19,8132,9.003562174748238,ARID1B,0.0,0.0,0,0.0
+D01,heart,endothelial cell of vascular tree,16th week post-fertilization stage,sci-RNA-seq3,nucleus,19,8132,9.003562174748238,KMT2D,0.0,0.0,0,0.0
+D01,heart,endothelial cell of vascular tree,16th week post-fertilization stage,sci-RNA-seq3,nucleus,19,8132,9.003562174748238,KDM6A,0.0,0.0,0,0.0
+D01,heart,endothelial cell of vascular tree,16th week post-fertilization stage,sci-RNA-seq3,nucleus,19,8132,9.003562174748238,EHMT1,0.0,0.0,0,0.0
+D01,heart,endothelial cell of vascular tree,16th week post-fertilization stage,sci-RNA-seq3,nucleus,19,8132,9.003562174748238,NSD1,0.10526315789473684,2.7697083618136253,2,245.94195769798327
+D01,heart,endothelial cell of vascular tree,16th week post-fertilization stage,sci-RNA-seq3,nucleus,19,8132,9.003562174748238,CREBBP,0.10526315789473684,3.9825282208203285,5,614.8548942449582
+D01,heart,epicardial adipocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,5,4300,8.366370301681654,SETD5,0.0,0.0,0,0.0
+D01,heart,epicardial adipocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,5,4300,8.366370301681654,CHD8,0.2,3.1397174254317113,2,465.1162790697674
+D01,heart,epicardial adipocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,5,4300,8.366370301681654,ARID1B,0.2,4.385964912280702,1,232.5581395348837
+D01,heart,epicardial adipocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,5,4300,8.366370301681654,KMT2D,0.0,0.0,0,0.0
+D01,heart,epicardial adipocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,5,4300,8.366370301681654,KDM6A,0.4,2.8535557602126462,2,465.1162790697674
+D01,heart,epicardial adipocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,5,4300,8.366370301681654,EHMT1,0.0,0.0,0,0.0
+D01,heart,epicardial adipocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,5,4300,8.366370301681654,NSD1,0.2,1.2836970474967908,1,232.5581395348837
+D01,heart,epicardial adipocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,5,4300,8.366370301681654,CREBBP,0.4,4.70465495096037,2,465.1162790697674
+D01,heart,innate lymphoid cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,3,954,6.860663671448287,SETD5,0.3333333333333333,13.175230566534914,1,1048.2180293501049
+D01,heart,innate lymphoid cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,3,954,6.860663671448287,CHD8,0.0,0.0,0,0.0
+D01,heart,innate lymphoid cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,3,954,6.860663671448287,ARID1B,0.0,0.0,0,0.0
+D01,heart,innate lymphoid cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,3,954,6.860663671448287,KMT2D,0.0,0.0,0,0.0
+D01,heart,innate lymphoid cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,3,954,6.860663671448287,KDM6A,0.0,0.0,0,0.0
+D01,heart,innate lymphoid cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,3,954,6.860663671448287,EHMT1,0.0,0.0,0,0.0
+D01,heart,innate lymphoid cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,3,954,6.860663671448287,NSD1,0.0,0.0,0,0.0
+D01,heart,innate lymphoid cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,3,954,6.860663671448287,CREBBP,0.0,0.0,0,0.0
+D01,heart,megakaryocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,4,2849,7.954723334497908,SETD5,0.0,0.0,0,0.0
+D01,heart,megakaryocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,4,2849,7.954723334497908,CHD8,0.25,3.508771929824561,2,702.000702000702
+D01,heart,megakaryocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,4,2849,7.954723334497908,ARID1B,0.25,1.7543859649122806,1,351.000351000351
+D01,heart,megakaryocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,4,2849,7.954723334497908,KMT2D,0.0,0.0,0,0.0
+D01,heart,megakaryocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,4,2849,7.954723334497908,KDM6A,0.0,0.0,0,0.0
+D01,heart,megakaryocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,4,2849,7.954723334497908,EHMT1,0.0,0.0,0,0.0
+D01,heart,megakaryocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,4,2849,7.954723334497908,NSD1,0.5,19.05542402719602,3,1053.001053001053
+D01,heart,megakaryocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,4,2849,7.954723334497908,CREBBP,0.0,0.0,0,0.0
+D01,heart,smooth muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,8,2690,7.897296472595885,SETD5,0.125,3.4626038781163433,1,371.74721189591077
+D01,heart,smooth muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,8,2690,7.897296472595885,CHD8,0.0,0.0,0,0.0
+D01,heart,smooth muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,8,2690,7.897296472595885,ARID1B,0.125,2.1043771043771042,1,371.74721189591077
+D01,heart,smooth muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,8,2690,7.897296472595885,KMT2D,0.0,0.0,0,0.0
+D01,heart,smooth muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,8,2690,7.897296472595885,KDM6A,0.0,0.0,0,0.0
+D01,heart,smooth muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,8,2690,7.897296472595885,EHMT1,0.0,0.0,0,0.0
+D01,heart,smooth muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,8,2690,7.897296472595885,NSD1,0.0,0.0,0,0.0
+D01,heart,smooth muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,8,2690,7.897296472595885,CREBBP,0.0,0.0,0,0.0
+D01,heart,stromal cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,49,20252,9.9160088330898,SETD5,0.10204081632653061,2.8726340122157183,5,246.8891961287774
+D01,heart,stromal cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,49,20252,9.9160088330898,CHD8,0.04081632653061224,0.7155114109985183,2,98.75567845151096
+D01,heart,stromal cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,49,20252,9.9160088330898,ARID1B,0.10204081632653061,2.3848844587586915,5,246.8891961287774
+D01,heart,stromal cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,49,20252,9.9160088330898,KMT2D,0.0,0.0,0,0.0
+D01,heart,stromal cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,49,20252,9.9160088330898,KDM6A,0.061224489795918366,1.9721110930370485,4,197.51135690302192
+D01,heart,stromal cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,49,20252,9.9160088330898,EHMT1,0.08163265306122448,3.444966390895235,6,296.2670353545329
+D01,heart,stromal cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,49,20252,9.9160088330898,NSD1,0.04081632653061224,0.9379608150033647,3,148.13351767726644
+D01,heart,stromal cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,49,20252,9.9160088330898,CREBBP,0.02040816326530612,0.43146222548215907,1,49.37783922575548
+D01,heart,ventricular cardiac muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1478,7.298445101508147,SETD5,0.0,0.0,0,0.0
+D01,heart,ventricular cardiac muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1478,7.298445101508147,CHD8,0.0,0.0,0,0.0
+D01,heart,ventricular cardiac muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1478,7.298445101508147,ARID1B,0.0,0.0,0,0.0
+D01,heart,ventricular cardiac muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1478,7.298445101508147,KMT2D,0.0,0.0,0,0.0
+D01,heart,ventricular cardiac muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1478,7.298445101508147,KDM6A,0.0,0.0,0,0.0
+D01,heart,ventricular cardiac muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1478,7.298445101508147,EHMT1,0.0,0.0,0,0.0
+D01,heart,ventricular cardiac muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1478,7.298445101508147,NSD1,0.0,0.0,0,0.0
+D01,heart,ventricular cardiac muscle cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1478,7.298445101508147,CREBBP,1.0,6.7658998646820026,1,676.5899864682003
+D01,heart,visceromotor neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,310,5.736572297479192,SETD5,0.0,0.0,0,0.0
+D01,heart,visceromotor neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,310,5.736572297479192,CHD8,0.0,0.0,0,0.0
+D01,heart,visceromotor neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,310,5.736572297479192,ARID1B,0.0,0.0,0,0.0
+D01,heart,visceromotor neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,310,5.736572297479192,KMT2D,0.0,0.0,0,0.0
+D01,heart,visceromotor neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,310,5.736572297479192,KDM6A,0.0,0.0,0,0.0
+D01,heart,visceromotor neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,310,5.736572297479192,EHMT1,0.0,0.0,0,0.0
+D01,heart,visceromotor neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,310,5.736572297479192,NSD1,0.0,0.0,0,0.0
+D01,heart,visceromotor neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,310,5.736572297479192,CREBBP,0.0,0.0,0,0.0
+D02,telencephalon,GABAergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,222,340180,12.737230168268082,SETD5,0.1981981981981982,1.9713876282882274,77,226.35075548239166
+D02,telencephalon,GABAergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,222,340180,12.737230168268082,CHD8,0.07657657657657657,0.5962471793323496,22,64.67164442354049
+D02,telencephalon,GABAergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,222,340180,12.737230168268082,ARID1B,0.4189189189189189,7.366241826116847,229,673.1730260450349
+D02,telencephalon,GABAergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,222,340180,12.737230168268082,KMT2D,0.02702702702702703,0.1950906656079076,7,20.577341407490152
+D02,telencephalon,GABAergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,222,340180,12.737230168268082,KDM6A,0.13963963963963963,1.0573619547172304,46,135.222529249221
+D02,telencephalon,GABAergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,222,340180,12.737230168268082,EHMT1,0.1981981981981982,2.28776985522092,78,229.2903756834617
+D02,telencephalon,GABAergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,222,340180,12.737230168268082,NSD1,0.16666666666666666,1.6163035588047496,66,194.01493327062144
+D02,telencephalon,GABAergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,222,340180,12.737230168268082,CREBBP,0.23423423423423423,2.899488673015757,75,220.47151508025163
+D02,telencephalon,astrocyte,15th week post-fertilization stage,sci-RNA-seq3,nucleus,33,32868,10.400254819051078,SETD5,0.42424242424242425,4.715203603160897,15,456.37093829864915
+D02,telencephalon,astrocyte,15th week post-fertilization stage,sci-RNA-seq3,nucleus,33,32868,10.400254819051078,CHD8,0.12121212121212122,1.292999161834335,4,121.69891687963977
+D02,telencephalon,astrocyte,15th week post-fertilization stage,sci-RNA-seq3,nucleus,33,32868,10.400254819051078,ARID1B,0.48484848484848486,9.056158783136324,22,669.3440428380187
+D02,telencephalon,astrocyte,15th week post-fertilization stage,sci-RNA-seq3,nucleus,33,32868,10.400254819051078,KMT2D,0.0,0.0,0,0.0
+D02,telencephalon,astrocyte,15th week post-fertilization stage,sci-RNA-seq3,nucleus,33,32868,10.400254819051078,KDM6A,0.09090909090909091,0.6498711209709416,3,91.27418765972983
+D02,telencephalon,astrocyte,15th week post-fertilization stage,sci-RNA-seq3,nucleus,33,32868,10.400254819051078,EHMT1,0.21212121212121213,2.5281841825999076,7,212.9731045393696
+D02,telencephalon,astrocyte,15th week post-fertilization stage,sci-RNA-seq3,nucleus,33,32868,10.400254819051078,NSD1,0.21212121212121213,2.3803657591307896,9,273.8225629791895
+D02,telencephalon,astrocyte,15th week post-fertilization stage,sci-RNA-seq3,nucleus,33,32868,10.400254819051078,CREBBP,0.2727272727272727,2.5991237346528004,10,304.24729219909943
+D02,telencephalon,endothelial cell of vascular tree,15th week post-fertilization stage,sci-RNA-seq3,nucleus,5,7147,8.874447967219979,SETD5,0.2,2.9761904761904763,2,279.8376941374003
+D02,telencephalon,endothelial cell of vascular tree,15th week post-fertilization stage,sci-RNA-seq3,nucleus,5,7147,8.874447967219979,CHD8,0.4,2.264794267221452,2,279.8376941374003
+D02,telencephalon,endothelial cell of vascular tree,15th week post-fertilization stage,sci-RNA-seq3,nucleus,5,7147,8.874447967219979,ARID1B,0.4,3.0504040462763795,3,419.75654120610045
+D02,telencephalon,endothelial cell of vascular tree,15th week post-fertilization stage,sci-RNA-seq3,nucleus,5,7147,8.874447967219979,KMT2D,0.0,0.0,0,0.0
+D02,telencephalon,endothelial cell of vascular tree,15th week post-fertilization stage,sci-RNA-seq3,nucleus,5,7147,8.874447967219979,KDM6A,0.2,1.4970059880239521,1,139.91884706870016
+D02,telencephalon,endothelial cell of vascular tree,15th week post-fertilization stage,sci-RNA-seq3,nucleus,5,7147,8.874447967219979,EHMT1,0.0,0.0,0,0.0
+D02,telencephalon,endothelial cell of vascular tree,15th week post-fertilization stage,sci-RNA-seq3,nucleus,5,7147,8.874447967219979,NSD1,0.2,1.5533980582524272,2,279.8376941374003
+D02,telencephalon,endothelial cell of vascular tree,15th week post-fertilization stage,sci-RNA-seq3,nucleus,5,7147,8.874447967219979,CREBBP,0.6,5.2588062432693565,4,559.6753882748006
+D02,telencephalon,glutamatergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,769,870623,13.676964326313282,SETD5,0.2093628088426528,2.273872521778593,200,229.7205564291318
+D02,telencephalon,glutamatergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,769,870623,13.676964326313282,CHD8,0.0754226267880364,0.99091457600501,71,81.55079753234179
+D02,telencephalon,glutamatergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,769,870623,13.676964326313282,ARID1B,0.3784135240572172,5.213340202077239,466,535.2488964798771
+D02,telencephalon,glutamatergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,769,870623,13.676964326313282,KMT2D,0.02990897269180754,0.2688358989935794,24,27.566466771495815
+D02,telencephalon,glutamatergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,769,870623,13.676964326313282,KDM6A,0.09232769830949285,1.0016933076200938,84,96.48263370023535
+D02,telencephalon,glutamatergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,769,870623,13.676964326313282,EHMT1,0.20156046814044212,2.195253857002513,193,221.68033695411216
+D02,telencephalon,glutamatergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,769,870623,13.676964326313282,NSD1,0.16124837451235371,1.8846553819612804,149,171.14181453970318
+D02,telencephalon,glutamatergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,769,870623,13.676964326313282,CREBBP,0.19895968790637192,2.440046674247544,198,227.42335086484047
+D02,telencephalon,microglial cell,15th week post-fertilization stage,sci-RNA-seq3,nucleus,3,2131,7.664346632098617,SETD5,0.0,0.0,0,0.0
+D02,telencephalon,microglial cell,15th week post-fertilization stage,sci-RNA-seq3,nucleus,3,2131,7.664346632098617,CHD8,0.0,0.0,0,0.0
+D02,telencephalon,microglial cell,15th week post-fertilization stage,sci-RNA-seq3,nucleus,3,2131,7.664346632098617,ARID1B,0.0,0.0,0,0.0
+D02,telencephalon,microglial cell,15th week post-fertilization stage,sci-RNA-seq3,nucleus,3,2131,7.664346632098617,KMT2D,0.0,0.0,0,0.0
+D02,telencephalon,microglial cell,15th week post-fertilization stage,sci-RNA-seq3,nucleus,3,2131,7.664346632098617,KDM6A,0.0,0.0,0,0.0
+D02,telencephalon,microglial cell,15th week post-fertilization stage,sci-RNA-seq3,nucleus,3,2131,7.664346632098617,EHMT1,0.0,0.0,0,0.0
+D02,telencephalon,microglial cell,15th week post-fertilization stage,sci-RNA-seq3,nucleus,3,2131,7.664346632098617,NSD1,0.0,0.0,0,0.0
+D02,telencephalon,microglial cell,15th week post-fertilization stage,sci-RNA-seq3,nucleus,3,2131,7.664346632098617,CREBBP,0.3333333333333333,2.4600246002460024,1,469.2632566870014
+D02,telencephalon,neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,30,75917,11.23739591722382,SETD5,0.3333333333333333,1.8909484874021623,13,171.23964329465073
+D02,telencephalon,neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,30,75917,11.23739591722382,CHD8,0.2,1.1385545733353912,7,92.2059617740427
+D02,telencephalon,neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,30,75917,11.23739591722382,ARID1B,0.7333333333333333,7.299558699727021,48,632.2694521648642
+D02,telencephalon,neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,30,75917,11.23739591722382,KMT2D,0.06666666666666667,0.23584912844722783,2,26.344560506869342
+D02,telencephalon,neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,30,75917,11.23739591722382,KDM6A,0.3333333333333333,1.9683528506148755,11,144.8950827877814
+D02,telencephalon,neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,30,75917,11.23739591722382,EHMT1,0.26666666666666666,1.765179452276322,10,131.72280253434673
+D02,telencephalon,neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,30,75917,11.23739591722382,NSD1,0.23333333333333334,1.359622156069547,11,144.8950827877814
+D02,telencephalon,neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,30,75917,11.23739591722382,CREBBP,0.3,1.6477257130704541,15,197.5842038015201
+D02,telencephalon,oligodendrocyte,15th week post-fertilization stage,sci-RNA-seq3,nucleus,12,10903,9.296793259706382,SETD5,0.4166666666666667,6.756490149834654,6,550.3072548839768
+D02,telencephalon,oligodendrocyte,15th week post-fertilization stage,sci-RNA-seq3,nucleus,12,10903,9.296793259706382,CHD8,0.0,0.0,0,0.0
+D02,telencephalon,oligodendrocyte,15th week post-fertilization stage,sci-RNA-seq3,nucleus,12,10903,9.296793259706382,ARID1B,0.3333333333333333,2.368660758814016,4,366.8715032559846
+D02,telencephalon,oligodendrocyte,15th week post-fertilization stage,sci-RNA-seq3,nucleus,12,10903,9.296793259706382,KMT2D,0.0,0.0,0,0.0
+D02,telencephalon,oligodendrocyte,15th week post-fertilization stage,sci-RNA-seq3,nucleus,12,10903,9.296793259706382,KDM6A,0.0,0.0,0,0.0
+D02,telencephalon,oligodendrocyte,15th week post-fertilization stage,sci-RNA-seq3,nucleus,12,10903,9.296793259706382,EHMT1,0.08333333333333333,1.8518518518518519,1,91.71787581399614
+D02,telencephalon,oligodendrocyte,15th week post-fertilization stage,sci-RNA-seq3,nucleus,12,10903,9.296793259706382,NSD1,0.08333333333333333,0.9545628102329133,1,91.71787581399614
+D02,telencephalon,oligodendrocyte,15th week post-fertilization stage,sci-RNA-seq3,nucleus,12,10903,9.296793259706382,CREBBP,0.0,0.0,0,0.0
+D03,heart,Schwann cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,321,5.771441123130016,SETD5,0.0,0.0,0,0.0
+D03,heart,Schwann cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,321,5.771441123130016,CHD8,0.0,0.0,0,0.0
+D03,heart,Schwann cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,321,5.771441123130016,ARID1B,0.0,0.0,0,0.0
+D03,heart,Schwann cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,321,5.771441123130016,KMT2D,0.0,0.0,0,0.0
+D03,heart,Schwann cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,321,5.771441123130016,KDM6A,0.0,0.0,0,0.0
+D03,heart,Schwann cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,321,5.771441123130016,EHMT1,0.0,0.0,0,0.0
+D03,heart,Schwann cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,321,5.771441123130016,NSD1,0.0,0.0,0,0.0
+D03,heart,Schwann cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,321,5.771441123130016,CREBBP,0.0,0.0,0,0.0
+D03,heart,cardiac muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,294,161428,11.991814501803937,SETD5,0.07482993197278912,2.037655446844368,26,161.06251703545854
+D03,heart,cardiac muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,294,161428,11.991814501803937,CHD8,0.030612244897959183,0.6708443242301151,11,68.1418341303863
+D03,heart,cardiac muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,294,161428,11.991814501803937,ARID1B,0.12244897959183673,3.0917758316366806,44,272.5673365215452
+D03,heart,cardiac muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,294,161428,11.991814501803937,KMT2D,0.017006802721088437,0.3411117574163132,5,30.97356096835741
+D03,heart,cardiac muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,294,161428,11.991814501803937,KDM6A,0.027210884353741496,0.5751479377258093,8,49.55769754937186
+D03,heart,cardiac muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,294,161428,11.991814501803937,EHMT1,0.030612244897959183,0.5905708337425181,9,55.75240974304334
+D03,heart,cardiac muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,294,161428,11.991814501803937,NSD1,0.0782312925170068,1.5682386359654354,26,161.06251703545854
+D03,heart,cardiac muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,294,161428,11.991814501803937,CREBBP,0.07482993197278912,1.4988314512579273,27,167.25722922913002
+D03,heart,dermis microvascular lymphatic vessel endothelial cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,5,2351,7.762596048540069,SETD5,0.2,3.7453183520599254,1,425.3509145044662
+D03,heart,dermis microvascular lymphatic vessel endothelial cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,5,2351,7.762596048540069,CHD8,0.2,8.830022075055187,2,850.7018290089324
+D03,heart,dermis microvascular lymphatic vessel endothelial cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,5,2351,7.762596048540069,ARID1B,0.4,13.015694348467255,3,1276.0527435133986
+D03,heart,dermis microvascular lymphatic vessel endothelial cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,5,2351,7.762596048540069,KMT2D,0.0,0.0,0,0.0
+D03,heart,dermis microvascular lymphatic vessel endothelial cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,5,2351,7.762596048540069,KDM6A,0.2,3.7453183520599254,1,425.3509145044662
+D03,heart,dermis microvascular lymphatic vessel endothelial cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,5,2351,7.762596048540069,EHMT1,0.2,10.230179028132993,2,850.7018290089324
+D03,heart,dermis microvascular lymphatic vessel endothelial cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,5,2351,7.762596048540069,NSD1,0.0,0.0,0,0.0
+D03,heart,dermis microvascular lymphatic vessel endothelial cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,5,2351,7.762596048540069,CREBBP,0.0,0.0,0,0.0
+D03,heart,endocardial cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,41,22516,10.021981446583917,SETD5,0.0975609756097561,1.6004898793553701,4,177.65144785930005
+D03,heart,endocardial cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,41,22516,10.021981446583917,CHD8,0.024390243902439025,0.20410245943463617,1,44.41286196482501
+D03,heart,endocardial cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,41,22516,10.021981446583917,ARID1B,0.04878048780487805,0.5873409308134614,2,88.82572392965002
+D03,heart,endocardial cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,41,22516,10.021981446583917,KMT2D,0.0,0.0,0,0.0
+D03,heart,endocardial cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,41,22516,10.021981446583917,KDM6A,0.024390243902439025,1.0423181154888472,1,44.41286196482501
+D03,heart,endocardial cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,41,22516,10.021981446583917,EHMT1,0.07317073170731707,1.5125105642692847,4,177.65144785930005
+D03,heart,endocardial cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,41,22516,10.021981446583917,NSD1,0.04878048780487805,1.266509385146654,2,88.82572392965002
+D03,heart,endocardial cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,41,22516,10.021981446583917,CREBBP,0.04878048780487805,2.273583250021198,3,133.23858589447505
+D03,heart,endothelial cell of lymphatic vessel,17th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6266,8.742893471512136,SETD5,0.5714285714285714,6.992722095340637,4,638.3657835939994
+D03,heart,endothelial cell of lymphatic vessel,17th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6266,8.742893471512136,CHD8,0.14285714285714285,3.6630036630036633,2,319.1828917969997
+D03,heart,endothelial cell of lymphatic vessel,17th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6266,8.742893471512136,ARID1B,0.2857142857142857,3.1287132373180833,3,478.7743376954995
+D03,heart,endothelial cell of lymphatic vessel,17th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6266,8.742893471512136,KMT2D,0.0,0.0,0,0.0
+D03,heart,endothelial cell of lymphatic vessel,17th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6266,8.742893471512136,KDM6A,0.14285714285714285,0.9764671418806757,1,159.59144589849984
+D03,heart,endothelial cell of lymphatic vessel,17th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6266,8.742893471512136,EHMT1,0.14285714285714285,1.9047619047619049,2,319.1828917969997
+D03,heart,endothelial cell of lymphatic vessel,17th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6266,8.742893471512136,NSD1,0.2857142857142857,9.115646258503402,3,478.7743376954995
+D03,heart,endothelial cell of lymphatic vessel,17th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6266,8.742893471512136,CREBBP,0.2857142857142857,3.909878699522213,2,319.1828917969997
+D03,heart,endothelial cell of vascular tree,17th week post-fertilization stage,sci-RNA-seq3,nucleus,24,9732,9.183174703903413,SETD5,0.16666666666666666,5.440511540285683,5,513.7690094533498
+D03,heart,endothelial cell of vascular tree,17th week post-fertilization stage,sci-RNA-seq3,nucleus,24,9732,9.183174703903413,CHD8,0.08333333333333333,1.236884460568671,2,205.5076037813399
+D03,heart,endothelial cell of vascular tree,17th week post-fertilization stage,sci-RNA-seq3,nucleus,24,9732,9.183174703903413,ARID1B,0.16666666666666666,5.286174984156514,5,513.7690094533498
+D03,heart,endothelial cell of vascular tree,17th week post-fertilization stage,sci-RNA-seq3,nucleus,24,9732,9.183174703903413,KMT2D,0.0,0.0,0,0.0
+D03,heart,endothelial cell of vascular tree,17th week post-fertilization stage,sci-RNA-seq3,nucleus,24,9732,9.183174703903413,KDM6A,0.0,0.0,0,0.0
+D03,heart,endothelial cell of vascular tree,17th week post-fertilization stage,sci-RNA-seq3,nucleus,24,9732,9.183174703903413,EHMT1,0.041666666666666664,0.6645401382243488,1,102.75380189066995
+D03,heart,endothelial cell of vascular tree,17th week post-fertilization stage,sci-RNA-seq3,nucleus,24,9732,9.183174703903413,NSD1,0.125,3.23884213839735,3,308.26140567200986
+D03,heart,endothelial cell of vascular tree,17th week post-fertilization stage,sci-RNA-seq3,nucleus,24,9732,9.183174703903413,CREBBP,0.0,0.0,0,0.0
+D03,heart,epicardial adipocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,4678,8.450625947144124,SETD5,0.0,0.0,0,0.0
+D03,heart,epicardial adipocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,4678,8.450625947144124,CHD8,0.0,0.0,0,0.0
+D03,heart,epicardial adipocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,4678,8.450625947144124,ARID1B,0.1111111111111111,2.9949086552860136,1,213.76656690893543
+D03,heart,epicardial adipocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,4678,8.450625947144124,KMT2D,0.0,0.0,0,0.0
+D03,heart,epicardial adipocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,4678,8.450625947144124,KDM6A,0.0,0.0,0,0.0
+D03,heart,epicardial adipocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,4678,8.450625947144124,EHMT1,0.0,0.0,0,0.0
+D03,heart,epicardial adipocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,4678,8.450625947144124,NSD1,0.0,0.0,0,0.0
+D03,heart,epicardial adipocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,4678,8.450625947144124,CREBBP,0.0,0.0,0,0.0
+D03,heart,innate lymphoid cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,26,9191,9.12598002335811,SETD5,0.038461538461538464,1.1584800741427248,1,108.80208900010881
+D03,heart,innate lymphoid cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,26,9191,9.12598002335811,CHD8,0.0,0.0,0,0.0
+D03,heart,innate lymphoid cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,26,9191,9.12598002335811,ARID1B,0.2692307692307692,9.085589490400848,9,979.2188010009792
+D03,heart,innate lymphoid cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,26,9191,9.12598002335811,KMT2D,0.0,0.0,0,0.0
+D03,heart,innate lymphoid cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,26,9191,9.12598002335811,KDM6A,0.0,0.0,0,0.0
+D03,heart,innate lymphoid cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,26,9191,9.12598002335811,EHMT1,0.038461538461538464,1.4679976512037582,1,108.80208900010881
+D03,heart,innate lymphoid cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,26,9191,9.12598002335811,NSD1,0.07692307692307693,2.154858937546801,2,217.60417800021762
+D03,heart,innate lymphoid cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,26,9191,9.12598002335811,CREBBP,0.0,0.0,0,0.0
+D03,heart,megakaryocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,2,1354,7.21081845347222,SETD5,0.0,0.0,0,0.0
+D03,heart,megakaryocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,2,1354,7.21081845347222,CHD8,0.0,0.0,0,0.0
+D03,heart,megakaryocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,2,1354,7.21081845347222,ARID1B,0.0,0.0,0,0.0
+D03,heart,megakaryocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,2,1354,7.21081845347222,KMT2D,0.0,0.0,0,0.0
+D03,heart,megakaryocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,2,1354,7.21081845347222,KDM6A,0.0,0.0,0,0.0
+D03,heart,megakaryocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,2,1354,7.21081845347222,EHMT1,0.0,0.0,0,0.0
+D03,heart,megakaryocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,2,1354,7.21081845347222,NSD1,0.0,0.0,0,0.0
+D03,heart,megakaryocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,2,1354,7.21081845347222,CREBBP,0.0,0.0,0,0.0
+D03,heart,myeloid cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,3235,8.081784206935001,SETD5,0.0,0.0,0,0.0
+D03,heart,myeloid cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,3235,8.081784206935001,CHD8,0.1111111111111111,3.397893306150187,1,309.1190108191654
+D03,heart,myeloid cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,3235,8.081784206935001,ARID1B,0.3333333333333333,15.10396153189795,4,1236.4760432766616
+D03,heart,myeloid cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,3235,8.081784206935001,KMT2D,0.0,0.0,0,0.0
+D03,heart,myeloid cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,3235,8.081784206935001,KDM6A,0.1111111111111111,4.07000407000407,1,309.1190108191654
+D03,heart,myeloid cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,3235,8.081784206935001,EHMT1,0.0,0.0,0,0.0
+D03,heart,myeloid cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,3235,8.081784206935001,NSD1,0.1111111111111111,4.281738385784629,2,618.2380216383308
+D03,heart,myeloid cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,3235,8.081784206935001,CREBBP,0.0,0.0,0,0.0
+D03,heart,regular atrial cardiac myocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,2,862,6.759255270663693,SETD5,0.0,0.0,0,0.0
+D03,heart,regular atrial cardiac myocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,2,862,6.759255270663693,CHD8,0.0,0.0,0,0.0
+D03,heart,regular atrial cardiac myocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,2,862,6.759255270663693,ARID1B,0.0,0.0,0,0.0
+D03,heart,regular atrial cardiac myocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,2,862,6.759255270663693,KMT2D,0.0,0.0,0,0.0
+D03,heart,regular atrial cardiac myocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,2,862,6.759255270663693,KDM6A,0.5,8.250825082508252,1,1160.092807424594
+D03,heart,regular atrial cardiac myocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,2,862,6.759255270663693,EHMT1,0.0,0.0,0,0.0
+D03,heart,regular atrial cardiac myocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,2,862,6.759255270663693,NSD1,0.5,19.53125,1,1160.092807424594
+D03,heart,regular atrial cardiac myocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,2,862,6.759255270663693,CREBBP,0.5,39.0625,2,2320.185614849188
+D03,heart,smooth muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,2713,7.905810312658931,SETD5,0.0,0.0,0,0.0
+D03,heart,smooth muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,2713,7.905810312658931,CHD8,0.1111111111111111,2.620545073375262,1,368.59565057132323
+D03,heart,smooth muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,2713,7.905810312658931,ARID1B,0.0,0.0,0,0.0
+D03,heart,smooth muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,2713,7.905810312658931,KMT2D,0.0,0.0,0,0.0
+D03,heart,smooth muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,2713,7.905810312658931,KDM6A,0.0,0.0,0,0.0
+D03,heart,smooth muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,2713,7.905810312658931,EHMT1,0.0,0.0,0,0.0
+D03,heart,smooth muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,2713,7.905810312658931,NSD1,0.0,0.0,0,0.0
+D03,heart,smooth muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,9,2713,7.905810312658931,CREBBP,0.0,0.0,0,0.0
+D03,heart,stromal cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,120,58709,10.980348316039725,SETD5,0.10833333333333334,2.424381424194718,14,238.4642899725766
+D03,heart,stromal cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,120,58709,10.980348316039725,CHD8,0.025,0.4800318111717459,3,51.09949070840927
+D03,heart,stromal cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,120,58709,10.980348316039725,ARID1B,0.10833333333333334,2.1793776113485546,17,289.5637806809859
+D03,heart,stromal cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,120,58709,10.980348316039725,KMT2D,0.008333333333333333,0.17768301350390903,1,17.033163569469757
+D03,heart,stromal cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,120,58709,10.980348316039725,KDM6A,0.008333333333333333,0.5192107995846313,2,34.06632713893951
+D03,heart,stromal cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,120,58709,10.980348316039725,EHMT1,0.05,1.1758716837663665,8,136.26530855575805
+D03,heart,stromal cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,120,58709,10.980348316039725,NSD1,0.06666666666666667,1.3963100686945529,8,136.26530855575805
+D03,heart,stromal cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,120,58709,10.980348316039725,CREBBP,0.10833333333333334,3.4413016432332233,17,289.5637806809859
+D03,heart,ventricular cardiac muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,5,2197,7.69484807238461,SETD5,0.0,0.0,0,0.0
+D03,heart,ventricular cardiac muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,5,2197,7.69484807238461,CHD8,0.0,0.0,0,0.0
+D03,heart,ventricular cardiac muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,5,2197,7.69484807238461,ARID1B,0.6,17.778954802259886,3,1365.4984069185252
+D03,heart,ventricular cardiac muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,5,2197,7.69484807238461,KMT2D,0.0,0.0,0,0.0
+D03,heart,ventricular cardiac muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,5,2197,7.69484807238461,KDM6A,0.0,0.0,0,0.0
+D03,heart,ventricular cardiac muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,5,2197,7.69484807238461,EHMT1,0.0,0.0,0,0.0
+D03,heart,ventricular cardiac muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,5,2197,7.69484807238461,NSD1,0.0,0.0,0,0.0
+D03,heart,ventricular cardiac muscle cell,17th week post-fertilization stage,sci-RNA-seq3,nucleus,5,2197,7.69484807238461,CREBBP,0.0,0.0,0,0.0
+D03,heart,visceromotor neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1160,7.05617528410041,SETD5,1.0,8.620689655172415,1,862.0689655172414
+D03,heart,visceromotor neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1160,7.05617528410041,CHD8,1.0,8.620689655172415,1,862.0689655172414
+D03,heart,visceromotor neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1160,7.05617528410041,ARID1B,1.0,8.620689655172415,1,862.0689655172414
+D03,heart,visceromotor neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1160,7.05617528410041,KMT2D,0.0,0.0,0,0.0
+D03,heart,visceromotor neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1160,7.05617528410041,KDM6A,0.0,0.0,0,0.0
+D03,heart,visceromotor neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1160,7.05617528410041,EHMT1,0.0,0.0,0,0.0
+D03,heart,visceromotor neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1160,7.05617528410041,NSD1,0.0,0.0,0,0.0
+D03,heart,visceromotor neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1160,7.05617528410041,CREBBP,0.0,0.0,0,0.0
+D03,telencephalon,GABAergic neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,40,55956,10.932320946596322,SETD5,0.3,3.392556668988216,20,357.423690042176
+D03,telencephalon,GABAergic neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,40,55956,10.932320946596322,CHD8,0.075,0.626835803077223,6,107.2271070126528
+D03,telencephalon,GABAergic neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,40,55956,10.932320946596322,ARID1B,0.55,9.564149668936583,55,982.915147615984
+D03,telencephalon,GABAergic neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,40,55956,10.932320946596322,KMT2D,0.05,0.4789842978303076,2,35.7423690042176
+D03,telencephalon,GABAergic neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,40,55956,10.932320946596322,KDM6A,0.05,0.55065715606631,2,35.7423690042176
+D03,telencephalon,GABAergic neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,40,55956,10.932320946596322,EHMT1,0.25,3.5728135428654326,12,214.4542140253056
+D03,telencephalon,GABAergic neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,40,55956,10.932320946596322,NSD1,0.25,2.6730469165429573,13,232.3253985274144
+D03,telencephalon,GABAergic neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,40,55956,10.932320946596322,CREBBP,0.2,0.8468772560777088,10,178.711845021088
+D03,telencephalon,astrocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6171,8.727616178321068,SETD5,0.2857142857142857,4.803939230168738,2,324.09658078107276
+D03,telencephalon,astrocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6171,8.727616178321068,CHD8,0.14285714285714285,0.9007386056566384,1,162.04829039053638
+D03,telencephalon,astrocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6171,8.727616178321068,ARID1B,0.2857142857142857,4.7798374299016775,2,324.09658078107276
+D03,telencephalon,astrocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6171,8.727616178321068,KMT2D,0.0,0.0,0,0.0
+D03,telencephalon,astrocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6171,8.727616178321068,KDM6A,0.14285714285714285,0.9007386056566384,1,162.04829039053638
+D03,telencephalon,astrocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6171,8.727616178321068,EHMT1,0.0,0.0,0,0.0
+D03,telencephalon,astrocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6171,8.727616178321068,NSD1,0.0,0.0,0,0.0
+D03,telencephalon,astrocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6171,8.727616178321068,CREBBP,0.0,0.0,0,0.0
+D03,telencephalon,endothelial cell of vascular tree,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1414,7.254177846456518,SETD5,0.0,0.0,0,0.0
+D03,telencephalon,endothelial cell of vascular tree,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1414,7.254177846456518,CHD8,0.0,0.0,0,0.0
+D03,telencephalon,endothelial cell of vascular tree,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1414,7.254177846456518,ARID1B,0.0,0.0,0,0.0
+D03,telencephalon,endothelial cell of vascular tree,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1414,7.254177846456518,KMT2D,0.0,0.0,0,0.0
+D03,telencephalon,endothelial cell of vascular tree,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1414,7.254177846456518,KDM6A,1.0,7.072135785007072,1,707.2135785007072
+D03,telencephalon,endothelial cell of vascular tree,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1414,7.254177846456518,EHMT1,0.0,0.0,0,0.0
+D03,telencephalon,endothelial cell of vascular tree,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1414,7.254177846456518,NSD1,0.0,0.0,0,0.0
+D03,telencephalon,endothelial cell of vascular tree,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,1414,7.254177846456518,CREBBP,0.0,0.0,0,0.0
+D03,telencephalon,glutamatergic neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,117,150274,11.92021557341841,SETD5,0.19658119658119658,1.786750367528012,29,192.98082169902978
+D03,telencephalon,glutamatergic neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,117,150274,11.92021557341841,CHD8,0.1111111111111111,1.2401095989144653,17,113.12668858218987
+D03,telencephalon,glutamatergic neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,117,150274,11.92021557341841,ARID1B,0.49572649572649574,6.407272915599134,87,578.9424650970893
+D03,telencephalon,glutamatergic neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,117,150274,11.92021557341841,KMT2D,0.008547008547008548,0.02325716611430897,1,6.654511093069992
+D03,telencephalon,glutamatergic neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,117,150274,11.92021557341841,KDM6A,0.09401709401709402,1.0625997620872858,13,86.5086442099099
+D03,telencephalon,glutamatergic neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,117,150274,11.92021557341841,EHMT1,0.19658119658119658,1.8841046604139324,26,173.0172884198198
+D03,telencephalon,glutamatergic neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,117,150274,11.92021557341841,NSD1,0.18803418803418803,1.961970020356397,28,186.32631060595978
+D03,telencephalon,glutamatergic neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,117,150274,11.92021557341841,CREBBP,0.17094017094017094,1.8702476526254423,22,146.39924404753984
+D03,telencephalon,neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,4,11750,9.371608519572305,SETD5,0.25,0.7067137809187279,2,170.2127659574468
+D03,telencephalon,neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,4,11750,9.371608519572305,CHD8,0.5,4.451717546197068,2,170.2127659574468
+D03,telencephalon,neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,4,11750,9.371608519572305,ARID1B,0.5,4.298981986410144,9,765.9574468085107
+D03,telencephalon,neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,4,11750,9.371608519572305,KMT2D,0.0,0.0,0,0.0
+D03,telencephalon,neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,4,11750,9.371608519572305,KDM6A,0.0,0.0,0,0.0
+D03,telencephalon,neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,4,11750,9.371608519572305,EHMT1,0.5,1.6194556575160264,3,255.31914893617022
+D03,telencephalon,neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,4,11750,9.371608519572305,NSD1,0.0,0.0,0,0.0
+D03,telencephalon,neuron,17th week post-fertilization stage,sci-RNA-seq3,nucleus,4,11750,9.371608519572305,CREBBP,0.5,2.2387264228877197,2,170.2127659574468
+D03,telencephalon,oligodendrocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,590,6.380122536899765,SETD5,1.0,16.949152542372882,1,1694.915254237288
+D03,telencephalon,oligodendrocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,590,6.380122536899765,CHD8,0.0,0.0,0,0.0
+D03,telencephalon,oligodendrocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,590,6.380122536899765,ARID1B,0.0,0.0,0,0.0
+D03,telencephalon,oligodendrocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,590,6.380122536899765,KMT2D,0.0,0.0,0,0.0
+D03,telencephalon,oligodendrocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,590,6.380122536899765,KDM6A,0.0,0.0,0,0.0
+D03,telencephalon,oligodendrocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,590,6.380122536899765,EHMT1,0.0,0.0,0,0.0
+D03,telencephalon,oligodendrocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,590,6.380122536899765,NSD1,0.0,0.0,0,0.0
+D03,telencephalon,oligodendrocyte,17th week post-fertilization stage,sci-RNA-seq3,nucleus,1,590,6.380122536899765,CREBBP,0.0,0.0,0,0.0
+D04,telencephalon,GABAergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,22,17493,9.769556079890267,SETD5,0.22727272727272727,4.049135368376183,7,400.16006402561027
+D04,telencephalon,GABAergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,22,17493,9.769556079890267,CHD8,0.045454545454545456,0.6759040216289287,2,114.33144686446008
+D04,telencephalon,GABAergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,22,17493,9.769556079890267,ARID1B,0.5909090909090909,16.534350832821332,28,1600.640256102441
+D04,telencephalon,GABAergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,22,17493,9.769556079890267,KMT2D,0.045454545454545456,0.362476439031463,1,57.16572343223004
+D04,telencephalon,GABAergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,22,17493,9.769556079890267,KDM6A,0.13636363636363635,1.549021737822777,3,171.49717029669011
+D04,telencephalon,GABAergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,22,17493,9.769556079890267,EHMT1,0.13636363636363635,3.638846963233864,5,285.8286171611502
+D04,telencephalon,GABAergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,22,17493,9.769556079890267,NSD1,0.09090909090909091,1.8451594443462058,2,114.33144686446008
+D04,telencephalon,GABAergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,22,17493,9.769556079890267,CREBBP,0.22727272727272727,3.9769047957163464,7,400.16006402561027
+D04,telencephalon,glutamatergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,167,337527,12.729400786094892,SETD5,0.281437125748503,2.323079130937664,69,204.42809019722867
+D04,telencephalon,glutamatergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,167,337527,12.729400786094892,CHD8,0.10778443113772455,0.9550946785490652,21,62.21724484263481
+D04,telencephalon,glutamatergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,167,337527,12.729400786094892,ARID1B,0.4431137724550898,5.205298644135644,180,533.290670079727
+D04,telencephalon,glutamatergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,167,337527,12.729400786094892,KMT2D,0.05389221556886228,0.45777193421506074,9,26.66453350398635
+D04,telencephalon,glutamatergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,167,337527,12.729400786094892,KDM6A,0.16766467065868262,1.350466206705449,50,148.1362972443686
+D04,telencephalon,glutamatergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,167,337527,12.729400786094892,EHMT1,0.2694610778443114,2.4999554510894133,67,198.50263830745394
+D04,telencephalon,glutamatergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,167,337527,12.729400786094892,NSD1,0.2275449101796407,1.4716149671869938,51,151.09902318925597
+D04,telencephalon,glutamatergic neuron,15th week post-fertilization stage,sci-RNA-seq3,nucleus,167,337527,12.729400786094892,CREBBP,0.2634730538922156,1.999943189766722,73,216.27899397677817
+D04,telencephalon,microglial cell,15th week post-fertilization stage,sci-RNA-seq3,nucleus,1,308,5.730099782973574,SETD5,1.0,32.467532467532465,1,3246.753246753247
+D04,telencephalon,microglial cell,15th week post-fertilization stage,sci-RNA-seq3,nucleus,1,308,5.730099782973574,CHD8,0.0,0.0,0,0.0
+D04,telencephalon,microglial cell,15th week post-fertilization stage,sci-RNA-seq3,nucleus,1,308,5.730099782973574,ARID1B,1.0,32.467532467532465,1,3246.753246753247
+D04,telencephalon,microglial cell,15th week post-fertilization stage,sci-RNA-seq3,nucleus,1,308,5.730099782973574,KMT2D,0.0,0.0,0,0.0
+D04,telencephalon,microglial cell,15th week post-fertilization stage,sci-RNA-seq3,nucleus,1,308,5.730099782973574,KDM6A,0.0,0.0,0,0.0
+D04,telencephalon,microglial cell,15th week post-fertilization stage,sci-RNA-seq3,nucleus,1,308,5.730099782973574,EHMT1,0.0,0.0,0,0.0
+D04,telencephalon,microglial cell,15th week post-fertilization stage,sci-RNA-seq3,nucleus,1,308,5.730099782973574,NSD1,0.0,0.0,0,0.0
+D04,telencephalon,microglial cell,15th week post-fertilization stage,sci-RNA-seq3,nucleus,1,308,5.730099782973574,CREBBP,0.0,0.0,0,0.0
+D05,cerebellum,Purkinje cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,109,73663,11.20725591683737,SETD5,0.09174311926605505,1.002080764831904,11,149.32869961853305
+D05,cerebellum,Purkinje cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,109,73663,11.20725591683737,CHD8,0.08256880733944955,1.5078297805634198,13,176.47937227644815
+D05,cerebellum,Purkinje cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,109,73663,11.20725591683737,ARID1B,0.3944954128440367,8.169934884281892,70,950.2735430270285
+D05,cerebellum,Purkinje cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,109,73663,11.20725591683737,KMT2D,0.009174311926605505,0.08510493438409558,1,13.57533632895755
+D05,cerebellum,Purkinje cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,109,73663,11.20725591683737,KDM6A,0.05504587155963303,1.0896912748654053,7,95.02735430270285
+D05,cerebellum,Purkinje cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,109,73663,11.20725591683737,EHMT1,0.1559633027522936,2.7467304253433653,19,257.93139025019343
+D05,cerebellum,Purkinje cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,109,73663,11.20725591683737,NSD1,0.12844036697247707,1.7258358672747702,15,203.63004493436324
+D05,cerebellum,Purkinje cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,109,73663,11.20725591683737,CREBBP,0.09174311926605505,1.1693584885373394,12,162.9040359474906
+D05,cerebellum,astrocyte,13th week post-fertilization stage,sci-RNA-seq3,nucleus,122,68535,11.13509984266548,SETD5,0.19672131147540983,4.486105072113849,29,423.1414605675932
+D05,cerebellum,astrocyte,13th week post-fertilization stage,sci-RNA-seq3,nucleus,122,68535,11.13509984266548,CHD8,0.03278688524590164,0.6542622115955328,4,58.364339388633546
+D05,cerebellum,astrocyte,13th week post-fertilization stage,sci-RNA-seq3,nucleus,122,68535,11.13509984266548,ARID1B,0.22131147540983606,4.965667551816337,38,554.4612241920187
+D05,cerebellum,astrocyte,13th week post-fertilization stage,sci-RNA-seq3,nucleus,122,68535,11.13509984266548,KMT2D,0.00819672131147541,0.2610420799832933,1,14.591084847158386
+D05,cerebellum,astrocyte,13th week post-fertilization stage,sci-RNA-seq3,nucleus,122,68535,11.13509984266548,KDM6A,0.08196721311475409,1.282585024190918,10,145.91084847158388
+D05,cerebellum,astrocyte,13th week post-fertilization stage,sci-RNA-seq3,nucleus,122,68535,11.13509984266548,EHMT1,0.11475409836065574,2.3464518493029654,17,248.04844240169257
+D05,cerebellum,astrocyte,13th week post-fertilization stage,sci-RNA-seq3,nucleus,122,68535,11.13509984266548,NSD1,0.10655737704918032,1.6897235204948764,14,204.27518786021741
+D05,cerebellum,astrocyte,13th week post-fertilization stage,sci-RNA-seq3,nucleus,122,68535,11.13509984266548,CREBBP,0.12295081967213115,2.776420972408273,18,262.6395272488509
+D05,cerebellum,endothelial cell of vascular tree,13th week post-fertilization stage,sci-RNA-seq3,nucleus,1,899,6.80128303447162,SETD5,0.0,0.0,0,0.0
+D05,cerebellum,endothelial cell of vascular tree,13th week post-fertilization stage,sci-RNA-seq3,nucleus,1,899,6.80128303447162,CHD8,0.0,0.0,0,0.0
+D05,cerebellum,endothelial cell of vascular tree,13th week post-fertilization stage,sci-RNA-seq3,nucleus,1,899,6.80128303447162,ARID1B,0.0,0.0,0,0.0
+D05,cerebellum,endothelial cell of vascular tree,13th week post-fertilization stage,sci-RNA-seq3,nucleus,1,899,6.80128303447162,KMT2D,0.0,0.0,0,0.0
+D05,cerebellum,endothelial cell of vascular tree,13th week post-fertilization stage,sci-RNA-seq3,nucleus,1,899,6.80128303447162,KDM6A,0.0,0.0,0,0.0
+D05,cerebellum,endothelial cell of vascular tree,13th week post-fertilization stage,sci-RNA-seq3,nucleus,1,899,6.80128303447162,EHMT1,0.0,0.0,0,0.0
+D05,cerebellum,endothelial cell of vascular tree,13th week post-fertilization stage,sci-RNA-seq3,nucleus,1,899,6.80128303447162,NSD1,0.0,0.0,0,0.0
+D05,cerebellum,endothelial cell of vascular tree,13th week post-fertilization stage,sci-RNA-seq3,nucleus,1,899,6.80128303447162,CREBBP,0.0,0.0,0,0.0
+D05,cerebellum,glial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,25,10648,9.273127360074948,SETD5,0.04,0.936768149882904,1,93.91435011269722
+D05,cerebellum,glial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,25,10648,9.273127360074948,CHD8,0.08,2.4207133963231526,2,187.82870022539444
+D05,cerebellum,glial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,25,10648,9.273127360074948,ARID1B,0.28,9.170224653470084,9,845.229151014275
+D05,cerebellum,glial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,25,10648,9.273127360074948,KMT2D,0.04,1.6,1,93.91435011269722
+D05,cerebellum,glial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,25,10648,9.273127360074948,KDM6A,0.12,5.855372542138449,5,469.5717505634861
+D05,cerebellum,glial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,25,10648,9.273127360074948,EHMT1,0.12,2.6187901061821024,3,281.7430503380917
+D05,cerebellum,glial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,25,10648,9.273127360074948,NSD1,0.08,1.235478168807721,2,187.82870022539444
+D05,cerebellum,glial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,25,10648,9.273127360074948,CREBBP,0.04,1.2012012012012012,1,93.91435011269722
+D05,cerebellum,granule cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,43,27049,10.205405315014563,SETD5,0.09302325581395349,2.68262000111697,5,184.84971717993272
+D05,cerebellum,granule cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,43,27049,10.205405315014563,CHD8,0.023255813953488372,0.2578249883978755,1,36.96994343598654
+D05,cerebellum,granule cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,43,27049,10.205405315014563,ARID1B,0.23255813953488372,5.105298453548691,16,591.5190949757847
+D05,cerebellum,granule cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,43,27049,10.205405315014563,KMT2D,0.046511627906976744,0.4324181862468873,2,73.93988687197309
+D05,cerebellum,granule cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,43,27049,10.205405315014563,KDM6A,0.11627906976744186,1.5725605053317369,6,221.81966061591925
+D05,cerebellum,granule cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,43,27049,10.205405315014563,EHMT1,0.16279069767441862,2.175346318308837,8,295.75954748789235
+D05,cerebellum,granule cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,43,27049,10.205405315014563,NSD1,0.06976744186046512,0.893866390982223,3,110.90983030795962
+D05,cerebellum,granule cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,43,27049,10.205405315014563,CREBBP,0.09302325581395349,2.1652695372258592,4,147.87977374394617
+D05,cerebellum,inhibitory interneuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,58,34421,10.446422122219738,SETD5,0.06896551724137931,0.7665175643490264,4,116.20812875860666
+D05,cerebellum,inhibitory interneuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,58,34421,10.446422122219738,CHD8,0.08620689655172414,1.5097826764373692,5,145.26016094825832
+D05,cerebellum,inhibitory interneuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,58,34421,10.446422122219738,ARID1B,0.25862068965517243,5.473355908127403,19,551.9886116033816
+D05,cerebellum,inhibitory interneuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,58,34421,10.446422122219738,KMT2D,0.0,0.0,0,0.0
+D05,cerebellum,inhibitory interneuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,58,34421,10.446422122219738,KDM6A,0.034482758620689655,0.5344360627354251,2,58.10406437930333
+D05,cerebellum,inhibitory interneuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,58,34421,10.446422122219738,EHMT1,0.017241379310344827,0.48295180141021926,1,29.052032189651666
+D05,cerebellum,inhibitory interneuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,58,34421,10.446422122219738,NSD1,0.1206896551724138,2.589968236681619,9,261.468289706865
+D05,cerebellum,inhibitory interneuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,58,34421,10.446422122219738,CREBBP,0.1206896551724138,2.1529920274965626,8,232.41625751721332
+D05,cerebellum,macroglial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,10,8738,9.075436609511382,SETD5,0.2,2.338146092026205,2,228.88532845044634
+D05,cerebellum,macroglial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,10,8738,9.075436609511382,CHD8,0.0,0.0,0,0.0
+D05,cerebellum,macroglial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,10,8738,9.075436609511382,ARID1B,0.3,4.228665801846592,4,457.7706569008927
+D05,cerebellum,macroglial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,10,8738,9.075436609511382,KMT2D,0.0,0.0,0,0.0
+D05,cerebellum,macroglial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,10,8738,9.075436609511382,KDM6A,0.0,0.0,0,0.0
+D05,cerebellum,macroglial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,10,8738,9.075436609511382,EHMT1,0.2,4.4232269829997275,3,343.32799267566946
+D05,cerebellum,macroglial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,10,8738,9.075436609511382,NSD1,0.1,1.0235414534288638,1,114.44266422522317
+D05,cerebellum,macroglial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,10,8738,9.075436609511382,CREBBP,0.2,3.1838184974189545,2,228.88532845044634
+D05,cerebellum,microglial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,1,897,6.799055862058796,SETD5,0.0,0.0,0,0.0
+D05,cerebellum,microglial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,1,897,6.799055862058796,CHD8,0.0,0.0,0,0.0
+D05,cerebellum,microglial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,1,897,6.799055862058796,ARID1B,0.0,0.0,0,0.0
+D05,cerebellum,microglial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,1,897,6.799055862058796,KMT2D,0.0,0.0,0,0.0
+D05,cerebellum,microglial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,1,897,6.799055862058796,KDM6A,0.0,0.0,0,0.0
+D05,cerebellum,microglial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,1,897,6.799055862058796,EHMT1,0.0,0.0,0,0.0
+D05,cerebellum,microglial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,1,897,6.799055862058796,NSD1,1.0,11.148272017837236,1,1114.8272017837235
+D05,cerebellum,microglial cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,1,897,6.799055862058796,CREBBP,0.0,0.0,0,0.0
+D05,cerebellum,neuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,16,18777,9.840387995592812,SETD5,0.1875,2.065594068297367,4,213.0265750652394
+D05,cerebellum,neuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,16,18777,9.840387995592812,CHD8,0.125,0.43517062142455637,2,106.5132875326197
+D05,cerebellum,neuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,16,18777,9.840387995592812,ARID1B,0.5625,8.732196982699637,12,639.0797251957182
+D05,cerebellum,neuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,16,18777,9.840387995592812,KMT2D,0.0625,0.4074315514993481,1,53.25664376630985
+D05,cerebellum,neuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,16,18777,9.840387995592812,KDM6A,0.1875,1.641878284585157,3,159.76993129892955
+D05,cerebellum,neuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,16,18777,9.840387995592812,EHMT1,0.1875,0.8013550243836283,3,159.76993129892955
+D05,cerebellum,neuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,16,18777,9.840387995592812,NSD1,0.125,0.5827471195217885,2,106.5132875326197
+D05,cerebellum,neuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,16,18777,9.840387995592812,CREBBP,0.1875,2.64252683856412,4,213.0265750652394
+D05,cerebellum,neuron associated cell (sensu Vertebrata),13th week post-fertilization stage,sci-RNA-seq3,nucleus,22,16967,9.73902556004294,SETD5,0.18181818181818182,1.5214197275310992,4,235.75175340366593
+D05,cerebellum,neuron associated cell (sensu Vertebrata),13th week post-fertilization stage,sci-RNA-seq3,nucleus,22,16967,9.73902556004294,CHD8,0.13636363636363635,1.1183253815379635,3,176.81381505274945
+D05,cerebellum,neuron associated cell (sensu Vertebrata),13th week post-fertilization stage,sci-RNA-seq3,nucleus,22,16967,9.73902556004294,ARID1B,0.4090909090909091,12.522728190412325,13,766.1931985619143
+D05,cerebellum,neuron associated cell (sensu Vertebrata),13th week post-fertilization stage,sci-RNA-seq3,nucleus,22,16967,9.73902556004294,KMT2D,0.045454545454545456,0.5746465923457074,1,58.93793835091648
+D05,cerebellum,neuron associated cell (sensu Vertebrata),13th week post-fertilization stage,sci-RNA-seq3,nucleus,22,16967,9.73902556004294,KDM6A,0.22727272727272727,5.516672914085491,5,294.68969175458244
+D05,cerebellum,neuron associated cell (sensu Vertebrata),13th week post-fertilization stage,sci-RNA-seq3,nucleus,22,16967,9.73902556004294,EHMT1,0.045454545454545456,0.8930166101089481,1,58.93793835091648
+D05,cerebellum,neuron associated cell (sensu Vertebrata),13th week post-fertilization stage,sci-RNA-seq3,nucleus,22,16967,9.73902556004294,NSD1,0.09090909090909091,0.947700210912793,2,117.87587670183296
+D05,cerebellum,neuron associated cell (sensu Vertebrata),13th week post-fertilization stage,sci-RNA-seq3,nucleus,22,16967,9.73902556004294,CREBBP,0.13636363636363635,1.2332685995882466,3,176.81381505274945
+D05,cerebellum,oligodendrocyte,13th week post-fertilization stage,sci-RNA-seq3,nucleus,3,2474,7.813591552952433,SETD5,0.3333333333333333,2.4801587301587302,1,404.2037186742118
+D05,cerebellum,oligodendrocyte,13th week post-fertilization stage,sci-RNA-seq3,nucleus,3,2474,7.813591552952433,CHD8,0.0,0.0,0,0.0
+D05,cerebellum,oligodendrocyte,13th week post-fertilization stage,sci-RNA-seq3,nucleus,3,2474,7.813591552952433,ARID1B,0.0,0.0,0,0.0
+D05,cerebellum,oligodendrocyte,13th week post-fertilization stage,sci-RNA-seq3,nucleus,3,2474,7.813591552952433,KMT2D,0.0,0.0,0,0.0
+D05,cerebellum,oligodendrocyte,13th week post-fertilization stage,sci-RNA-seq3,nucleus,3,2474,7.813591552952433,KDM6A,0.0,0.0,0,0.0
+D05,cerebellum,oligodendrocyte,13th week post-fertilization stage,sci-RNA-seq3,nucleus,3,2474,7.813591552952433,EHMT1,0.0,0.0,0,0.0
+D05,cerebellum,oligodendrocyte,13th week post-fertilization stage,sci-RNA-seq3,nucleus,3,2474,7.813591552952433,NSD1,0.0,0.0,0,0.0
+D05,cerebellum,oligodendrocyte,13th week post-fertilization stage,sci-RNA-seq3,nucleus,3,2474,7.813591552952433,CREBBP,0.3333333333333333,7.440476190476191,3,1212.6111560226354
+D05,cerebellum,stellate neuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,34,20506,9.928472805230037,SETD5,0.11764705882352941,1.6392043403765557,4,195.06485906563933
+D05,cerebellum,stellate neuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,34,20506,9.928472805230037,CHD8,0.029411764705882353,0.4001600640256102,1,48.76621476640983
+D05,cerebellum,stellate neuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,34,20506,9.928472805230037,ARID1B,0.23529411764705882,5.162652834144442,12,585.194577196918
+D05,cerebellum,stellate neuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,34,20506,9.928472805230037,KMT2D,0.0,0.0,0,0.0
+D05,cerebellum,stellate neuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,34,20506,9.928472805230037,KDM6A,0.058823529411764705,1.38678897468941,2,97.53242953281966
+D05,cerebellum,stellate neuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,34,20506,9.928472805230037,EHMT1,0.058823529411764705,1.341983366138618,2,97.53242953281966
+D05,cerebellum,stellate neuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,34,20506,9.928472805230037,NSD1,0.11764705882352941,2.36251582106968,4,195.06485906563933
+D05,cerebellum,stellate neuron,13th week post-fertilization stage,sci-RNA-seq3,nucleus,34,20506,9.928472805230037,CREBBP,0.11764705882352941,1.9669774835982532,6,292.597288598459
+D05,cerebellum,unipolar brush cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,25,13143,9.483644576482009,SETD5,0.08,1.3051802999680886,2,152.17225899718483
+D05,cerebellum,unipolar brush cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,25,13143,9.483644576482009,CHD8,0.0,0.0,0,0.0
+D05,cerebellum,unipolar brush cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,25,13143,9.483644576482009,ARID1B,0.32,6.637522352299021,9,684.7751654873316
+D05,cerebellum,unipolar brush cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,25,13143,9.483644576482009,KMT2D,0.0,0.0,0,0.0
+D05,cerebellum,unipolar brush cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,25,13143,9.483644576482009,KDM6A,0.08,1.064876835169642,2,152.17225899718483
+D05,cerebellum,unipolar brush cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,25,13143,9.483644576482009,EHMT1,0.0,0.0,0,0.0
+D05,cerebellum,unipolar brush cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,25,13143,9.483644576482009,NSD1,0.12,3.782214339854156,3,228.2583884957772
+D05,cerebellum,unipolar brush cell,13th week post-fertilization stage,sci-RNA-seq3,nucleus,25,13143,9.483644576482009,CREBBP,0.08,0.9394248023667491,2,152.17225899718483
+D06,telencephalon,GABAergic neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,193,429381,12.970099915660246,SETD5,0.25906735751295334,1.8445193582810369,87,202.61725600340955
+D06,telencephalon,GABAergic neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,193,429381,12.970099915660246,CHD8,0.12953367875647667,0.9889507641801789,27,62.88121738036848
+D06,telencephalon,GABAergic neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,193,429381,12.970099915660246,ARID1B,0.5595854922279793,7.658549651665767,302,703.3380610693067
+D06,telencephalon,GABAergic neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,193,429381,12.970099915660246,KMT2D,0.06735751295336788,0.31347114009078525,16,37.26294363281095
+D06,telencephalon,GABAergic neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,193,429381,12.970099915660246,KDM6A,0.12953367875647667,0.7835992405338654,37,86.17055715087533
+D06,telencephalon,GABAergic neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,193,429381,12.970099915660246,EHMT1,0.25906735751295334,1.3242595721691912,82,190.97258611815613
+D06,telencephalon,GABAergic neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,193,429381,12.970099915660246,NSD1,0.23316062176165803,1.901146998791518,72,167.6832463476493
+D06,telencephalon,GABAergic neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,193,429381,12.970099915660246,CREBBP,0.23834196891191708,1.63686647920449,71,165.3543123705986
+D06,telencephalon,astrocyte,12th week post-fertilization stage,sci-RNA-seq3,nucleus,17,17960,9.795902341856191,SETD5,0.4117647058823529,5.077070044456766,14,779.5100222717149
+D06,telencephalon,astrocyte,12th week post-fertilization stage,sci-RNA-seq3,nucleus,17,17960,9.795902341856191,CHD8,0.0,0.0,0,0.0
+D06,telencephalon,astrocyte,12th week post-fertilization stage,sci-RNA-seq3,nucleus,17,17960,9.795902341856191,ARID1B,0.29411764705882354,4.533052410511438,14,779.5100222717149
+D06,telencephalon,astrocyte,12th week post-fertilization stage,sci-RNA-seq3,nucleus,17,17960,9.795902341856191,KMT2D,0.0,0.0,0,0.0
+D06,telencephalon,astrocyte,12th week post-fertilization stage,sci-RNA-seq3,nucleus,17,17960,9.795902341856191,KDM6A,0.17647058823529413,1.7310288201695772,4,222.71714922048997
+D06,telencephalon,astrocyte,12th week post-fertilization stage,sci-RNA-seq3,nucleus,17,17960,9.795902341856191,EHMT1,0.11764705882352941,1.3634507283657227,3,167.03786191536747
+D06,telencephalon,astrocyte,12th week post-fertilization stage,sci-RNA-seq3,nucleus,17,17960,9.795902341856191,NSD1,0.17647058823529413,2.835351034623723,3,167.03786191536747
+D06,telencephalon,astrocyte,12th week post-fertilization stage,sci-RNA-seq3,nucleus,17,17960,9.795902341856191,CREBBP,0.23529411764705882,2.3849573364036054,8,445.43429844097994
+D06,telencephalon,endothelial cell of vascular tree,12th week post-fertilization stage,sci-RNA-seq3,nucleus,2,2413,7.7886260656250315,SETD5,0.0,0.0,0,0.0
+D06,telencephalon,endothelial cell of vascular tree,12th week post-fertilization stage,sci-RNA-seq3,nucleus,2,2413,7.7886260656250315,CHD8,1.0,22.63254058475056,2,828.8437629506838
+D06,telencephalon,endothelial cell of vascular tree,12th week post-fertilization stage,sci-RNA-seq3,nucleus,2,2413,7.7886260656250315,ARID1B,0.0,0.0,0,0.0
+D06,telencephalon,endothelial cell of vascular tree,12th week post-fertilization stage,sci-RNA-seq3,nucleus,2,2413,7.7886260656250315,KMT2D,0.5,2.3073373327180433,1,414.4218814753419
+D06,telencephalon,endothelial cell of vascular tree,12th week post-fertilization stage,sci-RNA-seq3,nucleus,2,2413,7.7886260656250315,KDM6A,0.5,20.32520325203252,1,414.4218814753419
+D06,telencephalon,endothelial cell of vascular tree,12th week post-fertilization stage,sci-RNA-seq3,nucleus,2,2413,7.7886260656250315,EHMT1,0.0,0.0,0,0.0
+D06,telencephalon,endothelial cell of vascular tree,12th week post-fertilization stage,sci-RNA-seq3,nucleus,2,2413,7.7886260656250315,NSD1,0.0,0.0,0,0.0
+D06,telencephalon,endothelial cell of vascular tree,12th week post-fertilization stage,sci-RNA-seq3,nucleus,2,2413,7.7886260656250315,CREBBP,0.5,9.229349330872173,4,1657.6875259013675
+D06,telencephalon,glutamatergic neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,305,371443,12.825150699335751,SETD5,0.25901639344262295,3.2701632888909953,112,301.5267483840051
+D06,telencephalon,glutamatergic neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,305,371443,12.825150699335751,CHD8,0.08524590163934426,0.7514750879201301,35,94.22710887000159
+D06,telencephalon,glutamatergic neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,305,371443,12.825150699335751,ARID1B,0.43278688524590164,6.270957065766442,234,629.9755278737249
+D06,telencephalon,glutamatergic neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,305,371443,12.825150699335751,KMT2D,0.029508196721311476,0.28367163629866127,9,24.229827995143264
+D06,telencephalon,glutamatergic neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,305,371443,12.825150699335751,KDM6A,0.11147540983606558,1.1123220524633592,49,131.91795241800222
+D06,telencephalon,glutamatergic neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,305,371443,12.825150699335751,EHMT1,0.23278688524590163,2.3499066727715574,86,231.52946750914677
+D06,telencephalon,glutamatergic neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,305,371443,12.825150699335751,NSD1,0.17704918032786884,2.2313102277056913,73,196.5308270717176
+D06,telencephalon,glutamatergic neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,305,371443,12.825150699335751,CREBBP,0.2098360655737705,2.239385582491891,86,231.52946750914677
+D06,telencephalon,microglial cell,12th week post-fertilization stage,sci-RNA-seq3,nucleus,4,2957,7.9919305198524775,SETD5,0.25,1.6778523489932886,1,338.18058843422386
+D06,telencephalon,microglial cell,12th week post-fertilization stage,sci-RNA-seq3,nucleus,4,2957,7.9919305198524775,CHD8,0.0,0.0,0,0.0
+D06,telencephalon,microglial cell,12th week post-fertilization stage,sci-RNA-seq3,nucleus,4,2957,7.9919305198524775,ARID1B,0.5,21.78509095489141,4,1352.7223537368955
+D06,telencephalon,microglial cell,12th week post-fertilization stage,sci-RNA-seq3,nucleus,4,2957,7.9919305198524775,KMT2D,0.0,0.0,0,0.0
+D06,telencephalon,microglial cell,12th week post-fertilization stage,sci-RNA-seq3,nucleus,4,2957,7.9919305198524775,KDM6A,0.5,20.507098464538142,3,1014.5417653026716
+D06,telencephalon,microglial cell,12th week post-fertilization stage,sci-RNA-seq3,nucleus,4,2957,7.9919305198524775,EHMT1,0.25,1.6778523489932886,1,338.18058843422386
+D06,telencephalon,microglial cell,12th week post-fertilization stage,sci-RNA-seq3,nucleus,4,2957,7.9919305198524775,NSD1,0.0,0.0,0,0.0
+D06,telencephalon,microglial cell,12th week post-fertilization stage,sci-RNA-seq3,nucleus,4,2957,7.9919305198524775,CREBBP,0.0,0.0,0,0.0
+D06,telencephalon,neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,34,95795,11.469965770530093,SETD5,0.4117647058823529,1.5382247770975983,19,198.34020564747638
+D06,telencephalon,neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,34,95795,11.469965770530093,CHD8,0.11764705882352941,0.33812454287814403,4,41.755832767889764
+D06,telencephalon,neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,34,95795,11.469965770530093,ARID1B,0.7352941176470589,8.555392554209375,81,845.5556135497677
+D06,telencephalon,neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,34,95795,11.469965770530093,KMT2D,0.14705882352941177,0.7404470574585287,5,52.1947909598622
+D06,telencephalon,neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,34,95795,11.469965770530093,KDM6A,0.11764705882352941,0.4646606139931928,6,62.63374915183465
+D06,telencephalon,neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,34,95795,11.469965770530093,EHMT1,0.35294117647058826,1.3840989849177097,13,135.70645649564173
+D06,telencephalon,neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,34,95795,11.469965770530093,NSD1,0.35294117647058826,1.4078451217735926,14,146.14541468761416
+D06,telencephalon,neuron,12th week post-fertilization stage,sci-RNA-seq3,nucleus,34,95795,11.469965770530093,CREBBP,0.20588235294117646,1.1858440088745819,9,93.95062372775197
+D06,telencephalon,oligodendrocyte,12th week post-fertilization stage,sci-RNA-seq3,nucleus,11,15078,9.620992006771647,SETD5,0.6363636363636364,8.111514125383884,11,729.5397267542114
+D06,telencephalon,oligodendrocyte,12th week post-fertilization stage,sci-RNA-seq3,nucleus,11,15078,9.620992006771647,CHD8,0.09090909090909091,0.4124731892426992,1,66.32179334129195
+D06,telencephalon,oligodendrocyte,12th week post-fertilization stage,sci-RNA-seq3,nucleus,11,15078,9.620992006771647,ARID1B,0.5454545454545454,6.088350359050309,11,729.5397267542114
+D06,telencephalon,oligodendrocyte,12th week post-fertilization stage,sci-RNA-seq3,nucleus,11,15078,9.620992006771647,KMT2D,0.0,0.0,0,0.0
+D06,telencephalon,oligodendrocyte,12th week post-fertilization stage,sci-RNA-seq3,nucleus,11,15078,9.620992006771647,KDM6A,0.0,0.0,0,0.0
+D06,telencephalon,oligodendrocyte,12th week post-fertilization stage,sci-RNA-seq3,nucleus,11,15078,9.620992006771647,EHMT1,0.09090909090909091,0.4124731892426992,1,66.32179334129195
+D06,telencephalon,oligodendrocyte,12th week post-fertilization stage,sci-RNA-seq3,nucleus,11,15078,9.620992006771647,NSD1,0.09090909090909091,0.45386465755911587,1,66.32179334129195
+D06,telencephalon,oligodendrocyte,12th week post-fertilization stage,sci-RNA-seq3,nucleus,11,15078,9.620992006771647,CREBBP,0.2727272727272727,2.127589207544077,5,331.60896670645974
+D07,cerebellum,Purkinje cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,162,193028,12.170590535084475,SETD5,0.24074074074074073,2.1434849881018554,50,259.02977806328613
+D07,cerebellum,Purkinje cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,162,193028,12.170590535084475,CHD8,0.04938271604938271,0.6498051402094538,9,46.62536005139151
+D07,cerebellum,Purkinje cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,162,193028,12.170590535084475,ARID1B,0.5493827160493827,7.969997555862544,148,766.728143067327
+D07,cerebellum,Purkinje cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,162,193028,12.170590535084475,KMT2D,0.030864197530864196,0.30553853182533214,5,25.902977806328614
+D07,cerebellum,Purkinje cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,162,193028,12.170590535084475,KDM6A,0.08641975308641975,0.7886948604994757,18,93.25072010278302
+D07,cerebellum,Purkinje cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,162,193028,12.170590535084475,EHMT1,0.21604938271604937,1.9267449415381268,41,212.40441801189465
+D07,cerebellum,Purkinje cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,162,193028,12.170590535084475,NSD1,0.16049382716049382,1.6658758601259176,32,165.77905796050314
+D07,cerebellum,Purkinje cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,162,193028,12.170590535084475,CREBBP,0.16049382716049382,2.015841723983946,31,160.5984623992374
+D07,cerebellum,astrocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,112,59106,10.987087721083734,SETD5,0.11607142857142858,2.6683640242603297,18,304.53761039488376
+D07,cerebellum,astrocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,112,59106,10.987087721083734,CHD8,0.044642857142857144,0.8492131254311783,7,118.43129293134369
+D07,cerebellum,astrocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,112,59106,10.987087721083734,ARID1B,0.24107142857142858,6.910553919159904,49,829.0190505194058
+D07,cerebellum,astrocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,112,59106,10.987087721083734,KMT2D,0.008928571428571428,0.2130923968632799,1,16.918756133049097
+D07,cerebellum,astrocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,112,59106,10.987087721083734,KDM6A,0.07142857142857142,1.4031262995826084,9,152.26880519744188
+D07,cerebellum,astrocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,112,59106,10.987087721083734,EHMT1,0.05357142857142857,1.1060591610198771,7,118.43129293134369
+D07,cerebellum,astrocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,112,59106,10.987087721083734,NSD1,0.125,2.6544189893537613,15,253.78134199573648
+D07,cerebellum,astrocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,112,59106,10.987087721083734,CREBBP,0.11607142857142858,2.6479197751163754,19,321.45636652793286
+D07,cerebellum,endothelial cell of vascular tree,16th week post-fertilization stage,sci-RNA-seq3,nucleus,9,4647,8.443977129084978,SETD5,0.1111111111111111,1.977066034005536,1,215.19259737465032
+D07,cerebellum,endothelial cell of vascular tree,16th week post-fertilization stage,sci-RNA-seq3,nucleus,9,4647,8.443977129084978,CHD8,0.1111111111111111,0.6738090425173505,1,215.19259737465032
+D07,cerebellum,endothelial cell of vascular tree,16th week post-fertilization stage,sci-RNA-seq3,nucleus,9,4647,8.443977129084978,ARID1B,0.2222222222222222,5.245039890214686,2,430.38519474930064
+D07,cerebellum,endothelial cell of vascular tree,16th week post-fertilization stage,sci-RNA-seq3,nucleus,9,4647,8.443977129084978,KMT2D,0.0,0.0,0,0.0
+D07,cerebellum,endothelial cell of vascular tree,16th week post-fertilization stage,sci-RNA-seq3,nucleus,9,4647,8.443977129084978,KDM6A,0.0,0.0,0,0.0
+D07,cerebellum,endothelial cell of vascular tree,16th week post-fertilization stage,sci-RNA-seq3,nucleus,9,4647,8.443977129084978,EHMT1,0.1111111111111111,0.6738090425173505,1,215.19259737465032
+D07,cerebellum,endothelial cell of vascular tree,16th week post-fertilization stage,sci-RNA-seq3,nucleus,9,4647,8.443977129084978,NSD1,0.1111111111111111,1.977066034005536,1,215.19259737465032
+D07,cerebellum,endothelial cell of vascular tree,16th week post-fertilization stage,sci-RNA-seq3,nucleus,9,4647,8.443977129084978,CREBBP,0.0,0.0,0,0.0
+D07,cerebellum,glial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,8,3919,8.273591798199632,SETD5,0.125,2.7114967462039044,1,255.16713447307987
+D07,cerebellum,glial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,8,3919,8.273591798199632,CHD8,0.0,0.0,0,0.0
+D07,cerebellum,glial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,8,3919,8.273591798199632,ARID1B,0.0,0.0,0,0.0
+D07,cerebellum,glial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,8,3919,8.273591798199632,KMT2D,0.0,0.0,0,0.0
+D07,cerebellum,glial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,8,3919,8.273591798199632,KDM6A,0.25,4.971141682479443,2,510.33426894615974
+D07,cerebellum,glial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,8,3919,8.273591798199632,EHMT1,0.25,7.239420062695926,3,765.5014034192396
+D07,cerebellum,glial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,8,3919,8.273591798199632,NSD1,0.0,0.0,0,0.0
+D07,cerebellum,glial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,8,3919,8.273591798199632,CREBBP,0.0,0.0,0,0.0
+D07,cerebellum,granule cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,44,25341,10.140178916395607,SETD5,0.18181818181818182,4.066753321970091,10,394.61741841284874
+D07,cerebellum,granule cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,44,25341,10.140178916395607,CHD8,0.022727272727272728,0.7451564828614008,1,39.461741841284876
+D07,cerebellum,granule cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,44,25341,10.140178916395607,ARID1B,0.25,4.6522445516577795,11,434.0791602541336
+D07,cerebellum,granule cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,44,25341,10.140178916395607,KMT2D,0.022727272727272728,0.22659294842744496,1,39.461741841284876
+D07,cerebellum,granule cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,44,25341,10.140178916395607,KDM6A,0.18181818181818182,4.435983045682814,8,315.693934730279
+D07,cerebellum,granule cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,44,25341,10.140178916395607,EHMT1,0.1590909090909091,3.962070988357152,9,355.15567657156384
+D07,cerebellum,granule cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,44,25341,10.140178916395607,NSD1,0.11363636363636363,2.5135973104060065,5,197.30870920642437
+D07,cerebellum,granule cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,44,25341,10.140178916395607,CREBBP,0.06818181818181818,1.9073350347498967,3,118.38522552385463
+D07,cerebellum,inhibitory interneuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,54,34069,10.436143158888768,SETD5,0.1111111111111111,2.574968040159666,7,205.4653790836244
+D07,cerebellum,inhibitory interneuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,54,34069,10.436143158888768,CHD8,0.018518518518518517,0.12504063820741743,1,29.352197011946345
+D07,cerebellum,inhibitory interneuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,54,34069,10.436143158888768,ARID1B,0.2037037037037037,3.974967409136709,17,498.98734920308783
+D07,cerebellum,inhibitory interneuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,54,34069,10.436143158888768,KMT2D,0.018518518518518517,0.16215865602905882,1,29.352197011946345
+D07,cerebellum,inhibitory interneuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,54,34069,10.436143158888768,KDM6A,0.1111111111111111,2.568218736473843,7,205.4653790836244
+D07,cerebellum,inhibitory interneuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,54,34069,10.436143158888768,EHMT1,0.09259259259259259,1.197087660926427,6,176.11318207167807
+D07,cerebellum,inhibitory interneuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,54,34069,10.436143158888768,NSD1,0.1111111111111111,2.3271443084274583,6,176.11318207167807
+D07,cerebellum,inhibitory interneuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,54,34069,10.436143158888768,CREBBP,0.16666666666666666,4.222132400887987,10,293.52197011946345
+D07,cerebellum,macroglial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,15,11357,9.337589572891646,SETD5,0.06666666666666667,1.4035087719298247,1,88.05142203046579
+D07,cerebellum,macroglial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,15,11357,9.337589572891646,CHD8,0.0,0.0,0,0.0
+D07,cerebellum,macroglial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,15,11357,9.337589572891646,ARID1B,0.2,5.853312881265908,5,440.25711015232895
+D07,cerebellum,macroglial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,15,11357,9.337589572891646,KMT2D,0.0,0.0,0,0.0
+D07,cerebellum,macroglial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,15,11357,9.337589572891646,KDM6A,0.13333333333333333,1.687801593536079,2,176.10284406093157
+D07,cerebellum,macroglial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,15,11357,9.337589572891646,EHMT1,0.13333333333333333,1.6021773744786585,3,264.1542660913974
+D07,cerebellum,macroglial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,15,11357,9.337589572891646,NSD1,0.06666666666666667,1.357773251866938,2,176.10284406093157
+D07,cerebellum,macroglial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,15,11357,9.337589572891646,CREBBP,0.13333333333333333,1.9806456629972637,4,352.20568812186315
+D07,cerebellum,microglial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,290,5.66988092298052,SETD5,0.0,0.0,0,0.0
+D07,cerebellum,microglial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,290,5.66988092298052,CHD8,0.0,0.0,0,0.0
+D07,cerebellum,microglial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,290,5.66988092298052,ARID1B,0.0,0.0,0,0.0
+D07,cerebellum,microglial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,290,5.66988092298052,KMT2D,0.0,0.0,0,0.0
+D07,cerebellum,microglial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,290,5.66988092298052,KDM6A,0.0,0.0,0,0.0
+D07,cerebellum,microglial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,290,5.66988092298052,EHMT1,0.0,0.0,0,0.0
+D07,cerebellum,microglial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,290,5.66988092298052,NSD1,0.0,0.0,0,0.0
+D07,cerebellum,microglial cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,1,290,5.66988092298052,CREBBP,0.0,0.0,0,0.0
+D07,cerebellum,neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,10,12956,9.46931428029122,SETD5,0.1,0.648508430609598,1,77.18431614695893
+D07,cerebellum,neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,10,12956,9.46931428029122,CHD8,0.2,2.191648393105562,2,154.36863229391787
+D07,cerebellum,neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,10,12956,9.46931428029122,ARID1B,0.4,5.786048373694031,10,771.8431614695894
+D07,cerebellum,neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,10,12956,9.46931428029122,KMT2D,0.0,0.0,0,0.0
+D07,cerebellum,neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,10,12956,9.46931428029122,KDM6A,0.0,0.0,0,0.0
+D07,cerebellum,neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,10,12956,9.46931428029122,EHMT1,0.3,2.6839068358678198,4,308.73726458783574
+D07,cerebellum,neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,10,12956,9.46931428029122,NSD1,0.0,0.0,0,0.0
+D07,cerebellum,neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,10,12956,9.46931428029122,CREBBP,0.2,3.3160908466604417,2,154.36863229391787
+D07,cerebellum,neuron associated cell (sensu Vertebrata),16th week post-fertilization stage,sci-RNA-seq3,nucleus,22,11349,9.33688491330114,SETD5,0.13636363636363635,2.2854953866395444,3,264.34047052603756
+D07,cerebellum,neuron associated cell (sensu Vertebrata),16th week post-fertilization stage,sci-RNA-seq3,nucleus,22,11349,9.33688491330114,CHD8,0.09090909090909091,2.593095977763244,2,176.2269803506917
+D07,cerebellum,neuron associated cell (sensu Vertebrata),16th week post-fertilization stage,sci-RNA-seq3,nucleus,22,11349,9.33688491330114,ARID1B,0.5,10.76348972991377,13,1145.475372279496
+D07,cerebellum,neuron associated cell (sensu Vertebrata),16th week post-fertilization stage,sci-RNA-seq3,nucleus,22,11349,9.33688491330114,KMT2D,0.0,0.0,0,0.0
+D07,cerebellum,neuron associated cell (sensu Vertebrata),16th week post-fertilization stage,sci-RNA-seq3,nucleus,22,11349,9.33688491330114,KDM6A,0.09090909090909091,2.2461773644117313,2,176.2269803506917
+D07,cerebellum,neuron associated cell (sensu Vertebrata),16th week post-fertilization stage,sci-RNA-seq3,nucleus,22,11349,9.33688491330114,EHMT1,0.09090909090909091,1.7093721056128979,2,176.2269803506917
+D07,cerebellum,neuron associated cell (sensu Vertebrata),16th week post-fertilization stage,sci-RNA-seq3,nucleus,22,11349,9.33688491330114,NSD1,0.0,0.0,0,0.0
+D07,cerebellum,neuron associated cell (sensu Vertebrata),16th week post-fertilization stage,sci-RNA-seq3,nucleus,22,11349,9.33688491330114,CREBBP,0.13636363636363635,4.036548744715312,5,440.56745087672925
+D07,cerebellum,oligodendrocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6472,8.775240458738327,SETD5,0.42857142857142855,4.963602474505028,4,618.0469715698393
+D07,cerebellum,oligodendrocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6472,8.775240458738327,CHD8,0.0,0.0,0,0.0
+D07,cerebellum,oligodendrocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6472,8.775240458738327,ARID1B,0.2857142857142857,5.487361879586912,3,463.5352286773795
+D07,cerebellum,oligodendrocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6472,8.775240458738327,KMT2D,0.0,0.0,0,0.0
+D07,cerebellum,oligodendrocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6472,8.775240458738327,KDM6A,0.0,0.0,0,0.0
+D07,cerebellum,oligodendrocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6472,8.775240458738327,EHMT1,0.14285714285714285,4.8840048840048835,2,309.02348578491967
+D07,cerebellum,oligodendrocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6472,8.775240458738327,NSD1,0.0,0.0,0,0.0
+D07,cerebellum,oligodendrocyte,16th week post-fertilization stage,sci-RNA-seq3,nucleus,7,6472,8.775240458738327,CREBBP,0.2857142857142857,1.835446608597,2,309.02348578491967
+D07,cerebellum,stellate neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,46,30104,10.312413332273273,SETD5,0.10869565217391304,1.0912093213287022,6,199.3090619186819
+D07,cerebellum,stellate neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,46,30104,10.312413332273273,CHD8,0.021739130434782608,0.2693820376057324,1,33.218176986446984
+D07,cerebellum,stellate neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,46,30104,10.312413332273273,ARID1B,0.21739130434782608,3.5324236222605454,11,365.3999468509168
+D07,cerebellum,stellate neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,46,30104,10.312413332273273,KMT2D,0.0,0.0,0,0.0
+D07,cerebellum,stellate neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,46,30104,10.312413332273273,KDM6A,0.08695652173913043,0.7789539555794114,4,132.87270794578794
+D07,cerebellum,stellate neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,46,30104,10.312413332273273,EHMT1,0.10869565217391304,1.2311225356814937,6,199.3090619186819
+D07,cerebellum,stellate neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,46,30104,10.312413332273273,NSD1,0.043478260869565216,0.3702673726808742,2,66.43635397289397
+D07,cerebellum,stellate neuron,16th week post-fertilization stage,sci-RNA-seq3,nucleus,46,30104,10.312413332273273,CREBBP,0.13043478260869565,2.275302293834467,6,199.3090619186819
+D07,cerebellum,unipolar brush cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,41,17389,9.76359310138207,SETD5,0.0975609756097561,1.4056840884624167,4,230.0304790384726
+D07,cerebellum,unipolar brush cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,41,17389,9.76359310138207,CHD8,0.17073170731707318,4.841409597103606,8,460.0609580769452
+D07,cerebellum,unipolar brush cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,41,17389,9.76359310138207,ARID1B,0.12195121951219512,3.551427908756599,5,287.53809879809074
+D07,cerebellum,unipolar brush cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,41,17389,9.76359310138207,KMT2D,0.024390243902439025,0.17359604201024217,1,57.50761975961815
+D07,cerebellum,unipolar brush cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,41,17389,9.76359310138207,KDM6A,0.07317073170731707,2.3319337642119167,3,172.52285927885444
+D07,cerebellum,unipolar brush cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,41,17389,9.76359310138207,EHMT1,0.04878048780487805,1.4109430129810558,4,230.0304790384726
+D07,cerebellum,unipolar brush cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,41,17389,9.76359310138207,NSD1,0.024390243902439025,0.8439530762089628,1,57.50761975961815
+D07,cerebellum,unipolar brush cell,16th week post-fertilization stage,sci-RNA-seq3,nucleus,41,17389,9.76359310138207,CREBBP,0.0975609756097561,2.562690118210589,6,345.0457185577089
