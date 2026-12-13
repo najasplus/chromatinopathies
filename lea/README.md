@@ -33,7 +33,7 @@ marked as nearby and require an explicit scope judgment.
 
 - **PMID and PMCID** are matched to exact Europe PMC records. The resolver fetches JATS
   body paragraphs when accessible and records abstract access separately.
-  [Europe PMC REST API](https://dev.europepmc.org/RestfulWebService)
+  [Europe PMC REST API](https://europepmc.org/RestfulWebService)
 - **DOI** is checked against Crossref and Europe PMC. A bibliographic record can establish
   publication identity. [Crossref REST API](https://www.crossref.org/documentation/retrieve-metadata/rest-api/)
 - **GEO Series** records are checked against the exact Series accession in NCBI SOFT metadata.
