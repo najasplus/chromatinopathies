@@ -54,6 +54,11 @@ class PublicFixture:
 
 
 class MarkdownTests(unittest.TestCase):
+    def test_inventory_pmids(self):
+        units, refs = candidates("| Study | PMID 91, PMID **92** |\n\nPMID 93abc is malformed.")
+        self.assertEqual(set(refs), {"pmid:91", "pmid:92"})
+        self.assertEqual(units[0]["citations"], ["pmid:91", "pmid:92"])
+
     def test_sentences_and_citation_scope(self):
         units, refs = candidates(
             f"An uncited opening. The study measured a marker. ([PMID:91]({URL})) "
@@ -92,6 +97,26 @@ class MarkdownTests(unittest.TestCase):
 
 
 class SourceTests(unittest.TestCase):
+    def test_clingen_requires_exact_assertion(self):
+        url = ("https://search.clinicalgenome.org/kb/gene-validity/"
+               "CGGV%3Aassertion_d487e6c4-9727-4315-90a2-11338128a8e5")
+        with patch.object(PublicFixture, "fetch") as fetch:
+            fetch.return_value = (f'<input type="hidden" name="link" value="{url}">'
+                                  '<h3 class="modal">Other</h3><h3>GENE - condition</h3>').encode()
+            source = resolve("url:" + url, [url], PublicFixture())
+            self.assertEqual(source["identity"], "verified")
+            self.assertEqual(source["metadata"]["title"], "GENE - condition")
+            other = url[:-1] + "6"
+            self.assertEqual(resolve("url:" + other, [other], PublicFixture())["identity"],
+                             "unresolved")
+            version = url + "-2023-07-27T180000.000Z"
+            fetch.return_value = fetch.return_value.replace(url.encode(), version.encode())
+            self.assertEqual(resolve("url:" + version, [], PublicFixture())["identity"], "verified")
+            self.assertEqual(resolve("url:" + url, [], PublicFixture())["identity"], "unresolved")
+            fetch.reset_mock()
+            resolve("url:" + url + "?redirect", [], PublicFixture())
+            fetch.assert_not_called()
+
     def test_crossref_and_europe_pmc_exact_identity_and_provenance(self):
         for key in ("pmid:91", "pmc:PMC123", "doi:10.4321/marker"):
             with self.subTest(key=key):

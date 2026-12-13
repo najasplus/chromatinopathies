@@ -40,3 +40,16 @@ $py -m unittest -v
 ## Next decision
 
 Can the atlas support matched cell types at the same developmental week in two tissues? First tabulate donor coverage from categorical metadata across the full sampling frame, then select prespecified strata before fetching counts. Keep repeated donors paired. A larger run needs an index of eligible rows and measured range locality, since scattered reads could exceed 2 GB. Benchmark a server-filtered Census query before expanding. No independent matched reference was validated. Defer 001B and 001C, including breadth, specificity and control comparisons.
+
+### Check the archived result without downloading data
+
+After the environment setup above, run these commands from the repository root. The fixture tests use synthetic inputs. The coverage command reads the committed CSV and regenerates the SVG. Expect `Coverage gate False` and an unchanged figure.
+
+```bash
+cd experiments/001-developmental-expression
+export OPENBLAS_NUM_THREADS=1
+py=../../../env/bin/python
+$py -m unittest -v
+$py coverage.py
+git diff --exit-code -- results/detection.svg
+```

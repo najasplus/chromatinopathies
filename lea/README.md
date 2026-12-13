@@ -33,7 +33,7 @@ marked as nearby and require an explicit scope judgment.
 
 - **PMID and PMCID** are matched to exact Europe PMC records. The resolver fetches JATS
   body paragraphs when accessible and records abstract access separately.
-  [Europe PMC REST API](https://dev.europepmc.org/RestfulWebService)
+  [Europe PMC REST API](https://europepmc.org/RestfulWebService)
 - **DOI** is checked against Crossref and Europe PMC. A bibliographic record can establish
   publication identity. [Crossref REST API](https://www.crossref.org/documentation/retrieve-metadata/rest-api/)
 - **GEO Series** records are checked against the exact Series accession in NCBI SOFT metadata.
@@ -114,9 +114,10 @@ can submit that adjudication.
 - The parser treats sentences, headings and table rows as candidate passages. It handles inline links,
   reference links, common numbered citation forms and explicit identifiers. Author–year
   styles without explicit identifiers, title-only citations and unsupported source URLs
-  require manual handling. The current scoping review contains a ClinGen URL that this
-  version flags for manual resolution. Add a resolver before gating documents that require
-  that citation.
+  require manual handling. Space-separated PMIDs, including bold numbers, are supported.
+- For canonical ClinGen gene-validity assertion URLs LEA checks the exact embedded link
+  and retrieves the gene–disease heading only. Review classification and mechanism
+  directly in the curation. Other URL formats remain manual.
 - Triage sees a ranked subset of accessible paragraphs and can miss decisive context.
   Figures, tables within cited papers, supplemental files, publisher-only full text and
   experimental data require further inspection.

@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 from hashlib import sha256
 from html.parser import HTMLParser
 import json
+import re
 from pathlib import Path
 import tempfile
 from urllib.error import HTTPError, URLError
@@ -88,6 +89,32 @@ class Snapshot:
                 "sha256": sha256(body).hexdigest(), "body": base64.b64encode(body).decode("ascii")}
 
 
+class ClinGenPage(HTMLParser):
+    """Read only the assertion permalink and gene–disease heading."""
+
+    def __init__(self):
+        super().__init__()
+        self.links = []
+        self.headings = []
+        self.in_heading = False
+
+    def handle_starttag(self, tag, attrs):
+        fields = dict(attrs)
+        if tag == "input" and fields.get("type") == "hidden" and fields.get("name") == "link":
+            self.links.append(fields.get("value"))
+        if tag == "h3" and not attrs:
+            self.in_heading = True
+            self.headings.append("")
+
+    def handle_data(self, data):
+        if self.in_heading:
+            self.headings[-1] += data
+
+    def handle_endtag(self, tag):
+        if tag == "h3":
+            self.in_heading = False
+
+
 class PlainText(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -167,7 +194,11 @@ def resolve(key, original, snapshot):
     result = {"id": key, "original": original, "identity": "unresolved", "metadata": {},
               "requests": [], "passages": [], "flags": [], "notes": []}
     kind, value = key.split(":", 1)
-    if kind not in {"doi", "pmid", "pmc", "geo"}:
+    clingen = kind == "url" and re.fullmatch(
+        r"https://search\.clinicalgenome\.org/kb/gene-validity/CGGV%3Aassertion_"
+        r"[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}(?:-\d{4}-\d{2}-\d{2}T\d{6}\.\d{3}Z)?", value
+    )
+    if not clingen and kind not in {"doi", "pmid", "pmc", "geo"}:
         result["notes"].append("Identifier or source requires manual resolution")
         return result
 
@@ -189,6 +220,18 @@ def resolve(key, original, snapshot):
         for field, value in result["metadata"].items():
             if value:
                 add("bibliographic_record", field, str(value), url)
+
+    if clingen:
+        page = ClinGenPage()
+        page.feed(read(value, lambda body: body.decode("utf-8"), ""))
+        page.close()
+        if page.links == [value] and len(page.headings) == 1 and " - " in page.headings[0]:
+            result["identity"] = "verified"
+            result["metadata"]["title"] = page.headings[0].strip()
+            add_metadata(value)
+        else:
+            result["notes"].append("No unique matching ClinGen assertion link and heading")
+        return result
 
     if kind == "geo":
         url = f"{GEO}?" + urlencode({"acc": value, "targ": "self", "view": "brief", "form": "text"})

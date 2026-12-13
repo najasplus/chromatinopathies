@@ -5,7 +5,7 @@ from urllib.parse import parse_qs, unquote, urlsplit
 
 DOI = r"10\.\d{4,9}/[^\s<>\u201d\"|*]+"
 IDENTIFIER = re.compile(
-    rf"\b(?:PMID\s*:\s*\d+|PMC\d+|GSE\d+|(?:doi:\s*)?{DOI})", re.I
+    rf"\b(?:PMID(?:\s*:\s*|\s+)(?:\*\*\d+\*\*|\d+\b)|PMC\d+|GSE\d+|(?:doi:\s*)?{DOI})", re.I
 )
 CITATION = re.compile(
     r"\[([^\[\]\n]+)\]\(<?(https?://(?:[^\s<>()]|\([^\s<>()]*\))+)>?(?:\s+\"[^\"]*\")?\)"
@@ -52,8 +52,9 @@ def identifier(value):
     value = re.sub(r"[\s*]", "", value).rstrip(".,;")
     while value.endswith(")") and value.count(")") > value.count("("):
         value = value[:-1].rstrip(".,;")
-    if re.fullmatch(r"PMID:\d+", value, re.I):
-        return value.lower()
+    pmid = re.fullmatch(r"PMID:?(\d+)", value, re.I)
+    if pmid:
+        return f"pmid:{pmid[1]}"
     if re.fullmatch(r"PMC\d+", value, re.I):
         return f"pmc:{value.upper()}"
     if re.fullmatch(r"GSE\d+", value, re.I):
