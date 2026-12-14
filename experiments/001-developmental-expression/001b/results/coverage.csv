@@ -1,0 +1,526 @@
+tissue,week,cell_type,size,median,donors,donors_ge30,donors_ge50,tissue_ontology_term_id,cell_type_ontology_term_id,development_stage,development_stage_ontology_term_id
+heart,12,smooth muscle cell,330,392.0,1,1,1,UBERON:0000948,CL:0000192,12th week post-fertilization stage,HsapDv:0000049
+heart,12,stromal cell,1453,400.0,1,1,1,UBERON:0000948,CL:0000499,12th week post-fertilization stage,HsapDv:0000049
+heart,12,megakaryocyte,38,515.0,1,1,0,UBERON:0000948,CL:0000556,12th week post-fertilization stage,HsapDv:0000049
+heart,12,cardiac muscle cell,8485,470.0,1,1,1,UBERON:0000948,CL:0000746,12th week post-fertilization stage,HsapDv:0000049
+heart,12,myeloid cell,57,368.0,1,1,1,UBERON:0000948,CL:0000763,12th week post-fertilization stage,HsapDv:0000049
+heart,12,innate lymphoid cell,16,,1,0,0,UBERON:0000948,CL:0001065,12th week post-fertilization stage,HsapDv:0000049
+heart,12,regular atrial cardiac myocyte,4,,1,0,0,UBERON:0000948,CL:0002129,12th week post-fertilization stage,HsapDv:0000049
+heart,12,endothelial cell of lymphatic vessel,68,434.0,1,1,1,UBERON:0000948,CL:0002138,12th week post-fertilization stage,HsapDv:0000049
+heart,12,endothelial cell of vascular tree,880,404.0,1,1,1,UBERON:0000948,CL:0002139,12th week post-fertilization stage,HsapDv:0000049
+heart,12,endocardial cell,621,559.0,1,1,1,UBERON:0000948,CL:0002350,12th week post-fertilization stage,HsapDv:0000049
+heart,12,Schwann cell,70,377.0,1,1,1,UBERON:0000948,CL:0002573,12th week post-fertilization stage,HsapDv:0000049
+heart,12,visceromotor neuron,20,,1,0,0,UBERON:0000948,CL:0005025,12th week post-fertilization stage,HsapDv:0000049
+heart,12,epicardial adipocyte,111,733.0,1,1,1,UBERON:0000948,CL:1000309,12th week post-fertilization stage,HsapDv:0000049
+heart,12,dermis microvascular lymphatic vessel endothelial cell,76,694.0,1,1,1,UBERON:0000948,CL:2000041,12th week post-fertilization stage,HsapDv:0000049
+heart,12,ventricular cardiac muscle cell,9,,1,0,0,UBERON:0000948,CL:2000046,12th week post-fertilization stage,HsapDv:0000049
+heart,13,smooth muscle cell,77,288.0,1,1,1,UBERON:0000948,CL:0000192,13th week post-fertilization stage,HsapDv:0000050
+heart,13,stromal cell,293,310.0,1,1,1,UBERON:0000948,CL:0000499,13th week post-fertilization stage,HsapDv:0000050
+heart,13,megakaryocyte,10,,1,0,0,UBERON:0000948,CL:0000556,13th week post-fertilization stage,HsapDv:0000050
+heart,13,cardiac muscle cell,4302,352.0,1,1,1,UBERON:0000948,CL:0000746,13th week post-fertilization stage,HsapDv:0000050
+heart,13,myeloid cell,21,,1,0,0,UBERON:0000948,CL:0000763,13th week post-fertilization stage,HsapDv:0000050
+heart,13,innate lymphoid cell,4,,1,0,0,UBERON:0000948,CL:0001065,13th week post-fertilization stage,HsapDv:0000050
+heart,13,regular atrial cardiac myocyte,11,,1,0,0,UBERON:0000948,CL:0002129,13th week post-fertilization stage,HsapDv:0000050
+heart,13,endothelial cell of lymphatic vessel,44,316.0,1,1,0,UBERON:0000948,CL:0002138,13th week post-fertilization stage,HsapDv:0000050
+heart,13,endothelial cell of vascular tree,168,310.5,1,1,1,UBERON:0000948,CL:0002139,13th week post-fertilization stage,HsapDv:0000050
+heart,13,endocardial cell,308,363.5,1,1,1,UBERON:0000948,CL:0002350,13th week post-fertilization stage,HsapDv:0000050
+heart,13,Schwann cell,18,,1,0,0,UBERON:0000948,CL:0002573,13th week post-fertilization stage,HsapDv:0000050
+heart,13,visceromotor neuron,14,,1,0,0,UBERON:0000948,CL:0005025,13th week post-fertilization stage,HsapDv:0000050
+heart,13,epicardial adipocyte,49,418.0,1,1,0,UBERON:0000948,CL:1000309,13th week post-fertilization stage,HsapDv:0000050
+heart,13,dermis microvascular lymphatic vessel endothelial cell,36,373.0,1,1,0,UBERON:0000948,CL:2000041,13th week post-fertilization stage,HsapDv:0000050
+heart,13,ventricular cardiac muscle cell,23,,1,0,0,UBERON:0000948,CL:2000046,13th week post-fertilization stage,HsapDv:0000050
+heart,15,smooth muscle cell,766,304.5,2,2,2,UBERON:0000948,CL:0000192,15th week post-fertilization stage,HsapDv:0000052
+heart,15,stromal cell,5926,338.0,2,2,2,UBERON:0000948,CL:0000499,15th week post-fertilization stage,HsapDv:0000052
+heart,15,megakaryocyte,167,398.0,2,2,2,UBERON:0000948,CL:0000556,15th week post-fertilization stage,HsapDv:0000052
+heart,15,cardiac muscle cell,25913,374.0,2,2,2,UBERON:0000948,CL:0000746,15th week post-fertilization stage,HsapDv:0000052
+heart,15,myeloid cell,519,320.0,2,2,2,UBERON:0000948,CL:0000763,15th week post-fertilization stage,HsapDv:0000052
+heart,15,erythroblast,2,,1,0,0,UBERON:0000948,CL:0000765,15th week post-fertilization stage,HsapDv:0000052
+heart,15,innate lymphoid cell,726,321.0,2,2,2,UBERON:0000948,CL:0001065,15th week post-fertilization stage,HsapDv:0000052
+heart,15,regular atrial cardiac myocyte,34,366.5,2,0,0,UBERON:0000948,CL:0002129,15th week post-fertilization stage,HsapDv:0000052
+heart,15,endothelial cell of lymphatic vessel,361,362.0,2,2,2,UBERON:0000948,CL:0002138,15th week post-fertilization stage,HsapDv:0000052
+heart,15,endothelial cell of vascular tree,1962,320.0,2,2,2,UBERON:0000948,CL:0002139,15th week post-fertilization stage,HsapDv:0000052
+heart,15,endocardial cell,3938,395.0,2,2,2,UBERON:0000948,CL:0002350,15th week post-fertilization stage,HsapDv:0000052
+heart,15,Schwann cell,250,317.5,2,2,2,UBERON:0000948,CL:0002573,15th week post-fertilization stage,HsapDv:0000052
+heart,15,visceromotor neuron,230,686.0,2,2,2,UBERON:0000948,CL:0005025,15th week post-fertilization stage,HsapDv:0000052
+heart,15,epicardial adipocyte,1124,472.5,2,2,2,UBERON:0000948,CL:1000309,15th week post-fertilization stage,HsapDv:0000052
+heart,15,dermis microvascular lymphatic vessel endothelial cell,318,445.0,2,2,2,UBERON:0000948,CL:2000041,15th week post-fertilization stage,HsapDv:0000052
+heart,15,ventricular cardiac muscle cell,40,323.0,2,0,0,UBERON:0000948,CL:2000046,15th week post-fertilization stage,HsapDv:0000052
+heart,16,smooth muscle cell,222,310.5,2,2,2,UBERON:0000948,CL:0000192,16th week post-fertilization stage,HsapDv:0000053
+heart,16,stromal cell,1378,354.0,2,2,2,UBERON:0000948,CL:0000499,16th week post-fertilization stage,HsapDv:0000053
+heart,16,megakaryocyte,36,369.5,2,0,0,UBERON:0000948,CL:0000556,16th week post-fertilization stage,HsapDv:0000053
+heart,16,cardiac muscle cell,9943,397.0,2,2,2,UBERON:0000948,CL:0000746,16th week post-fertilization stage,HsapDv:0000053
+heart,16,myeloid cell,67,306.0,2,1,1,UBERON:0000948,CL:0000763,16th week post-fertilization stage,HsapDv:0000053
+heart,16,innate lymphoid cell,51,303.0,2,1,0,UBERON:0000948,CL:0001065,16th week post-fertilization stage,HsapDv:0000053
+heart,16,regular atrial cardiac myocyte,15,,2,0,0,UBERON:0000948,CL:0002129,16th week post-fertilization stage,HsapDv:0000053
+heart,16,endothelial cell of lymphatic vessel,36,445.5,2,0,0,UBERON:0000948,CL:0002138,16th week post-fertilization stage,HsapDv:0000053
+heart,16,endothelial cell of vascular tree,458,338.5,2,2,2,UBERON:0000948,CL:0002139,16th week post-fertilization stage,HsapDv:0000053
+heart,16,endocardial cell,735,433.0,2,2,2,UBERON:0000948,CL:0002350,16th week post-fertilization stage,HsapDv:0000053
+heart,16,Schwann cell,35,356.0,2,0,0,UBERON:0000948,CL:0002573,16th week post-fertilization stage,HsapDv:0000053
+heart,16,visceromotor neuron,27,,2,0,0,UBERON:0000948,CL:0005025,16th week post-fertilization stage,HsapDv:0000053
+heart,16,epicardial adipocyte,147,475.0,2,2,2,UBERON:0000948,CL:1000309,16th week post-fertilization stage,HsapDv:0000053
+heart,16,dermis microvascular lymphatic vessel endothelial cell,32,486.5,2,0,0,UBERON:0000948,CL:2000041,16th week post-fertilization stage,HsapDv:0000053
+heart,16,ventricular cardiac muscle cell,31,386.0,2,0,0,UBERON:0000948,CL:2000046,16th week post-fertilization stage,HsapDv:0000053
+heart,17,smooth muscle cell,641,312.0,3,3,3,UBERON:0000948,CL:0000192,17th week post-fertilization stage,HsapDv:0000054
+heart,17,stromal cell,3698,349.0,3,3,3,UBERON:0000948,CL:0000499,17th week post-fertilization stage,HsapDv:0000054
+heart,17,megakaryocyte,110,382.0,3,1,1,UBERON:0000948,CL:0000556,17th week post-fertilization stage,HsapDv:0000054
+heart,17,cardiac muscle cell,18967,372.0,3,3,3,UBERON:0000948,CL:0000746,17th week post-fertilization stage,HsapDv:0000054
+heart,17,myeloid cell,376,325.5,3,3,2,UBERON:0000948,CL:0000763,17th week post-fertilization stage,HsapDv:0000054
+heart,17,erythroblast,4,,2,0,0,UBERON:0000948,CL:0000765,17th week post-fertilization stage,HsapDv:0000054
+heart,17,innate lymphoid cell,551,307.0,3,2,2,UBERON:0000948,CL:0001065,17th week post-fertilization stage,HsapDv:0000054
+heart,17,regular atrial cardiac myocyte,38,378.0,3,0,0,UBERON:0000948,CL:0002129,17th week post-fertilization stage,HsapDv:0000054
+heart,17,endothelial cell of lymphatic vessel,139,355.0,3,3,1,UBERON:0000948,CL:0002138,17th week post-fertilization stage,HsapDv:0000054
+heart,17,endothelial cell of vascular tree,1443,322.0,3,3,3,UBERON:0000948,CL:0002139,17th week post-fertilization stage,HsapDv:0000054
+heart,17,endocardial cell,1796,391.0,3,3,3,UBERON:0000948,CL:0002350,17th week post-fertilization stage,HsapDv:0000054
+heart,17,Schwann cell,162,323.0,3,2,2,UBERON:0000948,CL:0002573,17th week post-fertilization stage,HsapDv:0000054
+heart,17,visceromotor neuron,57,1040.0,3,1,0,UBERON:0000948,CL:0005025,17th week post-fertilization stage,HsapDv:0000054
+heart,17,epicardial adipocyte,460,410.5,3,3,3,UBERON:0000948,CL:1000309,17th week post-fertilization stage,HsapDv:0000054
+heart,17,dermis microvascular lymphatic vessel endothelial cell,141,511.0,3,3,1,UBERON:0000948,CL:2000041,17th week post-fertilization stage,HsapDv:0000054
+heart,17,ventricular cardiac muscle cell,61,411.0,3,1,0,UBERON:0000948,CL:2000046,17th week post-fertilization stage,HsapDv:0000054
+eye,13,bipolar neuron,341,334.0,2,1,1,UBERON:0000970,CL:0000103,13th week post-fertilization stage,HsapDv:0000050
+eye,13,astrocyte,65,358.0,2,1,1,UBERON:0000970,CL:0000127,13th week post-fertilization stage,HsapDv:0000050
+eye,13,microglial cell,30,337.0,2,0,0,UBERON:0000970,CL:0000129,13th week post-fertilization stage,HsapDv:0000050
+eye,13,cell of skeletal muscle,146,414.0,2,1,1,UBERON:0000970,CL:0000188,13th week post-fertilization stage,HsapDv:0000050
+eye,13,smooth muscle cell,8,,2,0,0,UBERON:0000970,CL:0000192,13th week post-fertilization stage,HsapDv:0000050
+eye,13,photoreceptor cell,2883,337.0,2,2,2,UBERON:0000970,CL:0000210,13th week post-fertilization stage,HsapDv:0000050
+eye,13,ganglion interneuron,677,537.0,2,2,2,UBERON:0000970,CL:0000397,13th week post-fertilization stage,HsapDv:0000050
+eye,13,stromal cell,513,340.0,2,2,2,UBERON:0000970,CL:0000499,13th week post-fertilization stage,HsapDv:0000050
+eye,13,amacrine cell,1692,335.0,2,2,2,UBERON:0000970,CL:0000561,13th week post-fertilization stage,HsapDv:0000050
+eye,13,corneal epithelial cell,26,,2,0,0,UBERON:0000970,CL:0000575,13th week post-fertilization stage,HsapDv:0000050
+eye,13,Mueller cell,4165,328.0,2,2,2,UBERON:0000970,CL:0000636,13th week post-fertilization stage,HsapDv:0000050
+eye,13,retinal ganglion cell,4004,456.0,2,2,2,UBERON:0000970,CL:0000740,13th week post-fertilization stage,HsapDv:0000050
+eye,13,retina horizontal cell,606,343.0,2,2,2,UBERON:0000970,CL:0000745,13th week post-fertilization stage,HsapDv:0000050
+eye,13,endothelial cell of vascular tree,63,356.0,2,1,1,UBERON:0000970,CL:0002139,13th week post-fertilization stage,HsapDv:0000050
+eye,13,retinal pigment epithelial cell,195,374.0,2,2,1,UBERON:0000970,CL:0002586,13th week post-fertilization stage,HsapDv:0000050
+eye,13,lens fiber cell,79,612.0,2,1,1,UBERON:0000970,CL:0011004,13th week post-fertilization stage,HsapDv:0000050
+eye,16,bipolar neuron,705,358.0,2,2,2,UBERON:0000970,CL:0000103,16th week post-fertilization stage,HsapDv:0000053
+eye,16,astrocyte,104,410.5,2,2,1,UBERON:0000970,CL:0000127,16th week post-fertilization stage,HsapDv:0000053
+eye,16,microglial cell,50,377.5,2,1,0,UBERON:0000970,CL:0000129,16th week post-fertilization stage,HsapDv:0000053
+eye,16,cell of skeletal muscle,2,,2,0,0,UBERON:0000970,CL:0000188,16th week post-fertilization stage,HsapDv:0000053
+eye,16,smooth muscle cell,35,372.0,2,1,0,UBERON:0000970,CL:0000192,16th week post-fertilization stage,HsapDv:0000053
+eye,16,photoreceptor cell,7943,343.0,2,2,2,UBERON:0000970,CL:0000210,16th week post-fertilization stage,HsapDv:0000053
+eye,16,ganglion interneuron,585,779.0,2,2,2,UBERON:0000970,CL:0000397,16th week post-fertilization stage,HsapDv:0000053
+eye,16,stromal cell,432,332.0,2,2,2,UBERON:0000970,CL:0000499,16th week post-fertilization stage,HsapDv:0000053
+eye,16,amacrine cell,5190,393.0,2,2,2,UBERON:0000970,CL:0000561,16th week post-fertilization stage,HsapDv:0000053
+eye,16,corneal epithelial cell,55,604.0,2,1,0,UBERON:0000970,CL:0000575,16th week post-fertilization stage,HsapDv:0000053
+eye,16,Mueller cell,8863,350.0,2,2,2,UBERON:0000970,CL:0000636,16th week post-fertilization stage,HsapDv:0000053
+eye,16,retinal ganglion cell,3629,637.0,2,2,2,UBERON:0000970,CL:0000740,16th week post-fertilization stage,HsapDv:0000053
+eye,16,retina horizontal cell,1458,393.0,2,2,2,UBERON:0000970,CL:0000745,16th week post-fertilization stage,HsapDv:0000053
+eye,16,endothelial cell of vascular tree,119,379.0,2,2,2,UBERON:0000970,CL:0002139,16th week post-fertilization stage,HsapDv:0000053
+eye,16,retinal pigment epithelial cell,417,359.0,2,2,2,UBERON:0000970,CL:0002586,16th week post-fertilization stage,HsapDv:0000053
+eye,16,lens fiber cell,109,762.0,2,1,1,UBERON:0000970,CL:0011004,16th week post-fertilization stage,HsapDv:0000053
+eye,18,bipolar neuron,161,331.0,1,1,1,UBERON:0000970,CL:0000103,18th week post-fertilization stage,HsapDv:0000055
+eye,18,astrocyte,12,,1,0,0,UBERON:0000970,CL:0000127,18th week post-fertilization stage,HsapDv:0000055
+eye,18,microglial cell,8,,1,0,0,UBERON:0000970,CL:0000129,18th week post-fertilization stage,HsapDv:0000055
+eye,18,smooth muscle cell,2,,1,0,0,UBERON:0000970,CL:0000192,18th week post-fertilization stage,HsapDv:0000055
+eye,18,photoreceptor cell,1572,310.0,1,1,1,UBERON:0000970,CL:0000210,18th week post-fertilization stage,HsapDv:0000055
+eye,18,ganglion interneuron,136,676.0,1,1,1,UBERON:0000970,CL:0000397,18th week post-fertilization stage,HsapDv:0000055
+eye,18,stromal cell,104,294.0,1,1,1,UBERON:0000970,CL:0000499,18th week post-fertilization stage,HsapDv:0000055
+eye,18,amacrine cell,1265,343.0,1,1,1,UBERON:0000970,CL:0000561,18th week post-fertilization stage,HsapDv:0000055
+eye,18,corneal epithelial cell,23,,1,0,0,UBERON:0000970,CL:0000575,18th week post-fertilization stage,HsapDv:0000055
+eye,18,Mueller cell,1837,309.0,1,1,1,UBERON:0000970,CL:0000636,18th week post-fertilization stage,HsapDv:0000055
+eye,18,retinal ganglion cell,1112,519.0,1,1,1,UBERON:0000970,CL:0000740,18th week post-fertilization stage,HsapDv:0000055
+eye,18,retina horizontal cell,236,324.5,1,1,1,UBERON:0000970,CL:0000745,18th week post-fertilization stage,HsapDv:0000055
+eye,18,endothelial cell of vascular tree,29,,1,0,0,UBERON:0000970,CL:0002139,18th week post-fertilization stage,HsapDv:0000055
+eye,18,retinal pigment epithelial cell,92,343.0,1,1,1,UBERON:0000970,CL:0002586,18th week post-fertilization stage,HsapDv:0000055
+eye,18,lens fiber cell,58,677.0,1,1,1,UBERON:0000970,CL:0011004,18th week post-fertilization stage,HsapDv:0000055
+muscle organ,12,cell of skeletal muscle,1128,434.5,2,2,2,UBERON:0001630,CL:0000188,12th week post-fertilization stage,HsapDv:0000049
+muscle organ,12,smooth muscle cell,98,359.5,2,2,1,UBERON:0001630,CL:0000192,12th week post-fertilization stage,HsapDv:0000049
+muscle organ,12,stromal cell,1218,344.0,2,2,2,UBERON:0001630,CL:0000499,12th week post-fertilization stage,HsapDv:0000049
+muscle organ,12,megakaryocyte,3,,1,0,0,UBERON:0001630,CL:0000556,12th week post-fertilization stage,HsapDv:0000049
+muscle organ,12,skeletal muscle satellite cell,1095,341.0,2,2,2,UBERON:0001630,CL:0000594,12th week post-fertilization stage,HsapDv:0000049
+muscle organ,12,myeloid cell,19,,2,0,0,UBERON:0001630,CL:0000763,12th week post-fertilization stage,HsapDv:0000049
+muscle organ,12,erythroblast,10,,2,0,0,UBERON:0001630,CL:0000765,12th week post-fertilization stage,HsapDv:0000049
+muscle organ,12,innate lymphoid cell,5,,2,0,0,UBERON:0001630,CL:0001065,12th week post-fertilization stage,HsapDv:0000049
+muscle organ,12,endothelial cell of lymphatic vessel,21,,2,0,0,UBERON:0001630,CL:0002138,12th week post-fertilization stage,HsapDv:0000049
+muscle organ,12,endothelial cell of vascular tree,339,432.0,2,2,2,UBERON:0001630,CL:0002139,12th week post-fertilization stage,HsapDv:0000049
+muscle organ,12,Schwann cell,40,366.5,2,0,0,UBERON:0001630,CL:0002573,12th week post-fertilization stage,HsapDv:0000049
+muscle organ,13,cell of skeletal muscle,933,347.0,1,1,1,UBERON:0001630,CL:0000188,13th week post-fertilization stage,HsapDv:0000050
+muscle organ,13,smooth muscle cell,41,272.0,1,1,0,UBERON:0001630,CL:0000192,13th week post-fertilization stage,HsapDv:0000050
+muscle organ,13,stromal cell,478,306.0,1,1,1,UBERON:0001630,CL:0000499,13th week post-fertilization stage,HsapDv:0000050
+muscle organ,13,megakaryocyte,1,,1,0,0,UBERON:0001630,CL:0000556,13th week post-fertilization stage,HsapDv:0000050
+muscle organ,13,skeletal muscle satellite cell,126,287.0,1,1,1,UBERON:0001630,CL:0000594,13th week post-fertilization stage,HsapDv:0000050
+muscle organ,13,myeloid cell,17,,1,0,0,UBERON:0001630,CL:0000763,13th week post-fertilization stage,HsapDv:0000050
+muscle organ,13,erythroblast,1,,1,0,0,UBERON:0001630,CL:0000765,13th week post-fertilization stage,HsapDv:0000050
+muscle organ,13,innate lymphoid cell,2,,1,0,0,UBERON:0001630,CL:0001065,13th week post-fertilization stage,HsapDv:0000050
+muscle organ,13,endothelial cell of lymphatic vessel,9,,1,0,0,UBERON:0001630,CL:0002138,13th week post-fertilization stage,HsapDv:0000050
+muscle organ,13,endothelial cell of vascular tree,147,318.0,1,1,1,UBERON:0001630,CL:0002139,13th week post-fertilization stage,HsapDv:0000050
+muscle organ,13,Schwann cell,13,,1,0,0,UBERON:0001630,CL:0002573,13th week post-fertilization stage,HsapDv:0000050
+muscle organ,15,cell of skeletal muscle,6246,433.0,2,2,2,UBERON:0001630,CL:0000188,15th week post-fertilization stage,HsapDv:0000052
+muscle organ,15,smooth muscle cell,236,352.5,2,1,1,UBERON:0001630,CL:0000192,15th week post-fertilization stage,HsapDv:0000052
+muscle organ,15,stromal cell,3972,376.0,2,2,2,UBERON:0001630,CL:0000499,15th week post-fertilization stage,HsapDv:0000052
+muscle organ,15,megakaryocyte,4,,2,0,0,UBERON:0001630,CL:0000556,15th week post-fertilization stage,HsapDv:0000052
+muscle organ,15,skeletal muscle satellite cell,2552,341.0,2,2,2,UBERON:0001630,CL:0000594,15th week post-fertilization stage,HsapDv:0000052
+muscle organ,15,myeloid cell,86,284.5,2,1,1,UBERON:0001630,CL:0000763,15th week post-fertilization stage,HsapDv:0000052
+muscle organ,15,erythroblast,11,,2,0,0,UBERON:0001630,CL:0000765,15th week post-fertilization stage,HsapDv:0000052
+muscle organ,15,innate lymphoid cell,29,,2,0,0,UBERON:0001630,CL:0001065,15th week post-fertilization stage,HsapDv:0000052
+muscle organ,15,endothelial cell of lymphatic vessel,59,445.0,2,1,1,UBERON:0001630,CL:0002138,15th week post-fertilization stage,HsapDv:0000052
+muscle organ,15,endothelial cell of vascular tree,888,397.0,2,2,2,UBERON:0001630,CL:0002139,15th week post-fertilization stage,HsapDv:0000052
+muscle organ,15,Schwann cell,71,366.0,2,1,1,UBERON:0001630,CL:0002573,15th week post-fertilization stage,HsapDv:0000052
+muscle organ,16,cell of skeletal muscle,3373,456.0,1,1,1,UBERON:0001630,CL:0000188,16th week post-fertilization stage,HsapDv:0000053
+muscle organ,16,smooth muscle cell,129,347.0,1,1,1,UBERON:0001630,CL:0000192,16th week post-fertilization stage,HsapDv:0000053
+muscle organ,16,stromal cell,1669,366.0,1,1,1,UBERON:0001630,CL:0000499,16th week post-fertilization stage,HsapDv:0000053
+muscle organ,16,megakaryocyte,1,,1,0,0,UBERON:0001630,CL:0000556,16th week post-fertilization stage,HsapDv:0000053
+muscle organ,16,skeletal muscle satellite cell,1091,326.0,1,1,1,UBERON:0001630,CL:0000594,16th week post-fertilization stage,HsapDv:0000053
+muscle organ,16,myeloid cell,125,321.0,1,1,1,UBERON:0001630,CL:0000763,16th week post-fertilization stage,HsapDv:0000053
+muscle organ,16,erythroblast,12,,1,0,0,UBERON:0001630,CL:0000765,16th week post-fertilization stage,HsapDv:0000053
+muscle organ,16,innate lymphoid cell,43,334.0,1,1,0,UBERON:0001630,CL:0001065,16th week post-fertilization stage,HsapDv:0000053
+muscle organ,16,endothelial cell of lymphatic vessel,17,,1,0,0,UBERON:0001630,CL:0002138,16th week post-fertilization stage,HsapDv:0000053
+muscle organ,16,endothelial cell of vascular tree,474,381.5,1,1,1,UBERON:0001630,CL:0002139,16th week post-fertilization stage,HsapDv:0000053
+muscle organ,16,Schwann cell,43,350.0,1,1,0,UBERON:0001630,CL:0002573,16th week post-fertilization stage,HsapDv:0000053
+muscle organ,17,cell of skeletal muscle,1688,400.0,2,2,2,UBERON:0001630,CL:0000188,17th week post-fertilization stage,HsapDv:0000054
+muscle organ,17,smooth muscle cell,71,354.0,2,1,0,UBERON:0001630,CL:0000192,17th week post-fertilization stage,HsapDv:0000054
+muscle organ,17,stromal cell,1456,352.0,2,2,2,UBERON:0001630,CL:0000499,17th week post-fertilization stage,HsapDv:0000054
+muscle organ,17,megakaryocyte,3,,2,0,0,UBERON:0001630,CL:0000556,17th week post-fertilization stage,HsapDv:0000054
+muscle organ,17,skeletal muscle satellite cell,391,330.0,2,2,2,UBERON:0001630,CL:0000594,17th week post-fertilization stage,HsapDv:0000054
+muscle organ,17,myeloid cell,37,305.0,2,0,0,UBERON:0001630,CL:0000763,17th week post-fertilization stage,HsapDv:0000054
+muscle organ,17,erythroblast,4,,2,0,0,UBERON:0001630,CL:0000765,17th week post-fertilization stage,HsapDv:0000054
+muscle organ,17,innate lymphoid cell,9,,2,0,0,UBERON:0001630,CL:0001065,17th week post-fertilization stage,HsapDv:0000054
+muscle organ,17,endothelial cell of lymphatic vessel,9,,2,0,0,UBERON:0001630,CL:0002138,17th week post-fertilization stage,HsapDv:0000054
+muscle organ,17,endothelial cell of vascular tree,243,375.0,2,2,2,UBERON:0001630,CL:0002139,17th week post-fertilization stage,HsapDv:0000054
+muscle organ,17,Schwann cell,86,359.0,2,1,1,UBERON:0001630,CL:0002573,17th week post-fertilization stage,HsapDv:0000054
+telencephalon,12,astrocyte,19506,939.0,1,1,1,UBERON:0001893,CL:0000127,12th week post-fertilization stage,HsapDv:0000049
+telencephalon,12,oligodendrocyte,7661,999.0,1,1,1,UBERON:0001893,CL:0000128,12th week post-fertilization stage,HsapDv:0000049
+telencephalon,12,microglial cell,1791,561.0,1,1,1,UBERON:0001893,CL:0000129,12th week post-fertilization stage,HsapDv:0000049
+telencephalon,12,neuron,29803,1934.0,1,1,1,UBERON:0001893,CL:0000540,12th week post-fertilization stage,HsapDv:0000049
+telencephalon,12,megakaryocyte,10,,1,0,0,UBERON:0001893,CL:0000556,12th week post-fertilization stage,HsapDv:0000049
+telencephalon,12,GABAergic neuron,138536,1139.0,1,1,1,UBERON:0001893,CL:0000617,12th week post-fertilization stage,HsapDv:0000049
+telencephalon,12,glutamatergic neuron,247566,703.0,1,1,1,UBERON:0001893,CL:0000679,12th week post-fertilization stage,HsapDv:0000049
+telencephalon,12,endothelial cell of vascular tree,3370,682.5,1,1,1,UBERON:0001893,CL:0002139,12th week post-fertilization stage,HsapDv:0000049
+telencephalon,15,astrocyte,18751,704.0,2,2,2,UBERON:0001893,CL:0000127,15th week post-fertilization stage,HsapDv:0000052
+telencephalon,15,oligodendrocyte,6996,710.5,2,2,2,UBERON:0001893,CL:0000128,15th week post-fertilization stage,HsapDv:0000052
+telencephalon,15,microglial cell,1854,485.5,2,2,2,UBERON:0001893,CL:0000129,15th week post-fertilization stage,HsapDv:0000052
+telencephalon,15,neuron,25124,1755.0,2,1,1,UBERON:0001893,CL:0000540,15th week post-fertilization stage,HsapDv:0000052
+telencephalon,15,megakaryocyte,21,,2,0,0,UBERON:0001893,CL:0000556,15th week post-fertilization stage,HsapDv:0000052
+telencephalon,15,GABAergic neuron,160981,610.0,2,2,2,UBERON:0001893,CL:0000617,15th week post-fertilization stage,HsapDv:0000052
+telencephalon,15,glutamatergic neuron,717919,749.0,2,2,2,UBERON:0001893,CL:0000679,15th week post-fertilization stage,HsapDv:0000052
+telencephalon,15,endothelial cell of vascular tree,4751,641.0,2,2,2,UBERON:0001893,CL:0002139,15th week post-fertilization stage,HsapDv:0000052
+telencephalon,16,astrocyte,1607,404.0,2,2,2,UBERON:0001893,CL:0000127,16th week post-fertilization stage,HsapDv:0000053
+telencephalon,16,oligodendrocyte,960,431.5,2,2,2,UBERON:0001893,CL:0000128,16th week post-fertilization stage,HsapDv:0000053
+telencephalon,16,microglial cell,196,357.0,2,2,1,UBERON:0001893,CL:0000129,16th week post-fertilization stage,HsapDv:0000053
+telencephalon,16,neuron,2188,958.0,2,2,2,UBERON:0001893,CL:0000540,16th week post-fertilization stage,HsapDv:0000053
+telencephalon,16,megakaryocyte,2,,1,0,0,UBERON:0001893,CL:0000556,16th week post-fertilization stage,HsapDv:0000053
+telencephalon,16,GABAergic neuron,13243,399.0,2,2,2,UBERON:0001893,CL:0000617,16th week post-fertilization stage,HsapDv:0000053
+telencephalon,16,glutamatergic neuron,146405,447.0,2,2,2,UBERON:0001893,CL:0000679,16th week post-fertilization stage,HsapDv:0000053
+telencephalon,16,endothelial cell of vascular tree,431,450.0,2,2,2,UBERON:0001893,CL:0002139,16th week post-fertilization stage,HsapDv:0000053
+telencephalon,17,astrocyte,9141,615.0,2,2,2,UBERON:0001893,CL:0000127,17th week post-fertilization stage,HsapDv:0000054
+telencephalon,17,oligodendrocyte,1927,701.0,2,2,2,UBERON:0001893,CL:0000128,17th week post-fertilization stage,HsapDv:0000054
+telencephalon,17,microglial cell,615,490.0,2,1,1,UBERON:0001893,CL:0000129,17th week post-fertilization stage,HsapDv:0000054
+telencephalon,17,neuron,3872,1878.0,2,2,2,UBERON:0001893,CL:0000540,17th week post-fertilization stage,HsapDv:0000054
+telencephalon,17,megakaryocyte,3,,1,0,0,UBERON:0001893,CL:0000556,17th week post-fertilization stage,HsapDv:0000054
+telencephalon,17,GABAergic neuron,36937,643.0,2,2,2,UBERON:0001893,CL:0000617,17th week post-fertilization stage,HsapDv:0000054
+telencephalon,17,glutamatergic neuron,131382,710.0,2,2,2,UBERON:0001893,CL:0000679,17th week post-fertilization stage,HsapDv:0000054
+telencephalon,17,endothelial cell of vascular tree,797,567.0,2,2,2,UBERON:0001893,CL:0002139,17th week post-fertilization stage,HsapDv:0000054
+placenta,12,smooth muscle cell,260,339.0,2,2,2,UBERON:0001987,CL:0000192,12th week post-fertilization stage,HsapDv:0000049
+placenta,12,stromal cell,2757,337.0,2,2,2,UBERON:0001987,CL:0000499,12th week post-fertilization stage,HsapDv:0000049
+placenta,12,syncytiotrophoblast cell,2463,330.0,2,2,2,UBERON:0001987,CL:0000525,12th week post-fertilization stage,HsapDv:0000049
+placenta,12,megakaryocyte,7,,2,0,0,UBERON:0001987,CL:0000556,12th week post-fertilization stage,HsapDv:0000049
+placenta,12,myeloid cell,115,319.0,2,1,1,UBERON:0001987,CL:0000763,12th week post-fertilization stage,HsapDv:0000049
+placenta,12,innate lymphoid cell,43,349.0,1,1,0,UBERON:0001987,CL:0001065,12th week post-fertilization stage,HsapDv:0000049
+placenta,12,endothelial cell of vascular tree,305,321.0,2,2,2,UBERON:0001987,CL:0002139,12th week post-fertilization stage,HsapDv:0000049
+placenta,12,trophoblast giant cell,8,,2,0,0,UBERON:0001987,CL:0002488,12th week post-fertilization stage,HsapDv:0000049
+placenta,12,extravillous trophoblast,425,714.0,2,2,1,UBERON:0001987,CL:0008036,12th week post-fertilization stage,HsapDv:0000049
+placenta,12,chorionic trophoblast cell,138,455.5,2,1,1,UBERON:0001987,CL:0011101,12th week post-fertilization stage,HsapDv:0000049
+placenta,13,smooth muscle cell,183,326.0,1,1,1,UBERON:0001987,CL:0000192,13th week post-fertilization stage,HsapDv:0000050
+placenta,13,stromal cell,1424,338.0,1,1,1,UBERON:0001987,CL:0000499,13th week post-fertilization stage,HsapDv:0000050
+placenta,13,syncytiotrophoblast cell,3130,363.5,1,1,1,UBERON:0001987,CL:0000525,13th week post-fertilization stage,HsapDv:0000050
+placenta,13,megakaryocyte,4,,1,0,0,UBERON:0001987,CL:0000556,13th week post-fertilization stage,HsapDv:0000050
+placenta,13,myeloid cell,21,,1,0,0,UBERON:0001987,CL:0000763,13th week post-fertilization stage,HsapDv:0000050
+placenta,13,innate lymphoid cell,24,,1,0,0,UBERON:0001987,CL:0001065,13th week post-fertilization stage,HsapDv:0000050
+placenta,13,endothelial cell of vascular tree,286,321.5,1,1,1,UBERON:0001987,CL:0002139,13th week post-fertilization stage,HsapDv:0000050
+placenta,13,trophoblast giant cell,215,348.0,1,1,1,UBERON:0001987,CL:0002488,13th week post-fertilization stage,HsapDv:0000050
+placenta,13,extravillous trophoblast,333,404.0,1,1,1,UBERON:0001987,CL:0008036,13th week post-fertilization stage,HsapDv:0000050
+placenta,13,chorionic trophoblast cell,53,342.0,1,1,1,UBERON:0001987,CL:0011101,13th week post-fertilization stage,HsapDv:0000050
+placenta,15,smooth muscle cell,191,311.0,2,1,1,UBERON:0001987,CL:0000192,15th week post-fertilization stage,HsapDv:0000052
+placenta,15,stromal cell,2306,329.0,2,2,2,UBERON:0001987,CL:0000499,15th week post-fertilization stage,HsapDv:0000052
+placenta,15,syncytiotrophoblast cell,4558,332.0,2,2,2,UBERON:0001987,CL:0000525,15th week post-fertilization stage,HsapDv:0000052
+placenta,15,megakaryocyte,9,,1,0,0,UBERON:0001987,CL:0000556,15th week post-fertilization stage,HsapDv:0000052
+placenta,15,myeloid cell,16,,2,0,0,UBERON:0001987,CL:0000763,15th week post-fertilization stage,HsapDv:0000052
+placenta,15,innate lymphoid cell,3,,1,0,0,UBERON:0001987,CL:0001065,15th week post-fertilization stage,HsapDv:0000052
+placenta,15,endothelial cell of vascular tree,434,314.0,2,2,2,UBERON:0001987,CL:0002139,15th week post-fertilization stage,HsapDv:0000052
+placenta,15,trophoblast giant cell,64,320.5,2,1,0,UBERON:0001987,CL:0002488,15th week post-fertilization stage,HsapDv:0000052
+placenta,15,extravillous trophoblast,152,308.5,2,2,2,UBERON:0001987,CL:0008036,15th week post-fertilization stage,HsapDv:0000052
+placenta,15,chorionic trophoblast cell,5,,2,0,0,UBERON:0001987,CL:0011101,15th week post-fertilization stage,HsapDv:0000052
+placenta,16,smooth muscle cell,19,,2,0,0,UBERON:0001987,CL:0000192,16th week post-fertilization stage,HsapDv:0000053
+placenta,16,stromal cell,465,313.0,3,1,1,UBERON:0001987,CL:0000499,16th week post-fertilization stage,HsapDv:0000053
+placenta,16,syncytiotrophoblast cell,810,316.5,3,2,2,UBERON:0001987,CL:0000525,16th week post-fertilization stage,HsapDv:0000053
+placenta,16,myeloid cell,19,,2,0,0,UBERON:0001987,CL:0000763,16th week post-fertilization stage,HsapDv:0000053
+placenta,16,innate lymphoid cell,2,,1,0,0,UBERON:0001987,CL:0001065,16th week post-fertilization stage,HsapDv:0000053
+placenta,16,endothelial cell of vascular tree,80,312.5,2,1,1,UBERON:0001987,CL:0002139,16th week post-fertilization stage,HsapDv:0000053
+placenta,16,trophoblast giant cell,255,363.0,1,1,1,UBERON:0001987,CL:0002488,16th week post-fertilization stage,HsapDv:0000053
+placenta,16,extravillous trophoblast,76,432.5,3,1,0,UBERON:0001987,CL:0008036,16th week post-fertilization stage,HsapDv:0000053
+placenta,16,chorionic trophoblast cell,6,,1,0,0,UBERON:0001987,CL:0011101,16th week post-fertilization stage,HsapDv:0000053
+placenta,17,smooth muscle cell,229,299.0,2,2,1,UBERON:0001987,CL:0000192,17th week post-fertilization stage,HsapDv:0000054
+placenta,17,stromal cell,2128,331.0,3,2,2,UBERON:0001987,CL:0000499,17th week post-fertilization stage,HsapDv:0000054
+placenta,17,syncytiotrophoblast cell,3606,330.0,3,2,2,UBERON:0001987,CL:0000525,17th week post-fertilization stage,HsapDv:0000054
+placenta,17,megakaryocyte,10,,3,0,0,UBERON:0001987,CL:0000556,17th week post-fertilization stage,HsapDv:0000054
+placenta,17,myeloid cell,170,286.0,2,1,1,UBERON:0001987,CL:0000763,17th week post-fertilization stage,HsapDv:0000054
+placenta,17,innate lymphoid cell,393,290.0,2,1,1,UBERON:0001987,CL:0001065,17th week post-fertilization stage,HsapDv:0000054
+placenta,17,endothelial cell of vascular tree,359,319.0,3,2,2,UBERON:0001987,CL:0002139,17th week post-fertilization stage,HsapDv:0000054
+placenta,17,trophoblast giant cell,595,385.0,2,1,1,UBERON:0001987,CL:0002488,17th week post-fertilization stage,HsapDv:0000054
+placenta,17,extravillous trophoblast,549,441.0,3,2,2,UBERON:0001987,CL:0008036,17th week post-fertilization stage,HsapDv:0000054
+placenta,17,chorionic trophoblast cell,85,374.0,3,1,1,UBERON:0001987,CL:0011101,17th week post-fertilization stage,HsapDv:0000054
+cerebellum,12,granule cell,6912,518.0,1,1,1,UBERON:0002037,CL:0000120,12th week post-fertilization stage,HsapDv:0000049
+cerebellum,12,Purkinje cell,45381,801.0,1,1,1,UBERON:0002037,CL:0000121,12th week post-fertilization stage,HsapDv:0000049
+cerebellum,12,stellate neuron,5655,600.0,1,1,1,UBERON:0002037,CL:0000122,12th week post-fertilization stage,HsapDv:0000049
+cerebellum,12,neuron associated cell (sensu Vertebrata),6841,649.0,1,1,1,UBERON:0002037,CL:0000123,12th week post-fertilization stage,HsapDv:0000049
+cerebellum,12,glial cell,6114,487.0,1,1,1,UBERON:0002037,CL:0000125,12th week post-fertilization stage,HsapDv:0000049
+cerebellum,12,macroglial cell,2026,672.0,1,1,1,UBERON:0002037,CL:0000126,12th week post-fertilization stage,HsapDv:0000049
+cerebellum,12,astrocyte,27223,560.0,1,1,1,UBERON:0002037,CL:0000127,12th week post-fertilization stage,HsapDv:0000049
+cerebellum,12,oligodendrocyte,1237,610.0,1,1,1,UBERON:0002037,CL:0000128,12th week post-fertilization stage,HsapDv:0000049
+cerebellum,12,microglial cell,376,417.0,1,1,1,UBERON:0002037,CL:0000129,12th week post-fertilization stage,HsapDv:0000049
+cerebellum,12,inhibitory interneuron,11795,524.0,1,1,1,UBERON:0002037,CL:0000498,12th week post-fertilization stage,HsapDv:0000049
+cerebellum,12,neuron,2864,1004.0,1,1,1,UBERON:0002037,CL:0000540,12th week post-fertilization stage,HsapDv:0000049
+cerebellum,12,endothelial cell of vascular tree,634,685.0,1,1,1,UBERON:0002037,CL:0002139,12th week post-fertilization stage,HsapDv:0000049
+cerebellum,12,unipolar brush cell,2896,386.0,1,1,1,UBERON:0002037,CL:4023161,12th week post-fertilization stage,HsapDv:0000049
+cerebellum,13,granule cell,10429,641.0,1,1,1,UBERON:0002037,CL:0000120,13th week post-fertilization stage,HsapDv:0000050
+cerebellum,13,Purkinje cell,28324,835.0,1,1,1,UBERON:0002037,CL:0000121,13th week post-fertilization stage,HsapDv:0000050
+cerebellum,13,stellate neuron,8301,709.0,1,1,1,UBERON:0002037,CL:0000122,13th week post-fertilization stage,HsapDv:0000050
+cerebellum,13,neuron associated cell (sensu Vertebrata),7984,651.0,1,1,1,UBERON:0002037,CL:0000123,13th week post-fertilization stage,HsapDv:0000050
+cerebellum,13,glial cell,7101,456.0,1,1,1,UBERON:0002037,CL:0000125,13th week post-fertilization stage,HsapDv:0000050
+cerebellum,13,macroglial cell,2198,1054.0,1,1,1,UBERON:0002037,CL:0000126,13th week post-fertilization stage,HsapDv:0000050
+cerebellum,13,astrocyte,35840,521.0,1,1,1,UBERON:0002037,CL:0000127,13th week post-fertilization stage,HsapDv:0000050
+cerebellum,13,oligodendrocyte,1884,581.5,1,1,1,UBERON:0002037,CL:0000128,13th week post-fertilization stage,HsapDv:0000050
+cerebellum,13,microglial cell,595,428.0,1,1,1,UBERON:0002037,CL:0000129,13th week post-fertilization stage,HsapDv:0000050
+cerebellum,13,inhibitory interneuron,20517,636.0,1,1,1,UBERON:0002037,CL:0000498,13th week post-fertilization stage,HsapDv:0000050
+cerebellum,13,neuron,3237,1623.0,1,1,1,UBERON:0002037,CL:0000540,13th week post-fertilization stage,HsapDv:0000050
+cerebellum,13,endothelial cell of vascular tree,506,600.5,1,1,1,UBERON:0002037,CL:0002139,13th week post-fertilization stage,HsapDv:0000050
+cerebellum,13,unipolar brush cell,6845,419.0,1,1,1,UBERON:0002037,CL:4023161,13th week post-fertilization stage,HsapDv:0000050
+cerebellum,15,granule cell,21741,739.0,1,1,1,UBERON:0002037,CL:0000120,15th week post-fertilization stage,HsapDv:0000052
+cerebellum,15,Purkinje cell,80742,1918.5,1,1,1,UBERON:0002037,CL:0000121,15th week post-fertilization stage,HsapDv:0000052
+cerebellum,15,stellate neuron,17332,959.0,1,1,1,UBERON:0002037,CL:0000122,15th week post-fertilization stage,HsapDv:0000052
+cerebellum,15,neuron associated cell (sensu Vertebrata),15664,863.0,1,1,1,UBERON:0002037,CL:0000123,15th week post-fertilization stage,HsapDv:0000052
+cerebellum,15,glial cell,9310,712.0,1,1,1,UBERON:0002037,CL:0000125,15th week post-fertilization stage,HsapDv:0000052
+cerebellum,15,macroglial cell,6308,913.0,1,1,1,UBERON:0002037,CL:0000126,15th week post-fertilization stage,HsapDv:0000052
+cerebellum,15,astrocyte,76749,824.0,1,1,1,UBERON:0002037,CL:0000127,15th week post-fertilization stage,HsapDv:0000052
+cerebellum,15,oligodendrocyte,4269,846.0,1,1,1,UBERON:0002037,CL:0000128,15th week post-fertilization stage,HsapDv:0000052
+cerebellum,15,microglial cell,1503,547.0,1,1,1,UBERON:0002037,CL:0000129,15th week post-fertilization stage,HsapDv:0000052
+cerebellum,15,inhibitory interneuron,35504,736.0,1,1,1,UBERON:0002037,CL:0000498,15th week post-fertilization stage,HsapDv:0000052
+cerebellum,15,neuron,4675,2266.0,1,1,1,UBERON:0002037,CL:0000540,15th week post-fertilization stage,HsapDv:0000052
+cerebellum,15,endothelial cell of vascular tree,1680,867.5,1,1,1,UBERON:0002037,CL:0002139,15th week post-fertilization stage,HsapDv:0000052
+cerebellum,15,unipolar brush cell,14401,470.0,1,1,1,UBERON:0002037,CL:4023161,15th week post-fertilization stage,HsapDv:0000052
+cerebellum,16,granule cell,15762,491.0,1,1,1,UBERON:0002037,CL:0000120,16th week post-fertilization stage,HsapDv:0000053
+cerebellum,16,Purkinje cell,58623,1188.0,1,1,1,UBERON:0002037,CL:0000121,16th week post-fertilization stage,HsapDv:0000053
+cerebellum,16,stellate neuron,13700,627.0,1,1,1,UBERON:0002037,CL:0000122,16th week post-fertilization stage,HsapDv:0000053
+cerebellum,16,neuron associated cell (sensu Vertebrata),10328,507.0,1,1,1,UBERON:0002037,CL:0000123,16th week post-fertilization stage,HsapDv:0000053
+cerebellum,16,glial cell,4891,392.0,1,1,1,UBERON:0002037,CL:0000125,16th week post-fertilization stage,HsapDv:0000053
+cerebellum,16,macroglial cell,5096,650.0,1,1,1,UBERON:0002037,CL:0000126,16th week post-fertilization stage,HsapDv:0000053
+cerebellum,16,astrocyte,38780,427.0,1,1,1,UBERON:0002037,CL:0000127,16th week post-fertilization stage,HsapDv:0000053
+cerebellum,16,oligodendrocyte,2720,512.0,1,1,1,UBERON:0002037,CL:0000128,16th week post-fertilization stage,HsapDv:0000053
+cerebellum,16,microglial cell,618,376.0,1,1,1,UBERON:0002037,CL:0000129,16th week post-fertilization stage,HsapDv:0000053
+cerebellum,16,inhibitory interneuron,22787,548.0,1,1,1,UBERON:0002037,CL:0000498,16th week post-fertilization stage,HsapDv:0000053
+cerebellum,16,neuron,3825,1510.0,1,1,1,UBERON:0002037,CL:0000540,16th week post-fertilization stage,HsapDv:0000053
+cerebellum,16,endothelial cell of vascular tree,1486,663.0,1,1,1,UBERON:0002037,CL:0002139,16th week post-fertilization stage,HsapDv:0000053
+cerebellum,16,unipolar brush cell,9908,404.0,1,1,1,UBERON:0002037,CL:4023161,16th week post-fertilization stage,HsapDv:0000053
+cerebellum,17,granule cell,36273,601.0,1,1,1,UBERON:0002037,CL:0000120,17th week post-fertilization stage,HsapDv:0000054
+cerebellum,17,Purkinje cell,84449,1597.0,1,1,1,UBERON:0002037,CL:0000121,17th week post-fertilization stage,HsapDv:0000054
+cerebellum,17,stellate neuron,15296,738.0,1,1,1,UBERON:0002037,CL:0000122,17th week post-fertilization stage,HsapDv:0000054
+cerebellum,17,neuron associated cell (sensu Vertebrata),22840,612.0,1,1,1,UBERON:0002037,CL:0000123,17th week post-fertilization stage,HsapDv:0000054
+cerebellum,17,glial cell,8873,432.0,1,1,1,UBERON:0002037,CL:0000125,17th week post-fertilization stage,HsapDv:0000054
+cerebellum,17,macroglial cell,7450,804.0,1,1,1,UBERON:0002037,CL:0000126,17th week post-fertilization stage,HsapDv:0000054
+cerebellum,17,astrocyte,111325,590.0,1,1,1,UBERON:0002037,CL:0000127,17th week post-fertilization stage,HsapDv:0000054
+cerebellum,17,oligodendrocyte,5994,713.0,1,1,1,UBERON:0002037,CL:0000128,17th week post-fertilization stage,HsapDv:0000054
+cerebellum,17,microglial cell,1336,395.0,1,1,1,UBERON:0002037,CL:0000129,17th week post-fertilization stage,HsapDv:0000054
+cerebellum,17,inhibitory interneuron,39287,554.0,1,1,1,UBERON:0002037,CL:0000498,17th week post-fertilization stage,HsapDv:0000054
+cerebellum,17,neuron,5121,1854.0,1,1,1,UBERON:0002037,CL:0000540,17th week post-fertilization stage,HsapDv:0000054
+cerebellum,17,endothelial cell of vascular tree,3043,675.0,1,1,1,UBERON:0002037,CL:0002139,17th week post-fertilization stage,HsapDv:0000054
+cerebellum,17,unipolar brush cell,18596,421.0,1,1,1,UBERON:0002037,CL:4023161,17th week post-fertilization stage,HsapDv:0000054
+lung,12,ciliated epithelial cell,74,611.0,1,1,1,UBERON:0002048,CL:0000067,12th week post-fertilization stage,HsapDv:0000049
+lung,12,squamous epithelial cell,1,,1,0,0,UBERON:0002048,CL:0000076,12th week post-fertilization stage,HsapDv:0000049
+lung,12,mesothelial cell,114,401.5,1,1,1,UBERON:0002048,CL:0000077,12th week post-fertilization stage,HsapDv:0000049
+lung,12,neuroendocrine cell,314,464.5,1,1,1,UBERON:0002048,CL:0000165,12th week post-fertilization stage,HsapDv:0000049
+lung,12,stromal cell,18317,372.0,1,1,1,UBERON:0002048,CL:0000499,12th week post-fertilization stage,HsapDv:0000049
+lung,12,megakaryocyte,41,349.0,1,1,0,UBERON:0002048,CL:0000556,12th week post-fertilization stage,HsapDv:0000049
+lung,12,myeloid cell,201,338.0,1,1,1,UBERON:0002048,CL:0000763,12th week post-fertilization stage,HsapDv:0000049
+lung,12,innate lymphoid cell,116,338.0,1,1,1,UBERON:0002048,CL:0001065,12th week post-fertilization stage,HsapDv:0000049
+lung,12,endothelial cell of lymphatic vessel,667,418.0,1,1,1,UBERON:0002048,CL:0002138,12th week post-fertilization stage,HsapDv:0000049
+lung,12,endothelial cell of vascular tree,2682,415.5,1,1,1,UBERON:0002048,CL:0002139,12th week post-fertilization stage,HsapDv:0000049
+lung,12,epithelial cell of lower respiratory tract,10997,545.0,1,1,1,UBERON:0002048,CL:0002632,12th week post-fertilization stage,HsapDv:0000049
+lung,12,visceromotor neuron,29,,1,0,0,UBERON:0002048,CL:0005025,12th week post-fertilization stage,HsapDv:0000049
+lung,13,ciliated epithelial cell,37,408.0,1,1,0,UBERON:0002048,CL:0000067,13th week post-fertilization stage,HsapDv:0000050
+lung,13,squamous epithelial cell,18,,1,0,0,UBERON:0002048,CL:0000076,13th week post-fertilization stage,HsapDv:0000050
+lung,13,mesothelial cell,122,424.0,1,1,1,UBERON:0002048,CL:0000077,13th week post-fertilization stage,HsapDv:0000050
+lung,13,neuroendocrine cell,76,320.5,1,1,1,UBERON:0002048,CL:0000165,13th week post-fertilization stage,HsapDv:0000050
+lung,13,stromal cell,5235,320.0,1,1,1,UBERON:0002048,CL:0000499,13th week post-fertilization stage,HsapDv:0000050
+lung,13,megakaryocyte,17,,1,0,0,UBERON:0002048,CL:0000556,13th week post-fertilization stage,HsapDv:0000050
+lung,13,myeloid cell,140,296.0,1,1,1,UBERON:0002048,CL:0000763,13th week post-fertilization stage,HsapDv:0000050
+lung,13,innate lymphoid cell,106,287.5,1,1,1,UBERON:0002048,CL:0001065,13th week post-fertilization stage,HsapDv:0000050
+lung,13,endothelial cell of lymphatic vessel,591,376.0,1,1,1,UBERON:0002048,CL:0002138,13th week post-fertilization stage,HsapDv:0000050
+lung,13,endothelial cell of vascular tree,888,356.0,1,1,1,UBERON:0002048,CL:0002139,13th week post-fertilization stage,HsapDv:0000050
+lung,13,epithelial cell of lower respiratory tract,2866,405.0,1,1,1,UBERON:0002048,CL:0002632,13th week post-fertilization stage,HsapDv:0000050
+lung,13,visceromotor neuron,9,,1,0,0,UBERON:0002048,CL:0005025,13th week post-fertilization stage,HsapDv:0000050
+lung,15,ciliated epithelial cell,917,541.0,2,2,2,UBERON:0002048,CL:0000067,15th week post-fertilization stage,HsapDv:0000052
+lung,15,squamous epithelial cell,44,396.0,2,0,0,UBERON:0002048,CL:0000076,15th week post-fertilization stage,HsapDv:0000052
+lung,15,mesothelial cell,126,435.5,2,2,1,UBERON:0002048,CL:0000077,15th week post-fertilization stage,HsapDv:0000052
+lung,15,neuroendocrine cell,478,385.5,2,2,2,UBERON:0002048,CL:0000165,15th week post-fertilization stage,HsapDv:0000052
+lung,15,stromal cell,19089,357.0,2,2,2,UBERON:0002048,CL:0000499,15th week post-fertilization stage,HsapDv:0000052
+lung,15,megakaryocyte,70,396.0,2,1,0,UBERON:0002048,CL:0000556,15th week post-fertilization stage,HsapDv:0000052
+lung,15,myeloid cell,433,350.0,2,2,2,UBERON:0002048,CL:0000763,15th week post-fertilization stage,HsapDv:0000052
+lung,15,innate lymphoid cell,372,337.5,2,2,1,UBERON:0002048,CL:0001065,15th week post-fertilization stage,HsapDv:0000052
+lung,15,endothelial cell of lymphatic vessel,959,403.0,2,2,2,UBERON:0002048,CL:0002138,15th week post-fertilization stage,HsapDv:0000052
+lung,15,endothelial cell of vascular tree,3154,388.0,2,2,2,UBERON:0002048,CL:0002139,15th week post-fertilization stage,HsapDv:0000052
+lung,15,epithelial cell of lower respiratory tract,32143,473.0,2,2,2,UBERON:0002048,CL:0002632,15th week post-fertilization stage,HsapDv:0000052
+lung,15,visceromotor neuron,47,497.0,2,1,0,UBERON:0002048,CL:0005025,15th week post-fertilization stage,HsapDv:0000052
+lung,16,ciliated epithelial cell,336,460.0,3,3,3,UBERON:0002048,CL:0000067,16th week post-fertilization stage,HsapDv:0000053
+lung,16,squamous epithelial cell,110,403.0,3,1,1,UBERON:0002048,CL:0000076,16th week post-fertilization stage,HsapDv:0000053
+lung,16,mesothelial cell,292,416.0,3,3,2,UBERON:0002048,CL:0000077,16th week post-fertilization stage,HsapDv:0000053
+lung,16,neuroendocrine cell,289,408.0,3,2,2,UBERON:0002048,CL:0000165,16th week post-fertilization stage,HsapDv:0000053
+lung,16,stromal cell,20656,353.0,3,3,3,UBERON:0002048,CL:0000499,16th week post-fertilization stage,HsapDv:0000053
+lung,16,megakaryocyte,80,450.5,3,1,0,UBERON:0002048,CL:0000556,16th week post-fertilization stage,HsapDv:0000053
+lung,16,myeloid cell,653,334.0,3,3,3,UBERON:0002048,CL:0000763,16th week post-fertilization stage,HsapDv:0000053
+lung,16,innate lymphoid cell,657,321.0,3,2,2,UBERON:0002048,CL:0001065,16th week post-fertilization stage,HsapDv:0000053
+lung,16,endothelial cell of lymphatic vessel,1426,410.0,3,3,3,UBERON:0002048,CL:0002138,16th week post-fertilization stage,HsapDv:0000053
+lung,16,endothelial cell of vascular tree,2149,385.0,3,3,3,UBERON:0002048,CL:0002139,16th week post-fertilization stage,HsapDv:0000053
+lung,16,epithelial cell of lower respiratory tract,13772,438.0,3,3,3,UBERON:0002048,CL:0002632,16th week post-fertilization stage,HsapDv:0000053
+lung,16,visceromotor neuron,61,424.0,3,1,0,UBERON:0002048,CL:0005025,16th week post-fertilization stage,HsapDv:0000053
+lung,17,ciliated epithelial cell,1224,460.0,4,4,4,UBERON:0002048,CL:0000067,17th week post-fertilization stage,HsapDv:0000054
+lung,17,squamous epithelial cell,109,398.0,4,1,1,UBERON:0002048,CL:0000076,17th week post-fertilization stage,HsapDv:0000054
+lung,17,mesothelial cell,420,432.0,4,4,3,UBERON:0002048,CL:0000077,17th week post-fertilization stage,HsapDv:0000054
+lung,17,neuroendocrine cell,367,347.0,4,3,3,UBERON:0002048,CL:0000165,17th week post-fertilization stage,HsapDv:0000054
+lung,17,stromal cell,23740,328.0,4,4,4,UBERON:0002048,CL:0000499,17th week post-fertilization stage,HsapDv:0000054
+lung,17,megakaryocyte,97,392.0,4,1,1,UBERON:0002048,CL:0000556,17th week post-fertilization stage,HsapDv:0000054
+lung,17,myeloid cell,989,337.0,4,4,3,UBERON:0002048,CL:0000763,17th week post-fertilization stage,HsapDv:0000054
+lung,17,innate lymphoid cell,1023,316.0,4,4,3,UBERON:0002048,CL:0001065,17th week post-fertilization stage,HsapDv:0000054
+lung,17,endothelial cell of lymphatic vessel,1780,358.0,4,4,4,UBERON:0002048,CL:0002138,17th week post-fertilization stage,HsapDv:0000054
+lung,17,endothelial cell of vascular tree,4415,360.0,4,4,4,UBERON:0002048,CL:0002139,17th week post-fertilization stage,HsapDv:0000054
+lung,17,epithelial cell of lower respiratory tract,41471,430.0,4,4,4,UBERON:0002048,CL:0002632,17th week post-fertilization stage,HsapDv:0000054
+lung,17,visceromotor neuron,116,432.5,4,2,0,UBERON:0002048,CL:0005025,17th week post-fertilization stage,HsapDv:0000054
+spleen,13,mesothelial cell,5,,1,0,0,UBERON:0002106,CL:0000077,13th week post-fertilization stage,HsapDv:0000050
+spleen,13,stromal cell,56,408.0,1,1,1,UBERON:0002106,CL:0000499,13th week post-fertilization stage,HsapDv:0000050
+spleen,13,megakaryocyte,3,,1,0,0,UBERON:0002106,CL:0000556,13th week post-fertilization stage,HsapDv:0000050
+spleen,13,myeloid cell,26,,1,0,0,UBERON:0002106,CL:0000763,13th week post-fertilization stage,HsapDv:0000050
+spleen,13,erythroblast,14,,1,0,0,UBERON:0002106,CL:0000765,13th week post-fertilization stage,HsapDv:0000050
+spleen,13,hematopoietic cell,515,384.0,1,1,1,UBERON:0002106,CL:0000988,13th week post-fertilization stage,HsapDv:0000050
+spleen,13,innate lymphoid cell,7,,1,0,0,UBERON:0002106,CL:0001065,13th week post-fertilization stage,HsapDv:0000050
+spleen,13,endothelial cell of vascular tree,80,355.5,1,1,1,UBERON:0002106,CL:0002139,13th week post-fertilization stage,HsapDv:0000050
+spleen,15,mesothelial cell,112,349.5,2,1,1,UBERON:0002106,CL:0000077,15th week post-fertilization stage,HsapDv:0000052
+spleen,15,stromal cell,394,318.0,2,1,1,UBERON:0002106,CL:0000499,15th week post-fertilization stage,HsapDv:0000052
+spleen,15,megakaryocyte,55,317.0,1,1,1,UBERON:0002106,CL:0000556,15th week post-fertilization stage,HsapDv:0000052
+spleen,15,myeloid cell,314,311.5,2,1,1,UBERON:0002106,CL:0000763,15th week post-fertilization stage,HsapDv:0000052
+spleen,15,erythroblast,169,321.0,2,1,1,UBERON:0002106,CL:0000765,15th week post-fertilization stage,HsapDv:0000052
+spleen,15,hematopoietic cell,1200,327.0,2,2,2,UBERON:0002106,CL:0000988,15th week post-fertilization stage,HsapDv:0000052
+spleen,15,innate lymphoid cell,217,285.0,2,1,1,UBERON:0002106,CL:0001065,15th week post-fertilization stage,HsapDv:0000052
+spleen,15,endothelial cell of vascular tree,771,315.0,2,2,1,UBERON:0002106,CL:0002139,15th week post-fertilization stage,HsapDv:0000052
+spleen,16,mesothelial cell,127,454.0,3,1,1,UBERON:0002106,CL:0000077,16th week post-fertilization stage,HsapDv:0000053
+spleen,16,stromal cell,1480,353.5,3,3,3,UBERON:0002106,CL:0000499,16th week post-fertilization stage,HsapDv:0000053
+spleen,16,megakaryocyte,33,384.0,3,0,0,UBERON:0002106,CL:0000556,16th week post-fertilization stage,HsapDv:0000053
+spleen,16,myeloid cell,771,348.0,3,3,2,UBERON:0002106,CL:0000763,16th week post-fertilization stage,HsapDv:0000053
+spleen,16,erythroblast,226,369.0,3,2,1,UBERON:0002106,CL:0000765,16th week post-fertilization stage,HsapDv:0000053
+spleen,16,hematopoietic cell,1976,330.0,3,3,3,UBERON:0002106,CL:0000988,16th week post-fertilization stage,HsapDv:0000053
+spleen,16,innate lymphoid cell,1367,330.0,3,3,3,UBERON:0002106,CL:0001065,16th week post-fertilization stage,HsapDv:0000053
+spleen,16,endothelial cell of vascular tree,2142,380.5,3,3,3,UBERON:0002106,CL:0002139,16th week post-fertilization stage,HsapDv:0000053
+spleen,17,mesothelial cell,14,,2,0,0,UBERON:0002106,CL:0000077,17th week post-fertilization stage,HsapDv:0000054
+spleen,17,stromal cell,14,,2,0,0,UBERON:0002106,CL:0000499,17th week post-fertilization stage,HsapDv:0000054
+spleen,17,megakaryocyte,4,,1,0,0,UBERON:0002106,CL:0000556,17th week post-fertilization stage,HsapDv:0000054
+spleen,17,myeloid cell,67,264.0,2,1,1,UBERON:0002106,CL:0000763,17th week post-fertilization stage,HsapDv:0000054
+spleen,17,erythroblast,30,305.0,2,0,0,UBERON:0002106,CL:0000765,17th week post-fertilization stage,HsapDv:0000054
+spleen,17,hematopoietic cell,796,308.5,2,2,2,UBERON:0002106,CL:0000988,17th week post-fertilization stage,HsapDv:0000054
+spleen,17,innate lymphoid cell,33,271.0,2,0,0,UBERON:0002106,CL:0001065,17th week post-fertilization stage,HsapDv:0000054
+spleen,17,endothelial cell of vascular tree,68,293.0,2,1,0,UBERON:0002106,CL:0002139,17th week post-fertilization stage,HsapDv:0000054
+liver,12,hematopoietic stem cell,207,451.0,2,2,1,UBERON:0002107,CL:0000037,12th week post-fertilization stage,HsapDv:0000049
+liver,12,mesothelial cell,96,469.0,2,1,1,UBERON:0002107,CL:0000077,12th week post-fertilization stage,HsapDv:0000049
+liver,12,megakaryocyte,518,475.5,2,2,1,UBERON:0002107,CL:0000556,12th week post-fertilization stage,HsapDv:0000049
+liver,12,hepatic stellate cell,956,428.0,2,1,1,UBERON:0002107,CL:0000632,12th week post-fertilization stage,HsapDv:0000049
+liver,12,myeloid cell,945,412.0,2,2,2,UBERON:0002107,CL:0000763,12th week post-fertilization stage,HsapDv:0000049
+liver,12,erythroblast,12895,396.0,2,2,2,UBERON:0002107,CL:0000765,12th week post-fertilization stage,HsapDv:0000049
+liver,12,innate lymphoid cell,222,334.0,2,1,1,UBERON:0002107,CL:0001065,12th week post-fertilization stage,HsapDv:0000049
+liver,12,endothelial cell of vascular tree,1797,440.0,2,2,2,UBERON:0002107,CL:0002139,12th week post-fertilization stage,HsapDv:0000049
+liver,12,hepatoblast,25354,493.0,2,2,2,UBERON:0002107,CL:0005026,12th week post-fertilization stage,HsapDv:0000049
+liver,13,hematopoietic stem cell,68,350.0,1,1,1,UBERON:0002107,CL:0000037,13th week post-fertilization stage,HsapDv:0000050
+liver,13,mesothelial cell,19,,1,0,0,UBERON:0002107,CL:0000077,13th week post-fertilization stage,HsapDv:0000050
+liver,13,megakaryocyte,143,407.0,1,1,1,UBERON:0002107,CL:0000556,13th week post-fertilization stage,HsapDv:0000050
+liver,13,hepatic stellate cell,41,349.0,1,1,0,UBERON:0002107,CL:0000632,13th week post-fertilization stage,HsapDv:0000050
+liver,13,myeloid cell,108,376.0,1,1,1,UBERON:0002107,CL:0000763,13th week post-fertilization stage,HsapDv:0000050
+liver,13,erythroblast,4148,383.5,1,1,1,UBERON:0002107,CL:0000765,13th week post-fertilization stage,HsapDv:0000050
+liver,13,innate lymphoid cell,80,326.5,1,1,1,UBERON:0002107,CL:0001065,13th week post-fertilization stage,HsapDv:0000050
+liver,13,endothelial cell of vascular tree,255,324.0,1,1,1,UBERON:0002107,CL:0002139,13th week post-fertilization stage,HsapDv:0000050
+liver,13,hepatoblast,5315,537.0,1,1,1,UBERON:0002107,CL:0005026,13th week post-fertilization stage,HsapDv:0000050
+liver,15,hematopoietic stem cell,377,389.0,2,1,1,UBERON:0002107,CL:0000037,15th week post-fertilization stage,HsapDv:0000052
+liver,15,mesothelial cell,107,349.0,2,1,1,UBERON:0002107,CL:0000077,15th week post-fertilization stage,HsapDv:0000052
+liver,15,megakaryocyte,546,411.5,2,2,2,UBERON:0002107,CL:0000556,15th week post-fertilization stage,HsapDv:0000052
+liver,15,hepatic stellate cell,381,331.0,2,1,1,UBERON:0002107,CL:0000632,15th week post-fertilization stage,HsapDv:0000052
+liver,15,myeloid cell,807,334.0,2,2,2,UBERON:0002107,CL:0000763,15th week post-fertilization stage,HsapDv:0000052
+liver,15,erythroblast,9849,363.0,2,2,2,UBERON:0002107,CL:0000765,15th week post-fertilization stage,HsapDv:0000052
+liver,15,innate lymphoid cell,386,326.5,2,1,1,UBERON:0002107,CL:0001065,15th week post-fertilization stage,HsapDv:0000052
+liver,15,endothelial cell of vascular tree,1048,343.0,2,2,1,UBERON:0002107,CL:0002139,15th week post-fertilization stage,HsapDv:0000052
+liver,15,hepatoblast,13903,399.0,2,2,2,UBERON:0002107,CL:0005026,15th week post-fertilization stage,HsapDv:0000052
+liver,16,hematopoietic stem cell,28,,2,0,0,UBERON:0002107,CL:0000037,16th week post-fertilization stage,HsapDv:0000053
+liver,16,mesothelial cell,4,,2,0,0,UBERON:0002107,CL:0000077,16th week post-fertilization stage,HsapDv:0000053
+liver,16,megakaryocyte,55,345.0,2,1,0,UBERON:0002107,CL:0000556,16th week post-fertilization stage,HsapDv:0000053
+liver,16,hepatic stellate cell,13,,2,0,0,UBERON:0002107,CL:0000632,16th week post-fertilization stage,HsapDv:0000053
+liver,16,myeloid cell,76,313.5,2,1,1,UBERON:0002107,CL:0000763,16th week post-fertilization stage,HsapDv:0000053
+liver,16,erythroblast,1394,333.0,2,2,2,UBERON:0002107,CL:0000765,16th week post-fertilization stage,HsapDv:0000053
+liver,16,innate lymphoid cell,18,,2,0,0,UBERON:0002107,CL:0001065,16th week post-fertilization stage,HsapDv:0000053
+liver,16,endothelial cell of vascular tree,103,352.0,2,2,1,UBERON:0002107,CL:0002139,16th week post-fertilization stage,HsapDv:0000053
+liver,16,hepatoblast,1721,385.0,2,2,2,UBERON:0002107,CL:0005026,16th week post-fertilization stage,HsapDv:0000053
+liver,17,hematopoietic stem cell,416,469.0,2,1,1,UBERON:0002107,CL:0000037,17th week post-fertilization stage,HsapDv:0000054
+liver,17,mesothelial cell,20,,2,0,0,UBERON:0002107,CL:0000077,17th week post-fertilization stage,HsapDv:0000054
+liver,17,megakaryocyte,399,533.0,2,1,1,UBERON:0002107,CL:0000556,17th week post-fertilization stage,HsapDv:0000054
+liver,17,hepatic stellate cell,352,354.0,2,1,1,UBERON:0002107,CL:0000632,17th week post-fertilization stage,HsapDv:0000054
+liver,17,myeloid cell,830,374.5,2,1,1,UBERON:0002107,CL:0000763,17th week post-fertilization stage,HsapDv:0000054
+liver,17,erythroblast,13359,409.0,2,2,2,UBERON:0002107,CL:0000765,17th week post-fertilization stage,HsapDv:0000054
+liver,17,innate lymphoid cell,248,340.0,2,1,1,UBERON:0002107,CL:0001065,17th week post-fertilization stage,HsapDv:0000054
+liver,17,endothelial cell of vascular tree,1377,411.0,2,1,1,UBERON:0002107,CL:0002139,17th week post-fertilization stage,HsapDv:0000054
+liver,17,hepatoblast,12154,435.0,2,2,2,UBERON:0002107,CL:0005026,17th week post-fertilization stage,HsapDv:0000054
+adrenal gland,12,blood vessel endothelial cell,672,448.5,1,1,1,UBERON:0002369,CL:0000071,12th week post-fertilization stage,HsapDv:0000049
+adrenal gland,12,chromaffin cell,2577,454.0,1,1,1,UBERON:0002369,CL:0000166,12th week post-fertilization stage,HsapDv:0000049
+adrenal gland,12,stromal cell,875,420.0,1,1,1,UBERON:0002369,CL:0000499,12th week post-fertilization stage,HsapDv:0000049
+adrenal gland,12,megakaryocyte,651,581.0,1,1,1,UBERON:0002369,CL:0000556,12th week post-fertilization stage,HsapDv:0000049
+adrenal gland,12,myeloid cell,420,369.5,1,1,1,UBERON:0002369,CL:0000763,12th week post-fertilization stage,HsapDv:0000049
+adrenal gland,12,erythroblast,2185,395.0,1,1,1,UBERON:0002369,CL:0000765,12th week post-fertilization stage,HsapDv:0000049
+adrenal gland,12,innate lymphoid cell,101,329.0,1,1,1,UBERON:0002369,CL:0001065,12th week post-fertilization stage,HsapDv:0000049
+adrenal gland,12,cortical cell of adrenal gland,46983,509.0,1,1,1,UBERON:0002369,CL:0002097,12th week post-fertilization stage,HsapDv:0000049
+adrenal gland,12,endothelial cell of vascular tree,3756,361.0,1,1,1,UBERON:0002369,CL:0002139,12th week post-fertilization stage,HsapDv:0000049
+adrenal gland,12,Schwann cell,155,325.0,1,1,1,UBERON:0002369,CL:0002573,12th week post-fertilization stage,HsapDv:0000049
+adrenal gland,12,sympathetic neuron,927,403.0,1,1,1,UBERON:0002369,CL:0011103,12th week post-fertilization stage,HsapDv:0000049
+adrenal gland,13,blood vessel endothelial cell,224,428.5,1,1,1,UBERON:0002369,CL:0000071,13th week post-fertilization stage,HsapDv:0000050
+adrenal gland,13,chromaffin cell,7847,448.0,1,1,1,UBERON:0002369,CL:0000166,13th week post-fertilization stage,HsapDv:0000050
+adrenal gland,13,stromal cell,2860,398.0,1,1,1,UBERON:0002369,CL:0000499,13th week post-fertilization stage,HsapDv:0000050
+adrenal gland,13,megakaryocyte,74,577.5,1,1,1,UBERON:0002369,CL:0000556,13th week post-fertilization stage,HsapDv:0000050
+adrenal gland,13,myeloid cell,501,370.0,1,1,1,UBERON:0002369,CL:0000763,13th week post-fertilization stage,HsapDv:0000050
+adrenal gland,13,erythroblast,158,364.5,1,1,1,UBERON:0002369,CL:0000765,13th week post-fertilization stage,HsapDv:0000050
+adrenal gland,13,innate lymphoid cell,87,378.0,1,1,1,UBERON:0002369,CL:0001065,13th week post-fertilization stage,HsapDv:0000050
+adrenal gland,13,cortical cell of adrenal gland,43652,469.0,1,1,1,UBERON:0002369,CL:0002097,13th week post-fertilization stage,HsapDv:0000050
+adrenal gland,13,endothelial cell of vascular tree,2359,344.0,1,1,1,UBERON:0002369,CL:0002139,13th week post-fertilization stage,HsapDv:0000050
+adrenal gland,13,Schwann cell,374,331.0,1,1,1,UBERON:0002369,CL:0002573,13th week post-fertilization stage,HsapDv:0000050
+adrenal gland,13,sympathetic neuron,790,412.5,1,1,1,UBERON:0002369,CL:0011103,13th week post-fertilization stage,HsapDv:0000050
+adrenal gland,15,blood vessel endothelial cell,385,469.0,1,1,1,UBERON:0002369,CL:0000071,15th week post-fertilization stage,HsapDv:0000052
+adrenal gland,15,chromaffin cell,6294,493.0,1,1,1,UBERON:0002369,CL:0000166,15th week post-fertilization stage,HsapDv:0000052
+adrenal gland,15,stromal cell,523,434.0,1,1,1,UBERON:0002369,CL:0000499,15th week post-fertilization stage,HsapDv:0000052
+adrenal gland,15,megakaryocyte,67,606.0,1,1,1,UBERON:0002369,CL:0000556,15th week post-fertilization stage,HsapDv:0000052
+adrenal gland,15,myeloid cell,344,399.5,1,1,1,UBERON:0002369,CL:0000763,15th week post-fertilization stage,HsapDv:0000052
+adrenal gland,15,erythroblast,91,500.0,1,1,1,UBERON:0002369,CL:0000765,15th week post-fertilization stage,HsapDv:0000052
+adrenal gland,15,innate lymphoid cell,66,370.5,1,1,1,UBERON:0002369,CL:0001065,15th week post-fertilization stage,HsapDv:0000052
+adrenal gland,15,cortical cell of adrenal gland,76393,470.0,1,1,1,UBERON:0002369,CL:0002097,15th week post-fertilization stage,HsapDv:0000052
+adrenal gland,15,endothelial cell of vascular tree,3120,347.0,1,1,1,UBERON:0002369,CL:0002139,15th week post-fertilization stage,HsapDv:0000052
+adrenal gland,15,Schwann cell,187,412.0,1,1,1,UBERON:0002369,CL:0002573,15th week post-fertilization stage,HsapDv:0000052
+adrenal gland,15,sympathetic neuron,361,444.0,1,1,1,UBERON:0002369,CL:0011103,15th week post-fertilization stage,HsapDv:0000052
+adrenal gland,16,blood vessel endothelial cell,309,401.0,2,2,2,UBERON:0002369,CL:0000071,16th week post-fertilization stage,HsapDv:0000053
+adrenal gland,16,chromaffin cell,2894,420.0,2,2,2,UBERON:0002369,CL:0000166,16th week post-fertilization stage,HsapDv:0000053
+adrenal gland,16,stromal cell,4649,393.0,2,2,2,UBERON:0002369,CL:0000499,16th week post-fertilization stage,HsapDv:0000053
+adrenal gland,16,megakaryocyte,64,536.5,2,1,0,UBERON:0002369,CL:0000556,16th week post-fertilization stage,HsapDv:0000053
+adrenal gland,16,myeloid cell,629,357.0,2,2,2,UBERON:0002369,CL:0000763,16th week post-fertilization stage,HsapDv:0000053
+adrenal gland,16,erythroblast,178,443.5,2,2,1,UBERON:0002369,CL:0000765,16th week post-fertilization stage,HsapDv:0000053
+adrenal gland,16,innate lymphoid cell,161,363.0,2,2,2,UBERON:0002369,CL:0001065,16th week post-fertilization stage,HsapDv:0000053
+adrenal gland,16,cortical cell of adrenal gland,94648,438.0,2,2,2,UBERON:0002369,CL:0002097,16th week post-fertilization stage,HsapDv:0000053
+adrenal gland,16,endothelial cell of vascular tree,3676,340.0,2,2,2,UBERON:0002369,CL:0002139,16th week post-fertilization stage,HsapDv:0000053
+adrenal gland,16,Schwann cell,175,338.0,2,2,2,UBERON:0002369,CL:0002573,16th week post-fertilization stage,HsapDv:0000053
+adrenal gland,16,sympathetic neuron,1397,408.0,2,2,2,UBERON:0002369,CL:0011103,16th week post-fertilization stage,HsapDv:0000053
+adrenal gland,17,blood vessel endothelial cell,195,392.0,2,2,2,UBERON:0002369,CL:0000071,17th week post-fertilization stage,HsapDv:0000054
+adrenal gland,17,chromaffin cell,844,460.5,2,2,2,UBERON:0002369,CL:0000166,17th week post-fertilization stage,HsapDv:0000054
+adrenal gland,17,stromal cell,1636,428.0,2,2,2,UBERON:0002369,CL:0000499,17th week post-fertilization stage,HsapDv:0000054
+adrenal gland,17,megakaryocyte,75,606.0,2,1,0,UBERON:0002369,CL:0000556,17th week post-fertilization stage,HsapDv:0000054
+adrenal gland,17,myeloid cell,495,380.0,2,2,2,UBERON:0002369,CL:0000763,17th week post-fertilization stage,HsapDv:0000054
+adrenal gland,17,erythroblast,138,395.5,2,2,2,UBERON:0002369,CL:0000765,17th week post-fertilization stage,HsapDv:0000054
+adrenal gland,17,innate lymphoid cell,218,395.5,2,2,1,UBERON:0002369,CL:0001065,17th week post-fertilization stage,HsapDv:0000054
+adrenal gland,17,cortical cell of adrenal gland,67244,420.0,2,2,2,UBERON:0002369,CL:0002097,17th week post-fertilization stage,HsapDv:0000054
+adrenal gland,17,endothelial cell of vascular tree,1506,354.0,2,2,2,UBERON:0002369,CL:0002139,17th week post-fertilization stage,HsapDv:0000054
+adrenal gland,17,Schwann cell,90,360.0,2,1,1,UBERON:0002369,CL:0002573,17th week post-fertilization stage,HsapDv:0000054
+adrenal gland,17,sympathetic neuron,330,429.5,2,2,2,UBERON:0002369,CL:0011103,17th week post-fertilization stage,HsapDv:0000054
+thymus,15,professional antigen presenting cell,8,,1,0,0,UBERON:0002370,CL:0000145,15th week post-fertilization stage,HsapDv:0000052
+thymus,15,thymocyte,21,,2,0,0,UBERON:0002370,CL:0000893,15th week post-fertilization stage,HsapDv:0000052
+thymus,15,endothelial cell of vascular tree,2,,1,0,0,UBERON:0002370,CL:0002139,15th week post-fertilization stage,HsapDv:0000052
+thymus,16,professional antigen presenting cell,457,317.0,4,3,3,UBERON:0002370,CL:0000145,16th week post-fertilization stage,HsapDv:0000053
+thymus,16,stromal cell,112,294.5,3,1,1,UBERON:0002370,CL:0000499,16th week post-fertilization stage,HsapDv:0000053
+thymus,16,thymocyte,7831,322.0,4,4,4,UBERON:0002370,CL:0000893,16th week post-fertilization stage,HsapDv:0000053
+thymus,16,endothelial cell of vascular tree,89,353.0,4,1,1,UBERON:0002370,CL:0002139,16th week post-fertilization stage,HsapDv:0000053
+thymus,16,epithelial cell of thymus,259,329.0,4,1,1,UBERON:0002370,CL:0002293,16th week post-fertilization stage,HsapDv:0000053

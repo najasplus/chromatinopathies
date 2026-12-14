@@ -1,0 +1,841 @@
+tissue,week,cell_type,gene,detection,cp10k,cpm
+heart,17,cardiac muscle cell,ARID1B,0.095,2.0949,243.471
+heart,17,cardiac muscle cell,ARID1B,0.115,3.003,319.873
+heart,17,cardiac muscle cell,ARID1B,0.165,4.7047,439.864
+heart,17,cardiac muscle cell,CHD8,0.02,0.5036,56.1856
+heart,17,cardiac muscle cell,CHD8,0.035,1.0774,67.8518
+heart,17,cardiac muscle cell,CHD8,0.04,0.8453,83.7837
+heart,17,cardiac muscle cell,CREBBP,0.075,1.4333,140.464
+heart,17,cardiac muscle cell,CREBBP,0.07,2.0742,213.249
+heart,17,cardiac muscle cell,CREBBP,0.09,2.0903,230.405
+heart,17,cardiac muscle cell,EHMT1,0.035,0.6477,67.8518
+heart,17,cardiac muscle cell,EHMT1,0.04,1.1424,74.9141
+heart,17,cardiac muscle cell,EHMT1,0.04,0.9195,83.7837
+heart,17,cardiac muscle cell,KDM6A,0.025,0.6323,83.7837
+heart,17,cardiac muscle cell,KDM6A,0.045,0.9004,93.6426
+heart,17,cardiac muscle cell,KDM6A,0.07,1.2842,145.397
+heart,17,cardiac muscle cell,KMT2D,0.005,0.0374,10.473
+heart,17,cardiac muscle cell,KMT2D,0.015,0.1733,29.0793
+heart,17,cardiac muscle cell,KMT2D,0.025,0.4909,56.1856
+heart,17,cardiac muscle cell,NSD1,0.055,1.2563,125.675
+heart,17,cardiac muscle cell,NSD1,0.055,1.0085,159.192
+heart,17,cardiac muscle cell,NSD1,0.085,1.9557,174.476
+heart,17,cardiac muscle cell,SETD5,0.08,1.6793,168.557
+heart,17,cardiac muscle cell,SETD5,0.09,1.956,198.986
+heart,17,cardiac muscle cell,SETD5,0.105,2.9393,281.1
+heart,17,dermis microvascular lymphatic vessel endothelial cell,ARID1B,0.1562,3.5798,317.209
+heart,17,dermis microvascular lymphatic vessel endothelial cell,ARID1B,0.3438,6.5858,667.2
+heart,17,dermis microvascular lymphatic vessel endothelial cell,ARID1B,0.3117,8.1372,697.225
+heart,17,dermis microvascular lymphatic vessel endothelial cell,CHD8,0.0312,0.947,44.48
+heart,17,dermis microvascular lymphatic vessel endothelial cell,CHD8,0.039,0.8445,89.9645
+heart,17,dermis microvascular lymphatic vessel endothelial cell,CHD8,0.0938,2.3701,211.472
+heart,17,dermis microvascular lymphatic vessel endothelial cell,CREBBP,0.125,2.3115,177.92
+heart,17,dermis microvascular lymphatic vessel endothelial cell,CREBBP,0.1562,2.3535,264.341
+heart,17,dermis microvascular lymphatic vessel endothelial cell,CREBBP,0.1688,4.6621,382.349
+heart,17,dermis microvascular lymphatic vessel endothelial cell,EHMT1,0.026,0.3094,44.9822
+heart,17,dermis microvascular lymphatic vessel endothelial cell,EHMT1,0.0625,1.7988,88.9601
+heart,17,dermis microvascular lymphatic vessel endothelial cell,EHMT1,0.1875,3.5726,370.077
+heart,17,dermis microvascular lymphatic vessel endothelial cell,KDM6A,0.0312,0.4623,44.48
+heart,17,dermis microvascular lymphatic vessel endothelial cell,KDM6A,0.1429,2.1287,247.402
+heart,17,dermis microvascular lymphatic vessel endothelial cell,KDM6A,0.125,2.1189,264.341
+heart,17,dermis microvascular lymphatic vessel endothelial cell,KMT2D,0,0,0
+heart,17,dermis microvascular lymphatic vessel endothelial cell,KMT2D,0,0,0
+heart,17,dermis microvascular lymphatic vessel endothelial cell,KMT2D,0.026,0.3891,67.4733
+heart,17,dermis microvascular lymphatic vessel endothelial cell,NSD1,0.1169,1.749,202.42
+heart,17,dermis microvascular lymphatic vessel endothelial cell,NSD1,0.125,2.1114,264.341
+heart,17,dermis microvascular lymphatic vessel endothelial cell,NSD1,0.1875,4.1246,355.84
+heart,17,dermis microvascular lymphatic vessel endothelial cell,SETD5,0.1169,2.1979,224.911
+heart,17,dermis microvascular lymphatic vessel endothelial cell,SETD5,0.2188,5.0908,311.36
+heart,17,dermis microvascular lymphatic vessel endothelial cell,SETD5,0.1875,4.0596,370.077
+heart,17,endocardial cell,ARID1B,0.075,1.6082,146.201
+heart,17,endocardial cell,ARID1B,0.1,2.8385,227.284
+heart,17,endocardial cell,ARID1B,0.135,3.464,395.86
+heart,17,endocardial cell,CHD8,0.035,0.6411,81.5005
+heart,17,endocardial cell,CHD8,0.035,0.5436,85.2313
+heart,17,endocardial cell,CHD8,0.045,1.014,92.3375
+heart,17,endocardial cell,CREBBP,0.07,1.5913,123.117
+heart,17,endocardial cell,CREBBP,0.085,2.542,236.754
+heart,17,endocardial cell,CREBBP,0.09,1.9818,256.145
+heart,17,endocardial cell,EHMT1,0.025,0.723,58.2147
+heart,17,endocardial cell,EHMT1,0.04,0.7528,75.7612
+heart,17,endocardial cell,EHMT1,0.055,0.8362,100.032
+heart,17,endocardial cell,KDM6A,0.035,0.6114,53.8636
+heart,17,endocardial cell,KDM6A,0.04,1.0385,85.2313
+heart,17,endocardial cell,KDM6A,0.035,0.8886,93.1435
+heart,17,endocardial cell,KMT2D,0.005,0.0795,9.4701
+heart,17,endocardial cell,KMT2D,0.015,0.4736,30.7792
+heart,17,endocardial cell,KMT2D,0.015,0.3067,34.9288
+heart,17,endocardial cell,NSD1,0.05,0.7242,94.7015
+heart,17,endocardial cell,NSD1,0.065,1.182,115.422
+heart,17,endocardial cell,NSD1,0.055,1.5348,139.715
+heart,17,endocardial cell,SETD5,0.06,1.4194,139.715
+heart,17,endocardial cell,SETD5,0.095,1.8595,176.98
+heart,17,endocardial cell,SETD5,0.105,2.0378,217.813
+heart,17,endothelial cell of lymphatic vessel,ARID1B,0.125,2.0276,317.446
+heart,17,endothelial cell of lymphatic vessel,ARID1B,0.1324,4.2088,361.389
+heart,17,endothelial cell of lymphatic vessel,ARID1B,0.1613,2.8049,381.315
+heart,17,endothelial cell of lymphatic vessel,CHD8,0.0147,0.386,36.1389
+heart,17,endothelial cell of lymphatic vessel,CHD8,0.0968,1.7765,190.658
+heart,17,endothelial cell of lymphatic vessel,CHD8,0.125,4.4945,362.795
+heart,17,endothelial cell of lymphatic vessel,CREBBP,0.0645,1.0128,127.105
+heart,17,endothelial cell of lymphatic vessel,CREBBP,0.0588,1.164,216.833
+heart,17,endothelial cell of lymphatic vessel,CREBBP,0.275,8.4252,680.241
+heart,17,endothelial cell of lymphatic vessel,EHMT1,0.0323,1.3727,63.5526
+heart,17,endothelial cell of lymphatic vessel,EHMT1,0.025,0.3333,90.6988
+heart,17,endothelial cell of lymphatic vessel,EHMT1,0.0588,1.0803,144.556
+heart,17,endothelial cell of lymphatic vessel,KDM6A,0.05,0.7647,90.6988
+heart,17,endothelial cell of lymphatic vessel,KDM6A,0.0645,1.5081,127.105
+heart,17,endothelial cell of lymphatic vessel,KDM6A,0.0588,1.5038,144.556
+heart,17,endothelial cell of lymphatic vessel,KMT2D,0,0,0
+heart,17,endothelial cell of lymphatic vessel,KMT2D,0,0,0
+heart,17,endothelial cell of lymphatic vessel,KMT2D,0.025,0.1809,45.3494
+heart,17,endothelial cell of lymphatic vessel,NSD1,0,0,0
+heart,17,endothelial cell of lymphatic vessel,NSD1,0.0735,1.8503,180.695
+heart,17,endothelial cell of lymphatic vessel,NSD1,0.125,4.3768,362.795
+heart,17,endothelial cell of lymphatic vessel,SETD5,0.0323,0.6863,63.5526
+heart,17,endothelial cell of lymphatic vessel,SETD5,0.0588,2.7747,252.972
+heart,17,endothelial cell of lymphatic vessel,SETD5,0.225,4.1461,408.145
+heart,17,endothelial cell of vascular tree,ARID1B,0.14,3.9305,461.089
+heart,17,endothelial cell of vascular tree,ARID1B,0.125,5.1599,501.854
+heart,17,endothelial cell of vascular tree,ARID1B,0.215,6.5756,646.428
+heart,17,endothelial cell of vascular tree,CHD8,0.025,0.4891,76.8482
+heart,17,endothelial cell of vascular tree,CHD8,0.045,1.112,119.709
+heart,17,endothelial cell of vascular tree,CHD8,0.065,2.4394,195.846
+heart,17,endothelial cell of vascular tree,CREBBP,0.06,2.2714,232.567
+heart,17,endothelial cell of vascular tree,CREBBP,0.105,3.1371,320.201
+heart,17,endothelial cell of vascular tree,CREBBP,0.125,4.0016,395.039
+heart,17,endothelial cell of vascular tree,EHMT1,0.045,1.3474,134.644
+heart,17,endothelial cell of vascular tree,EHMT1,0.055,1.7049,153.696
+heart,17,endothelial cell of vascular tree,EHMT1,0.065,1.6557,179.563
+heart,17,endothelial cell of vascular tree,KDM6A,0.015,0.486,36.7211
+heart,17,endothelial cell of vascular tree,KDM6A,0.02,0.3472,51.2321
+heart,17,endothelial cell of vascular tree,KDM6A,0.08,1.7977,227.447
+heart,17,endothelial cell of vascular tree,KMT2D,0.02,0.8741,64.0402
+heart,17,endothelial cell of vascular tree,KMT2D,0.025,0.746,71.8253
+heart,17,endothelial cell of vascular tree,KMT2D,0.025,1.074,97.9228
+heart,17,endothelial cell of vascular tree,NSD1,0.07,2.4812,215.476
+heart,17,endothelial cell of vascular tree,NSD1,0.08,2.4234,232.567
+heart,17,endothelial cell of vascular tree,NSD1,0.085,2.4459,243.353
+heart,17,endothelial cell of vascular tree,SETD5,0.08,2.6658,244.807
+heart,17,endothelial cell of vascular tree,SETD5,0.13,3.8897,371.433
+heart,17,endothelial cell of vascular tree,SETD5,0.15,4.2031,442.923
+heart,17,epicardial adipocyte,ARID1B,0.169,4.7585,366.124
+heart,17,epicardial adipocyte,ARID1B,0.2121,3.8449,419.193
+heart,17,epicardial adipocyte,ARID1B,0.19,5.4738,558.846
+heart,17,epicardial adipocyte,CHD8,0.025,0.379,46.5705
+heart,17,epicardial adipocyte,CHD8,0.0303,0.3574,55.8925
+heart,17,epicardial adipocyte,CHD8,0.0563,1.2289,137.297
+heart,17,epicardial adipocyte,CREBBP,0.055,1.4275,130.398
+heart,17,epicardial adipocyte,CREBBP,0.0845,1.6054,205.945
+heart,17,epicardial adipocyte,CREBBP,0.1212,2.4308,251.516
+heart,17,epicardial adipocyte,EHMT1,0.0303,0.2883,55.8925
+heart,17,epicardial adipocyte,EHMT1,0.0423,0.4696,68.6483
+heart,17,epicardial adipocyte,EHMT1,0.05,1.1566,111.769
+heart,17,epicardial adipocyte,KDM6A,0,0,0
+heart,17,epicardial adipocyte,KDM6A,0.0606,1.0354,111.785
+heart,17,epicardial adipocyte,KDM6A,0.1,2.0281,223.539
+heart,17,epicardial adipocyte,KMT2D,0,0,0
+heart,17,epicardial adipocyte,KMT2D,0.0152,0.4633,27.9462
+heart,17,epicardial adipocyte,KMT2D,0.025,0.7246,46.5705
+heart,17,epicardial adipocyte,NSD1,0.045,0.9045,93.1411
+heart,17,epicardial adipocyte,NSD1,0.0455,0.6446,111.785
+heart,17,epicardial adipocyte,NSD1,0.0563,1.0286,114.414
+heart,17,epicardial adipocyte,SETD5,0.0563,0.3939,91.5311
+heart,17,epicardial adipocyte,SETD5,0.1515,3.3362,307.409
+heart,17,epicardial adipocyte,SETD5,0.135,3.1009,316.68
+heart,17,myeloid cell,ARID1B,0.1765,3.711,406.091
+heart,17,myeloid cell,ARID1B,0.1791,6.1066,544.356
+heart,17,myeloid cell,ARID1B,0.18,6.6582,668.835
+heart,17,myeloid cell,CHD8,0.0448,1.378,112.625
+heart,17,myeloid cell,CHD8,0.0294,1.0656,135.364
+heart,17,myeloid cell,CHD8,0.045,1.5386,144.258
+heart,17,myeloid cell,CREBBP,0.08,2.1244,222.945
+heart,17,myeloid cell,CREBBP,0.1176,1.6193,270.728
+heart,17,myeloid cell,CREBBP,0.0448,2.303,300.334
+heart,17,myeloid cell,EHMT1,0,0,0
+heart,17,myeloid cell,EHMT1,0.0373,1.0903,131.396
+heart,17,myeloid cell,EHMT1,0.08,2.3351,236.059
+heart,17,myeloid cell,KDM6A,0.0588,0.5134,135.364
+heart,17,myeloid cell,KDM6A,0.0672,1.5561,206.48
+heart,17,myeloid cell,KDM6A,0.11,3.2749,288.517
+heart,17,myeloid cell,KMT2D,0.0149,0.4071,37.5418
+heart,17,myeloid cell,KMT2D,0.01,0.2976,39.3432
+heart,17,myeloid cell,KMT2D,0.0294,1.9543,135.364
+heart,17,myeloid cell,NSD1,0.0588,0.8367,135.364
+heart,17,myeloid cell,NSD1,0.09,2.2187,236.059
+heart,17,myeloid cell,NSD1,0.1269,3.7471,394.188
+heart,17,myeloid cell,SETD5,0.0746,2.0571,187.709
+heart,17,myeloid cell,SETD5,0.0882,2.3381,203.046
+heart,17,myeloid cell,SETD5,0.115,3.6099,327.86
+heart,17,smooth muscle cell,ARID1B,0.135,3.8638,433.94
+heart,17,smooth muscle cell,ARID1B,0.1111,4.7774,450.699
+heart,17,smooth muscle cell,ARID1B,0.15,4.9398,511.909
+heart,17,smooth muscle cell,CHD8,0.035,0.8284,94.9243
+heart,17,smooth muscle cell,CHD8,0.06,1.8455,199.076
+heart,17,smooth muscle cell,CHD8,0.0463,2.5067,200.31
+heart,17,smooth muscle cell,CREBBP,0.05,1.3135,162.727
+heart,17,smooth muscle cell,CREBBP,0.0648,2.2535,275.427
+heart,17,smooth muscle cell,CREBBP,0.09,3.7236,355.492
+heart,17,smooth muscle cell,EHMT1,0.03,0.7781,81.3637
+heart,17,smooth muscle cell,EHMT1,0.04,1.2811,127.977
+heart,17,smooth muscle cell,EHMT1,0.0463,2.124,200.31
+heart,17,smooth muscle cell,KDM6A,0,0,0
+heart,17,smooth muscle cell,KDM6A,0.04,1.344,108.485
+heart,17,smooth muscle cell,KDM6A,0.055,1.7027,184.856
+heart,17,smooth muscle cell,KMT2D,0.0093,0.1364,25.0388
+heart,17,smooth muscle cell,KMT2D,0.01,0.3185,28.4394
+heart,17,smooth muscle cell,KMT2D,0.015,0.462,54.2424
+heart,17,smooth muscle cell,NSD1,0.037,1.0664,125.194
+heart,17,smooth muscle cell,NSD1,0.05,1.3707,149.167
+heart,17,smooth muscle cell,NSD1,0.055,1.6166,156.417
+heart,17,smooth muscle cell,SETD5,0.0926,2.6702,275.427
+heart,17,smooth muscle cell,SETD5,0.095,3.1591,312.833
+heart,17,smooth muscle cell,SETD5,0.105,3.7644,352.576
+heart,17,stromal cell,ARID1B,0.115,3.0907,295.514
+heart,17,stromal cell,ARID1B,0.11,3.1144,315.661
+heart,17,stromal cell,ARID1B,0.175,5.8983,547.757
+heart,17,stromal cell,CHD8,0.01,0.1956,25.4771
+heart,17,stromal cell,CHD8,0.025,0.4651,63.1321
+heart,17,stromal cell,CHD8,0.025,0.812,78.8038
+heart,17,stromal cell,CREBBP,0.05,1.5093,137.907
+heart,17,stromal cell,CREBBP,0.095,2.8682,290.408
+heart,17,stromal cell,CREBBP,0.12,3.5767,369.417
+heart,17,stromal cell,EHMT1,0.045,1.6111,118.206
+heart,17,stromal cell,EHMT1,0.055,1.2316,138.891
+heart,17,stromal cell,EHMT1,0.05,1.5109,152.862
+heart,17,stromal cell,KDM6A,0.01,0.0828,19.7009
+heart,17,stromal cell,KDM6A,0.025,0.9445,75.7585
+heart,17,stromal cell,KDM6A,0.055,1.9027,165.601
+heart,17,stromal cell,KMT2D,0.01,0.3995,25.4771
+heart,17,stromal cell,KMT2D,0.02,0.4636,39.4019
+heart,17,stromal cell,KMT2D,0.02,0.4003,50.5057
+heart,17,stromal cell,NSD1,0.05,1.2628,127.385
+heart,17,stromal cell,NSD1,0.08,1.8424,177.309
+heart,17,stromal cell,NSD1,0.07,2.2006,214.649
+heart,17,stromal cell,SETD5,0.095,2.6739,216.71
+heart,17,stromal cell,SETD5,0.075,2.2306,242.032
+heart,17,stromal cell,SETD5,0.11,2.881,328.287
+lung,16,ciliated epithelial cell,ARID1B,0.1111,2.2692,276.698
+lung,16,ciliated epithelial cell,ARID1B,0.1538,2.7631,303.941
+lung,16,ciliated epithelial cell,ARID1B,0.1856,4.3374,432.023
+lung,16,ciliated epithelial cell,CHD8,0.0192,0.4074,33.7712
+lung,16,ciliated epithelial cell,CHD8,0.0619,1.4328,149.546
+lung,16,ciliated epithelial cell,CHD8,0.1111,1.5739,174.756
+lung,16,ciliated epithelial cell,CREBBP,0.0962,1.1965,202.627
+lung,16,ciliated epithelial cell,CREBBP,0.1237,2.3276,257.552
+lung,16,ciliated epithelial cell,CREBBP,0.1222,3.5813,262.135
+lung,16,ciliated epithelial cell,EHMT1,0.0192,0.078,33.7712
+lung,16,ciliated epithelial cell,EHMT1,0.0515,1.1538,108.006
+lung,16,ciliated epithelial cell,EHMT1,0.1,1.1548,131.067
+lung,16,ciliated epithelial cell,KDM6A,0.0192,1.5806,101.314
+lung,16,ciliated epithelial cell,KDM6A,0.0889,2.2822,145.63
+lung,16,ciliated epithelial cell,KDM6A,0.0773,1.732,174.471
+lung,16,ciliated epithelial cell,KMT2D,0.0155,0.211,24.9244
+lung,16,ciliated epithelial cell,KMT2D,0.0222,0.3726,43.6891
+lung,16,ciliated epithelial cell,KMT2D,0.0192,0.2963,67.5425
+lung,16,ciliated epithelial cell,NSD1,0.0192,0.7786,33.7712
+lung,16,ciliated epithelial cell,NSD1,0.0556,0.7316,87.3782
+lung,16,ciliated epithelial cell,NSD1,0.0567,1.1308,141.238
+lung,16,ciliated epithelial cell,SETD5,0.1186,3.0949,282.476
+lung,16,ciliated epithelial cell,SETD5,0.2111,2.9906,291.261
+lung,16,ciliated epithelial cell,SETD5,0.1538,4.1238,405.255
+lung,16,endothelial cell of lymphatic vessel,ARID1B,0.165,5.0643,570.557
+lung,16,endothelial cell of lymphatic vessel,ARID1B,0.205,6.1738,643.051
+lung,16,endothelial cell of lymphatic vessel,ARID1B,0.22,6.9398,655.862
+lung,16,endothelial cell of lymphatic vessel,CHD8,0.025,0.7892,69.8641
+lung,16,endothelial cell of lymphatic vessel,CHD8,0.035,0.8451,95.0525
+lung,16,endothelial cell of lymphatic vessel,CHD8,0.045,1.51,135.379
+lung,16,endothelial cell of lymphatic vessel,CREBBP,0.115,3.3426,302.745
+lung,16,endothelial cell of lymphatic vessel,CREBBP,0.12,3.4878,361.011
+lung,16,endothelial cell of lymphatic vessel,CREBBP,0.15,4.5077,399.221
+lung,16,endothelial cell of lymphatic vessel,EHMT1,0.055,1.4221,135.379
+lung,16,endothelial cell of lymphatic vessel,EHMT1,0.065,1.37,151.372
+lung,16,endothelial cell of lymphatic vessel,EHMT1,0.09,1.7937,218.621
+lung,16,endothelial cell of lymphatic vessel,KDM6A,0.065,1.3492,133.073
+lung,16,endothelial cell of lymphatic vessel,KDM6A,0.055,1.5215,151.372
+lung,16,endothelial cell of lymphatic vessel,KDM6A,0.07,2.1475,203.069
+lung,16,endothelial cell of lymphatic vessel,KMT2D,0.01,0.2623,23.288
+lung,16,endothelial cell of lymphatic vessel,KMT2D,0.035,0.4801,66.5368
+lung,16,endothelial cell of lymphatic vessel,KMT2D,0.035,0.8578,112.816
+lung,16,endothelial cell of lymphatic vessel,NSD1,0.05,0.9207,112.816
+lung,16,endothelial cell of lymphatic vessel,NSD1,0.055,1.6154,163.016
+lung,16,endothelial cell of lymphatic vessel,NSD1,0.105,2.3205,218.621
+lung,16,endothelial cell of lymphatic vessel,SETD5,0.06,1.7593,163.016
+lung,16,endothelial cell of lymphatic vessel,SETD5,0.09,2.7884,228.126
+lung,16,endothelial cell of lymphatic vessel,SETD5,0.125,3.4013,338.448
+lung,16,endothelial cell of vascular tree,ARID1B,0.225,6.9657,621.877
+lung,16,endothelial cell of vascular tree,ARID1B,0.255,7.7402,705.226
+lung,16,endothelial cell of vascular tree,ARID1B,0.24,6.3484,724.113
+lung,16,endothelial cell of vascular tree,CHD8,0.045,0.9238,108.617
+lung,16,endothelial cell of vascular tree,CHD8,0.04,1.3035,144.364
+lung,16,endothelial cell of vascular tree,CHD8,0.06,1.8307,160.279
+lung,16,endothelial cell of vascular tree,CREBBP,0.155,2.9218,353.005
+lung,16,endothelial cell of vascular tree,CREBBP,0.135,4.0343,388.673
+lung,16,endothelial cell of vascular tree,CREBBP,0.145,4.5938,427.41
+lung,16,endothelial cell of vascular tree,EHMT1,0.05,1.3109,149.593
+lung,16,endothelial cell of vascular tree,EHMT1,0.085,3.0656,244.309
+lung,16,endothelial cell of vascular tree,EHMT1,0.12,2.6545,271.542
+lung,16,endothelial cell of vascular tree,KDM6A,0.085,1.5464,171.977
+lung,16,endothelial cell of vascular tree,KDM6A,0.12,3.4966,333.148
+lung,16,endothelial cell of vascular tree,KDM6A,0.1,2.9066,341.928
+lung,16,endothelial cell of vascular tree,KMT2D,0.015,0.4373,33.3148
+lung,16,endothelial cell of vascular tree,KMT2D,0.025,0.3692,64.1115
+lung,16,endothelial cell of vascular tree,KMT2D,0.035,1.2105,99.5655
+lung,16,endothelial cell of vascular tree,NSD1,0.085,2.4033,210.994
+lung,16,endothelial cell of vascular tree,NSD1,0.085,2.1341,224.39
+lung,16,endothelial cell of vascular tree,NSD1,0.095,2.1237,226.285
+lung,16,endothelial cell of vascular tree,SETD5,0.095,1.533,190.08
+lung,16,endothelial cell of vascular tree,SETD5,0.09,2.8758,277.623
+lung,16,endothelial cell of vascular tree,SETD5,0.135,3.4438,395.354
+lung,16,epithelial cell of lower respiratory tract,ARID1B,0.265,7.9519,708.619
+lung,16,epithelial cell of lower respiratory tract,ARID1B,0.325,7.9584,777.962
+lung,16,epithelial cell of lower respiratory tract,ARID1B,0.325,9.869,877.754
+lung,16,epithelial cell of lower respiratory tract,CHD8,0.06,1.3736,123.05
+lung,16,epithelial cell of lower respiratory tract,CHD8,0.105,2.3321,180.598
+lung,16,epithelial cell of lower respiratory tract,CHD8,0.09,1.4554,203.626
+lung,16,epithelial cell of lower respiratory tract,CREBBP,0.12,3.3527,336.336
+lung,16,epithelial cell of lower respiratory tract,CREBBP,0.175,4.3289,407.252
+lung,16,epithelial cell of lower respiratory tract,CREBBP,0.25,4.9957,430.657
+lung,16,epithelial cell of lower respiratory tract,EHMT1,0.11,2.0871,173.652
+lung,16,epithelial cell of lower respiratory tract,EHMT1,0.085,1.8249,188.676
+lung,16,epithelial cell of lower respiratory tract,EHMT1,0.085,1.3637,195.481
+lung,16,epithelial cell of lower respiratory tract,KDM6A,0.13,2.5353,262.506
+lung,16,epithelial cell of lower respiratory tract,KDM6A,0.14,2.6429,270.897
+lung,16,epithelial cell of lower respiratory tract,KDM6A,0.145,3.502,301.367
+lung,16,epithelial cell of lower respiratory tract,KMT2D,0.025,0.2473,40.7252
+lung,16,epithelial cell of lower respiratory tract,KMT2D,0.04,0.7347,69.4608
+lung,16,epithelial cell of lower respiratory tract,KMT2D,0.05,0.8799,106.643
+lung,16,epithelial cell of lower respiratory tract,NSD1,0.075,1.246,146.611
+lung,16,epithelial cell of lower respiratory tract,NSD1,0.085,1.6531,187.544
+lung,16,epithelial cell of lower respiratory tract,NSD1,0.1,1.7195,188.676
+lung,16,epithelial cell of lower respiratory tract,SETD5,0.115,2.2125,195.481
+lung,16,epithelial cell of lower respiratory tract,SETD5,0.19,3.0543,382.035
+lung,16,epithelial cell of lower respiratory tract,SETD5,0.22,5.0476,492.199
+lung,16,mesothelial cell,ARID1B,0.1705,3.0274,379.034
+lung,16,mesothelial cell,ARID1B,0.1892,4.5179,513.23
+lung,16,mesothelial cell,ARID1B,0.2063,4.938,595.171
+lung,16,mesothelial cell,CHD8,0.0159,0.252,32.1714
+lung,16,mesothelial cell,CHD8,0.0233,0.3526,40.6108
+lung,16,mesothelial cell,CHD8,0.027,0.858,114.051
+lung,16,mesothelial cell,CREBBP,0.0541,2.6882,171.077
+lung,16,mesothelial cell,CREBBP,0.0952,3.6327,305.628
+lung,16,mesothelial cell,CREBBP,0.124,3.7499,338.423
+lung,16,mesothelial cell,EHMT1,0,0,0
+lung,16,mesothelial cell,EHMT1,0.0476,0.817,96.5142
+lung,16,mesothelial cell,EHMT1,0.0543,1.4606,148.906
+lung,16,mesothelial cell,KDM6A,0.0465,1.3123,175.98
+lung,16,mesothelial cell,KDM6A,0.1429,2.9854,337.8
+lung,16,mesothelial cell,KDM6A,0.1351,4.3391,399.179
+lung,16,mesothelial cell,KMT2D,0,0,0
+lung,16,mesothelial cell,KMT2D,0.0079,0.088,16.0857
+lung,16,mesothelial cell,KMT2D,0.0155,0.3349,27.0739
+lung,16,mesothelial cell,NSD1,0.0465,1.201,94.7585
+lung,16,mesothelial cell,NSD1,0.0811,1.4268,171.077
+lung,16,mesothelial cell,NSD1,0.1111,1.9667,241.286
+lung,16,mesothelial cell,SETD5,0.0853,1.7647,148.906
+lung,16,mesothelial cell,SETD5,0.0952,2.7258,273.457
+lung,16,mesothelial cell,SETD5,0.1351,2.5274,285.128
+lung,16,myeloid cell,ARID1B,0.21,5.7291,626.099
+lung,16,myeloid cell,ARID1B,0.18,5.4011,647.786
+lung,16,myeloid cell,ARID1B,0.2821,9.8197,1034.05
+lung,16,myeloid cell,CHD8,0.0128,0.3897,35.657
+lung,16,myeloid cell,CHD8,0.03,0.8993,77.7343
+lung,16,myeloid cell,CHD8,0.06,1.3736,156.525
+lung,16,myeloid cell,CREBBP,0.0769,1.7424,213.942
+lung,16,myeloid cell,CREBBP,0.085,2.5074,252.847
+lung,16,myeloid cell,CREBBP,0.1,2.3698,285.026
+lung,16,myeloid cell,EHMT1,0.07,2.1515,220.247
+lung,16,myeloid cell,EHMT1,0.1026,3.4209,285.256
+lung,16,myeloid cell,EHMT1,0.105,2.7642,301.009
+lung,16,myeloid cell,KDM6A,0.06,1.2873,156.525
+lung,16,myeloid cell,KDM6A,0.1,2.713,323.893
+lung,16,myeloid cell,KDM6A,0.1154,3.6499,356.57
+lung,16,myeloid cell,KMT2D,0.01,0.2551,24.0807
+lung,16,myeloid cell,KMT2D,0.0128,0.1519,35.657
+lung,16,myeloid cell,KMT2D,0.03,0.9172,77.7343
+lung,16,myeloid cell,NSD1,0.0513,2.1178,178.285
+lung,16,myeloid cell,NSD1,0.14,3.5137,361.211
+lung,16,myeloid cell,NSD1,0.14,4.0034,401.627
+lung,16,myeloid cell,SETD5,0.085,2.5287,246.159
+lung,16,myeloid cell,SETD5,0.105,3.0898,288.969
+lung,16,myeloid cell,SETD5,0.1154,3.3981,392.227
+lung,16,stromal cell,ARID1B,0.26,10.2987,1021.24
+lung,16,stromal cell,ARID1B,0.325,10.3982,1069.92
+lung,16,stromal cell,ARID1B,0.32,12.2976,1170.22
+lung,16,stromal cell,CHD8,0.025,0.7144,75.4983
+lung,16,stromal cell,CHD8,0.035,1.3634,162.813
+lung,16,stromal cell,CHD8,0.045,1.5271,177.015
+lung,16,stromal cell,CREBBP,0.14,4.316,435.73
+lung,16,stromal cell,CREBBP,0.14,4.572,465.181
+lung,16,stromal cell,CREBBP,0.14,4.7041,465.573
+lung,16,stromal cell,EHMT1,0.05,1.5077,139.554
+lung,16,stromal cell,EHMT1,0.06,1.7254,176.163
+lung,16,stromal cell,EHMT1,0.06,2.1327,190.632
+lung,16,stromal cell,KDM6A,0.08,2.4441,231.482
+lung,16,stromal cell,KDM6A,0.095,2.4675,264.244
+lung,16,stromal cell,KDM6A,0.125,3.1534,313.997
+lung,16,stromal cell,KMT2D,0.01,0.1607,25.1661
+lung,16,stromal cell,KMT2D,0.01,0.223,40.8497
+lung,16,stromal cell,KMT2D,0.04,0.9928,93.0362
+lung,16,stromal cell,NSD1,0.085,2.0213,213.912
+lung,16,stromal cell,NSD1,0.085,2.1522,220.961
+lung,16,stromal cell,NSD1,0.095,2.4993,299.564
+lung,16,stromal cell,SETD5,0.1,3.4842,354.031
+lung,16,stromal cell,SETD5,0.15,4.4368,430.293
+lung,16,stromal cell,SETD5,0.145,4.576,478.156
+lung,17,ciliated epithelial cell,ARID1B,0.1437,2.861,318.789
+lung,17,ciliated epithelial cell,ARID1B,0.1556,3.6376,359.8
+lung,17,ciliated epithelial cell,ARID1B,0.165,2.9765,379.752
+lung,17,ciliated epithelial cell,ARID1B,0.27,6.7492,641.21
+lung,17,ciliated epithelial cell,CHD8,0.0593,1.2858,102.8
+lung,17,ciliated epithelial cell,CHD8,0.0659,1.4938,138.142
+lung,17,ciliated epithelial cell,CHD8,0.07,1.433,145.437
+lung,17,ciliated epithelial cell,CHD8,0.09,1.3974,153.623
+lung,17,ciliated epithelial cell,CREBBP,0.06,0.9443,113.118
+lung,17,ciliated epithelial cell,CREBBP,0.1,2.0747,180.34
+lung,17,ciliated epithelial cell,CREBBP,0.1037,2.7835,231.3
+lung,17,ciliated epithelial cell,CREBBP,0.1138,2.375,265.658
+lung,17,ciliated epithelial cell,EHMT1,0.05,0.675,93.5098
+lung,17,ciliated epithelial cell,EHMT1,0.0599,1.0639,106.263
+lung,17,ciliated epithelial cell,EHMT1,0.0519,0.7621,115.65
+lung,17,ciliated epithelial cell,EHMT1,0.075,1.5745,129.277
+lung,17,ciliated epithelial cell,KDM6A,0.045,0.7939,60.1134
+lung,17,ciliated epithelial cell,KDM6A,0.04,0.8132,72.7185
+lung,17,ciliated epithelial cell,KDM6A,0.0659,0.9127,138.142
+lung,17,ciliated epithelial cell,KDM6A,0.1111,2.039,205.6
+lung,17,ciliated epithelial cell,KMT2D,0.01,0.1839,16.1597
+lung,17,ciliated epithelial cell,KMT2D,0.018,0.498,31.8789
+lung,17,ciliated epithelial cell,KMT2D,0.0222,0.3705,38.55
+lung,17,ciliated epithelial cell,KMT2D,0.02,0.2755,40.0756
+lung,17,ciliated epithelial cell,NSD1,0.08,0.993,120.227
+lung,17,ciliated epithelial cell,NSD1,0.0719,0.9865,127.516
+lung,17,ciliated epithelial cell,NSD1,0.0667,1.1343,141.35
+lung,17,ciliated epithelial cell,NSD1,0.07,1.2613,145.437
+lung,17,ciliated epithelial cell,SETD5,0.1198,2.311,255.032
+lung,17,ciliated epithelial cell,SETD5,0.1556,3.4713,295.55
+lung,17,ciliated epithelial cell,SETD5,0.14,2.5563,298.954
+lung,17,ciliated epithelial cell,SETD5,0.185,3.0818,300.567
+lung,17,endothelial cell of lymphatic vessel,ARID1B,0.1343,3.9557,420.557
+lung,17,endothelial cell of lymphatic vessel,ARID1B,0.19,5.8118,589.117
+lung,17,endothelial cell of lymphatic vessel,ARID1B,0.23,5.8605,652.881
+lung,17,endothelial cell of lymphatic vessel,ARID1B,0.22,6.3793,713.038
+lung,17,endothelial cell of lymphatic vessel,CHD8,0,0,0
+lung,17,endothelial cell of lymphatic vessel,CHD8,0.03,0.8862,78.796
+lung,17,endothelial cell of lymphatic vessel,CHD8,0.03,0.95,89.6482
+lung,17,endothelial cell of lymphatic vessel,CHD8,0.05,1.1705,110.471
+lung,17,endothelial cell of lymphatic vessel,CREBBP,0.045,1.4288,140.876
+lung,17,endothelial cell of lymphatic vessel,CREBBP,0.085,1.8065,213.875
+lung,17,endothelial cell of lymphatic vessel,CREBBP,0.0896,2.5786,252.334
+lung,17,endothelial cell of lymphatic vessel,CREBBP,0.135,4.2958,391.668
+lung,17,endothelial cell of lymphatic vessel,EHMT1,0.0448,1.5232,126.167
+lung,17,endothelial cell of lymphatic vessel,EHMT1,0.06,1.802,153.683
+lung,17,endothelial cell of lymphatic vessel,EHMT1,0.055,1.4443,160.685
+lung,17,endothelial cell of lymphatic vessel,EHMT1,0.075,1.6313,180.105
+lung,17,endothelial cell of lymphatic vessel,KDM6A,0.02,0.3777,50.2139
+lung,17,endothelial cell of lymphatic vessel,KDM6A,0.025,0.9088,76.8413
+lung,17,endothelial cell of lymphatic vessel,KDM6A,0.075,1.7802,202.618
+lung,17,endothelial cell of lymphatic vessel,KDM6A,0.1045,3.4595,294.39
+lung,17,endothelial cell of lymphatic vessel,KMT2D,0,0,0
+lung,17,endothelial cell of lymphatic vessel,KMT2D,0.015,0.4202,30.1283
+lung,17,endothelial cell of lymphatic vessel,KMT2D,0.015,0.2826,38.4207
+lung,17,endothelial cell of lymphatic vessel,KMT2D,0.025,0.7306,67.5394
+lung,17,endothelial cell of lymphatic vessel,NSD1,0.045,0.7903,110.471
+lung,17,endothelial cell of lymphatic vessel,NSD1,0.06,1.8556,192.103
+lung,17,endothelial cell of lymphatic vessel,NSD1,0.105,2.1503,236.388
+lung,17,endothelial cell of lymphatic vessel,NSD1,0.1194,5.3063,420.557
+lung,17,endothelial cell of lymphatic vessel,SETD5,0.09,2.2761,220.941
+lung,17,endothelial cell of lymphatic vessel,SETD5,0.09,2.7071,281.752
+lung,17,endothelial cell of lymphatic vessel,SETD5,0.12,2.4544,303.927
+lung,17,endothelial cell of lymphatic vessel,SETD5,0.1493,5.4065,588.779
+lung,17,endothelial cell of vascular tree,ARID1B,0.21,6.4219,608.16
+lung,17,endothelial cell of vascular tree,ARID1B,0.235,5.4375,624.771
+lung,17,endothelial cell of vascular tree,ARID1B,0.215,7.0335,657.678
+lung,17,endothelial cell of vascular tree,ARID1B,0.22,7.2232,743.322
+lung,17,endothelial cell of vascular tree,CHD8,0.03,1.0453,82.2098
+lung,17,endothelial cell of vascular tree,CHD8,0.05,1.3419,118.491
+lung,17,endothelial cell of vascular tree,CHD8,0.055,1.5694,145.429
+lung,17,endothelial cell of vascular tree,CHD8,0.05,1.7483,158.413
+lung,17,endothelial cell of vascular tree,CREBBP,0.095,2.7985,277.638
+lung,17,endothelial cell of vascular tree,CREBBP,0.105,2.5122,312.385
+lung,17,endothelial cell of vascular tree,CREBBP,0.12,3.1962,329.012
+lung,17,endothelial cell of vascular tree,CREBBP,0.16,6.0063,551.98
+lung,17,endothelial cell of vascular tree,EHMT1,0.06,1.768,158.65
+lung,17,endothelial cell of vascular tree,EHMT1,0.07,1.7203,176.164
+lung,17,endothelial cell of vascular tree,EHMT1,0.09,2.6784,247.754
+lung,17,endothelial cell of vascular tree,EHMT1,0.095,2.698,280.269
+lung,17,endothelial cell of vascular tree,KDM6A,0.055,1.5128,140.931
+lung,17,endothelial cell of vascular tree,KDM6A,0.055,1.1976,171.871
+lung,17,endothelial cell of vascular tree,KDM6A,0.08,1.7559,183.123
+lung,17,endothelial cell of vascular tree,KDM6A,0.08,1.8905,207.155
+lung,17,endothelial cell of vascular tree,KMT2D,0.02,0.4675,53.8596
+lung,17,endothelial cell of vascular tree,KMT2D,0.035,1.0435,92.5461
+lung,17,endothelial cell of vascular tree,KMT2D,0.04,1.5187,140.931
+lung,17,endothelial cell of vascular tree,KMT2D,0.04,1.1781,146.227
+lung,17,endothelial cell of vascular tree,NSD1,0.05,1.052,121.856
+lung,17,endothelial cell of vascular tree,NSD1,0.08,1.9791,172.351
+lung,17,endothelial cell of vascular tree,NSD1,0.095,1.7616,246.629
+lung,17,endothelial cell of vascular tree,NSD1,0.09,2.918,264.417
+lung,17,endothelial cell of vascular tree,SETD5,0.095,2.7031,246.629
+lung,17,endothelial cell of vascular tree,SETD5,0.095,2.6094,255.898
+lung,17,endothelial cell of vascular tree,SETD5,0.115,3.374,330.522
+lung,17,endothelial cell of vascular tree,SETD5,0.145,5.3877,473.964
+lung,17,epithelial cell of lower respiratory tract,ARID1B,0.29,6.9252,739.001
+lung,17,epithelial cell of lower respiratory tract,ARID1B,0.275,7.4746,744.438
+lung,17,epithelial cell of lower respiratory tract,ARID1B,0.3,6.758,802.994
+lung,17,epithelial cell of lower respiratory tract,ARID1B,0.31,8.5585,886.36
+lung,17,epithelial cell of lower respiratory tract,CHD8,0.06,0.7506,88.403
+lung,17,epithelial cell of lower respiratory tract,CHD8,0.045,1.0939,93.5445
+lung,17,epithelial cell of lower respiratory tract,CHD8,0.04,1.2849,95.4408
+lung,17,epithelial cell of lower respiratory tract,CHD8,0.065,1.8868,132.954
+lung,17,epithelial cell of lower respiratory tract,CREBBP,0.155,3.4404,310.226
+lung,17,epithelial cell of lower respiratory tract,CREBBP,0.185,4.2261,383.08
+lung,17,epithelial cell of lower respiratory tract,CREBBP,0.17,3.8089,400.851
+lung,17,epithelial cell of lower respiratory tract,CREBBP,0.165,4.3992,420.95
+lung,17,epithelial cell of lower respiratory tract,EHMT1,0.055,1.0746,112.253
+lung,17,epithelial cell of lower respiratory tract,EHMT1,0.06,1.3322,124.073
+lung,17,epithelial cell of lower respiratory tract,EHMT1,0.11,1.9708,184.173
+lung,17,epithelial cell of lower respiratory tract,EHMT1,0.095,2.7913,186.136
+lung,17,epithelial cell of lower respiratory tract,KDM6A,0.105,1.917,198.907
+lung,17,epithelial cell of lower respiratory tract,KDM6A,0.105,2.0338,203.863
+lung,17,epithelial cell of lower respiratory tract,KDM6A,0.095,2.1982,205.798
+lung,17,epithelial cell of lower respiratory tract,KDM6A,0.13,2.944,305.411
+lung,17,epithelial cell of lower respiratory tract,KMT2D,0.02,0.4055,36.8346
+lung,17,epithelial cell of lower respiratory tract,KMT2D,0.02,0.3927,44.318
+lung,17,epithelial cell of lower respiratory tract,KMT2D,0.02,0.8191,46.7722
+lung,17,epithelial cell of lower respiratory tract,KMT2D,0.045,0.8638,104.985
+lung,17,epithelial cell of lower respiratory tract,NSD1,0.05,0.7207,88.403
+lung,17,epithelial cell of lower respiratory tract,NSD1,0.095,1.9005,187.089
+lung,17,epithelial cell of lower respiratory tract,NSD1,0.09,1.9308,203.863
+lung,17,epithelial cell of lower respiratory tract,NSD1,0.105,1.9021,209.97
+lung,17,epithelial cell of lower respiratory tract,SETD5,0.14,3.6709,299.342
+lung,17,epithelial cell of lower respiratory tract,SETD5,0.14,3.8526,362.675
+lung,17,epithelial cell of lower respiratory tract,SETD5,0.205,3.6969,405.18
+lung,17,epithelial cell of lower respiratory tract,SETD5,0.17,3.4001,407.726
+lung,17,innate lymphoid cell,ARID1B,0.1951,7.4604,733.837
+lung,17,innate lymphoid cell,ARID1B,0.2701,9.5109,960.199
+lung,17,innate lymphoid cell,ARID1B,0.295,11.0237,1043.7
+lung,17,innate lymphoid cell,ARID1B,0.305,11.2185,1168.5
+lung,17,innate lymphoid cell,CHD8,0.0244,0.7843,73.3837
+lung,17,innate lymphoid cell,CHD8,0.05,1.105,159.625
+lung,17,innate lymphoid cell,CHD8,0.0584,1.9068,169.447
+lung,17,innate lymphoid cell,CHD8,0.065,1.992,239.693
+lung,17,innate lymphoid cell,CREBBP,0.0803,1.7636,244.757
+lung,17,innate lymphoid cell,CREBBP,0.0488,2.5831,293.535
+lung,17,innate lymphoid cell,CREBBP,0.1,3.5142,359.54
+lung,17,innate lymphoid cell,CREBBP,0.135,4.2372,454.317
+lung,17,innate lymphoid cell,EHMT1,0.0488,1.4472,146.767
+lung,17,innate lymphoid cell,EHMT1,0.1022,2.4712,263.584
+lung,17,innate lymphoid cell,EHMT1,0.1,3.1185,319.25
+lung,17,innate lymphoid cell,EHMT1,0.105,4.0381,389.501
+lung,17,innate lymphoid cell,KDM6A,0.0657,1.4038,169.447
+lung,17,innate lymphoid cell,KDM6A,0.105,2.8394,270.134
+lung,17,innate lymphoid cell,KDM6A,0.075,2.4499,284.636
+lung,17,innate lymphoid cell,KDM6A,0.0976,2.6796,293.535
+lung,17,innate lymphoid cell,KMT2D,0,0,0
+lung,17,innate lymphoid cell,KMT2D,0.0073,0.2219,18.8274
+lung,17,innate lymphoid cell,KMT2D,0.01,0.3289,29.9616
+lung,17,innate lymphoid cell,KMT2D,0.035,1.287,135.067
+lung,17,innate lymphoid cell,NSD1,0.085,2.4812,245.577
+lung,17,innate lymphoid cell,NSD1,0.0803,2.253,282.411
+lung,17,innate lymphoid cell,NSD1,0.09,2.9992,284.636
+lung,17,innate lymphoid cell,NSD1,0.1707,5.5503,587.07
+lung,17,innate lymphoid cell,SETD5,0.09,2.3685,233.298
+lung,17,innate lymphoid cell,SETD5,0.1168,3.3262,357.721
+lung,17,innate lymphoid cell,SETD5,0.11,4.05,404.482
+lung,17,innate lymphoid cell,SETD5,0.122,4.0779,440.302
+lung,17,mesothelial cell,ARID1B,0.0992,1.6207,194.262
+lung,17,mesothelial cell,ARID1B,0.1176,4.2917,211.082
+lung,17,mesothelial cell,ARID1B,0.1071,4.2916,425.677
+lung,17,mesothelial cell,ARID1B,0.22,5.3661,478.568
+lung,17,mesothelial cell,CHD8,0,0,0
+lung,17,mesothelial cell,CHD8,0.0083,0.0468,14.9432
+lung,17,mesothelial cell,CHD8,0.0179,0.2407,42.5677
+lung,17,mesothelial cell,CHD8,0.025,0.5968,47.8568
+lung,17,mesothelial cell,CREBBP,0.0536,1.5619,127.703
+lung,17,mesothelial cell,CREBBP,0.145,3.3201,358.926
+lung,17,mesothelial cell,CREBBP,0.1488,4.001,373.58
+lung,17,mesothelial cell,CREBBP,0.1471,7.0642,474.934
+lung,17,mesothelial cell,EHMT1,0.0496,0.7592,89.6593
+lung,17,mesothelial cell,EHMT1,0.0588,0.3459,105.541
+lung,17,mesothelial cell,EHMT1,0.075,1.2289,127.618
+lung,17,mesothelial cell,EHMT1,0.0893,2.0806,212.838
+lung,17,mesothelial cell,KDM6A,0.0357,1.0484,85.1354
+lung,17,mesothelial cell,KDM6A,0.065,1.1595,119.642
+lung,17,mesothelial cell,KDM6A,0.0744,1.3974,134.489
+lung,17,mesothelial cell,KDM6A,0.2059,6.4908,369.393
+lung,17,mesothelial cell,KMT2D,0,0,0
+lung,17,mesothelial cell,KMT2D,0,0,0
+lung,17,mesothelial cell,KMT2D,0,0,0
+lung,17,mesothelial cell,KMT2D,0.01,0.395,31.9045
+lung,17,mesothelial cell,NSD1,0.0536,1.4714,127.703
+lung,17,mesothelial cell,NSD1,0.0992,1.9803,179.319
+lung,17,mesothelial cell,NSD1,0.08,1.5824,183.451
+lung,17,mesothelial cell,NSD1,0.0882,3.8591,211.082
+lung,17,mesothelial cell,SETD5,0.0909,1.6708,179.319
+lung,17,mesothelial cell,SETD5,0.12,2.0694,231.308
+lung,17,mesothelial cell,SETD5,0.1071,2.9551,255.406
+lung,17,mesothelial cell,SETD5,0.1176,2.2353,316.623
+lung,17,myeloid cell,ARID1B,0.1944,6.5524,638.453
+lung,17,myeloid cell,ARID1B,0.205,7.7724,759.761
+lung,17,myeloid cell,ARID1B,0.225,7.0375,802.862
+lung,17,myeloid cell,ARID1B,0.2927,9.4653,885.415
+lung,17,myeloid cell,CHD8,0.0278,0.929,91.2076
+lung,17,myeloid cell,CHD8,0.035,1.3984,126.627
+lung,17,myeloid cell,CHD8,0.04,1.8509,141.681
+lung,17,myeloid cell,CHD8,0.061,1.9309,183.189
+lung,17,myeloid cell,CREBBP,0.0556,1.8497,182.415
+lung,17,myeloid cell,CREBBP,0.07,1.5543,188.909
+lung,17,myeloid cell,CREBBP,0.1037,2.7839,290.05
+lung,17,myeloid cell,CREBBP,0.09,3.5173,323.602
+lung,17,myeloid cell,EHMT1,0.0556,2.1567,182.415
+lung,17,myeloid cell,EHMT1,0.0793,2.0935,198.455
+lung,17,myeloid cell,EHMT1,0.1,2.0978,283.363
+lung,17,myeloid cell,EHMT1,0.08,3.2836,323.602
+lung,17,myeloid cell,KDM6A,0.05,1.2469,129.875
+lung,17,myeloid cell,KDM6A,0.0732,2.2897,213.721
+lung,17,myeloid cell,KDM6A,0.075,2.2648,253.254
+lung,17,myeloid cell,KDM6A,0.1944,5.689,638.453
+lung,17,myeloid cell,KMT2D,0.005,0.173,14.0696
+lung,17,myeloid cell,KMT2D,0.0122,0.4704,30.5316
+lung,17,myeloid cell,KMT2D,0.025,1.1584,118.068
+lung,17,myeloid cell,KMT2D,0.0278,0.8667,182.415
+lung,17,myeloid cell,NSD1,0.075,2.5919,253.254
+lung,17,myeloid cell,NSD1,0.1159,3.1599,320.581
+lung,17,myeloid cell,NSD1,0.11,3.0618,330.59
+lung,17,myeloid cell,NSD1,0.1111,3.5684,456.038
+lung,17,myeloid cell,SETD5,0.05,1.4308,154.766
+lung,17,myeloid cell,SETD5,0.0833,3.147,273.623
+lung,17,myeloid cell,SETD5,0.11,3.0952,318.783
+lung,17,myeloid cell,SETD5,0.0915,2.4707,320.581
+lung,17,neuroendocrine cell,ARID1B,0.2072,6.4052,585.549
+lung,17,neuroendocrine cell,ARID1B,0.2671,6.6807,753.241
+lung,17,neuroendocrine cell,ARID1B,0.25,7.5675,770.636
+lung,17,neuroendocrine cell,CHD8,0.0205,0.7573,52.859
+lung,17,neuroendocrine cell,CHD8,0.0341,0.5669,85.6262
+lung,17,neuroendocrine cell,CHD8,0.036,0.9111,93.6878
+lung,17,neuroendocrine cell,CREBBP,0.0721,1.6397,234.22
+lung,17,neuroendocrine cell,CREBBP,0.1027,2.6606,237.866
+lung,17,neuroendocrine cell,CREBBP,0.1136,3.0658,313.963
+lung,17,neuroendocrine cell,EHMT1,0.0479,0.9076,105.718
+lung,17,neuroendocrine cell,EHMT1,0.0341,1.3685,114.168
+lung,17,neuroendocrine cell,EHMT1,0.0631,1.9002,163.954
+lung,17,neuroendocrine cell,KDM6A,0.0227,0.7638,85.6262
+lung,17,neuroendocrine cell,KDM6A,0.0479,0.8444,92.5033
+lung,17,neuroendocrine cell,KDM6A,0.027,0.4012,117.11
+lung,17,neuroendocrine cell,KMT2D,0.009,0.2596,23.4219
+lung,17,neuroendocrine cell,KMT2D,0.0114,0.2343,28.5421
+lung,17,neuroendocrine cell,KMT2D,0.0274,1.0528,79.2885
+lung,17,neuroendocrine cell,NSD1,0.0685,1.0651,145.362
+lung,17,neuroendocrine cell,NSD1,0.0795,2.3538,199.794
+lung,17,neuroendocrine cell,NSD1,0.1351,4.2232,374.751
+lung,17,neuroendocrine cell,SETD5,0.1136,2.3899,285.421
+lung,17,neuroendocrine cell,SETD5,0.0822,2.0743,317.154
+lung,17,neuroendocrine cell,SETD5,0.1532,4.6281,491.861
+lung,17,stromal cell,ARID1B,0.245,7.7195,830.204
+lung,17,stromal cell,ARID1B,0.245,9.7269,902.502
+lung,17,stromal cell,ARID1B,0.26,8.4733,928.807
+lung,17,stromal cell,ARID1B,0.265,11.1468,1059.98
+lung,17,stromal cell,CHD8,0.01,0.252,23.2202
+lung,17,stromal cell,CHD8,0.02,0.3051,55.5386
+lung,17,stromal cell,CHD8,0.04,1.6054,158.205
+lung,17,stromal cell,CHD8,0.065,2.7034,293.764
+lung,17,stromal cell,CREBBP,0.095,3.3081,319.309
+lung,17,stromal cell,CREBBP,0.095,3.1998,347.116
+lung,17,stromal cell,CREBBP,0.125,3.9464,406.353
+lung,17,stromal cell,CREBBP,0.125,4.4743,442.975
+lung,17,stromal cell,EHMT1,0.065,1.9719,221.487
+lung,17,stromal cell,EHMT1,0.07,2.3143,222.154
+lung,17,stromal cell,EHMT1,0.095,2.4697,242.675
+lung,17,stromal cell,EHMT1,0.085,2.8993,243.812
+lung,17,stromal cell,KDM6A,0.055,1.9847,194.385
+lung,17,stromal cell,KDM6A,0.09,2.6233,280.992
+lung,17,stromal cell,KDM6A,0.145,4.3962,429.573
+lung,17,stromal cell,KDM6A,0.145,4.9338,474.616
+lung,17,stromal cell,KMT2D,0.005,0.2101,13.8846
+lung,17,stromal cell,KMT2D,0.01,0.2558,25.5447
+lung,17,stromal cell,KMT2D,0.01,0.3551,31.6411
+lung,17,stromal cell,KMT2D,0.015,0.3132,34.8303
+lung,17,stromal cell,NSD1,0.085,2.3672,229.903
+lung,17,stromal cell,NSD1,0.075,2.4823,237.308
+lung,17,stromal cell,NSD1,0.1,3.2317,290.252
+lung,17,stromal cell,NSD1,0.095,2.8307,305.462
+lung,17,stromal cell,SETD5,0.125,3.1661,325.082
+lung,17,stromal cell,SETD5,0.13,3.4602,344.854
+lung,17,stromal cell,SETD5,0.135,4.5409,444.309
+lung,17,stromal cell,SETD5,0.135,4.3528,458.795
+spleen,16,endothelial cell of vascular tree,ARID1B,0.2056,6.2218,657.713
+spleen,16,endothelial cell of vascular tree,ARID1B,0.245,7.3414,775.453
+spleen,16,endothelial cell of vascular tree,ARID1B,0.27,8.2013,828.404
+spleen,16,endothelial cell of vascular tree,CHD8,0.02,0.3164,47.7202
+spleen,16,endothelial cell of vascular tree,CHD8,0.028,0.6429,63.6497
+spleen,16,endothelial cell of vascular tree,CHD8,0.085,1.8828,185.173
+spleen,16,endothelial cell of vascular tree,CREBBP,0.135,2.8942,302.124
+spleen,16,endothelial cell of vascular tree,CREBBP,0.1402,3.9252,403.115
+spleen,16,endothelial cell of vascular tree,CREBBP,0.15,3.9457,405.621
+spleen,16,endothelial cell of vascular tree,EHMT1,0.11,2.7422,224.156
+spleen,16,endothelial cell of vascular tree,EHMT1,0.105,2.9961,298.251
+spleen,16,endothelial cell of vascular tree,EHMT1,0.1869,6.2752,572.847
+spleen,16,endothelial cell of vascular tree,KDM6A,0.095,1.6808,185.173
+spleen,16,endothelial cell of vascular tree,KDM6A,0.0654,2.9598,233.382
+spleen,16,endothelial cell of vascular tree,KDM6A,0.11,3.4475,310.181
+spleen,16,endothelial cell of vascular tree,KMT2D,0.0093,0.3554,21.2166
+spleen,16,endothelial cell of vascular tree,KMT2D,0.015,0.4104,35.7901
+spleen,16,endothelial cell of vascular tree,KMT2D,0.04,1.0069,77.9674
+spleen,16,endothelial cell of vascular tree,NSD1,0.0654,1.6116,148.516
+spleen,16,endothelial cell of vascular tree,NSD1,0.125,2.5441,282.632
+spleen,16,endothelial cell of vascular tree,NSD1,0.125,3.8744,345.971
+spleen,16,endothelial cell of vascular tree,SETD5,0.14,2.7754,302.124
+spleen,16,endothelial cell of vascular tree,SETD5,0.12,3.6583,310.181
+spleen,16,endothelial cell of vascular tree,SETD5,0.1215,4.1562,403.115
+spleen,16,hematopoietic cell,ARID1B,0.13,3.8451,399.117
+spleen,16,hematopoietic cell,ARID1B,0.15,4.2918,461.947
+spleen,16,hematopoietic cell,ARID1B,0.17,4.6063,523.554
+spleen,16,hematopoietic cell,CHD8,0.03,0.7613,66.8367
+spleen,16,hematopoietic cell,CHD8,0.045,1.2847,128.319
+spleen,16,hematopoietic cell,CHD8,0.05,1.5777,133.039
+spleen,16,hematopoietic cell,CREBBP,0.105,2.5683,267.347
+spleen,16,hematopoietic cell,CREBBP,0.105,2.9104,320.797
+spleen,16,hematopoietic cell,CREBBP,0.115,3.6911,399.117
+spleen,16,hematopoietic cell,EHMT1,0.015,0.4666,38.4956
+spleen,16,hematopoietic cell,EHMT1,0.07,2.1019,167.092
+spleen,16,hematopoietic cell,EHMT1,0.08,2.2507,239.47
+spleen,16,hematopoietic cell,KDM6A,0.04,0.938,89.1156
+spleen,16,hematopoietic cell,KDM6A,0.035,1.0097,106.431
+spleen,16,hematopoietic cell,KDM6A,0.07,2.364,230.974
+spleen,16,hematopoietic cell,KMT2D,0.005,0.0503,13.3039
+spleen,16,hematopoietic cell,KMT2D,0.015,0.5058,76.9912
+spleen,16,hematopoietic cell,KMT2D,0.04,1.0847,122.534
+spleen,16,hematopoietic cell,NSD1,0.07,1.9612,186.254
+spleen,16,hematopoietic cell,NSD1,0.08,2.0251,211.65
+spleen,16,hematopoietic cell,NSD1,0.1,2.7575,256.637
+spleen,16,hematopoietic cell,SETD5,0.065,1.5123,155.952
+spleen,16,hematopoietic cell,SETD5,0.095,3.7369,320.797
+spleen,16,hematopoietic cell,SETD5,0.1,3.8687,332.597
+spleen,16,innate lymphoid cell,ARID1B,0.3158,11.6865,1275.1
+spleen,16,innate lymphoid cell,ARID1B,0.415,15.2232,1523.66
+spleen,16,innate lymphoid cell,ARID1B,0.359,16.06,1688.43
+spleen,16,innate lymphoid cell,CHD8,0.0132,0.8811,106.259
+spleen,16,innate lymphoid cell,CHD8,0.0449,1.5188,131.322
+spleen,16,innate lymphoid cell,CHD8,0.06,2.1842,167.962
+spleen,16,innate lymphoid cell,CREBBP,0.15,4.5918,443.901
+spleen,16,innate lymphoid cell,CREBBP,0.1282,5.2165,450.248
+spleen,16,innate lymphoid cell,CREBBP,0.1579,5.2766,460.454
+spleen,16,innate lymphoid cell,EHMT1,0.105,3.0391,311.93
+spleen,16,innate lymphoid cell,EHMT1,0.109,3.2829,356.446
+spleen,16,innate lymphoid cell,EHMT1,0.1711,5.7295,566.713
+spleen,16,innate lymphoid cell,KDM6A,0.1,2.6031,263.941
+spleen,16,innate lymphoid cell,KDM6A,0.0962,2.4628,281.405
+spleen,16,innate lymphoid cell,KDM6A,0.1316,4.7536,460.454
+spleen,16,innate lymphoid cell,KMT2D,0.005,0.1247,11.9973
+spleen,16,innate lymphoid cell,KMT2D,0.0064,0.3816,56.281
+spleen,16,innate lymphoid cell,KMT2D,0.0263,0.7834,70.8391
+spleen,16,innate lymphoid cell,NSD1,0.0395,0.9177,106.259
+spleen,16,innate lymphoid cell,NSD1,0.11,3.402,287.935
+spleen,16,innate lymphoid cell,NSD1,0.141,4.71,431.487
+spleen,16,innate lymphoid cell,SETD5,0.1053,3.2965,283.356
+spleen,16,innate lymphoid cell,SETD5,0.13,3.2874,323.927
+spleen,16,innate lymphoid cell,SETD5,0.1154,3.747,356.446
+spleen,16,myeloid cell,ARID1B,0.1463,5.9769,502.702
+spleen,16,myeloid cell,ARID1B,0.21,5.7947,580
+spleen,16,myeloid cell,ARID1B,0.2373,7.4057,813.027
+spleen,16,myeloid cell,CHD8,0,0,0
+spleen,16,myeloid cell,CHD8,0.0169,0.4198,46.4587
+spleen,16,myeloid cell,CHD8,0.045,1.5017,125.098
+spleen,16,myeloid cell,CREBBP,0.0732,2.1621,188.513
+spleen,16,myeloid cell,CREBBP,0.11,2.9208,284.314
+spleen,16,myeloid cell,CREBBP,0.0763,3.0616,301.981
+spleen,16,myeloid cell,EHMT1,0.0593,1.7797,162.605
+spleen,16,myeloid cell,EHMT1,0.145,3.8573,363.922
+spleen,16,myeloid cell,EHMT1,0.122,3.705,377.026
+spleen,16,myeloid cell,KDM6A,0.06,1.3542,136.471
+spleen,16,myeloid cell,KDM6A,0.0763,1.6227,209.064
+spleen,16,myeloid cell,KDM6A,0.122,4.3123,377.026
+spleen,16,myeloid cell,KMT2D,0.0244,0.5156,62.8378
+spleen,16,myeloid cell,KMT2D,0.03,0.937,68.2353
+spleen,16,myeloid cell,KMT2D,0.0339,1.1867,92.9174
+spleen,16,myeloid cell,NSD1,0.12,2.6561,329.804
+spleen,16,myeloid cell,NSD1,0.1102,3.4702,371.67
+spleen,16,myeloid cell,NSD1,0.122,5.7323,439.864
+spleen,16,myeloid cell,SETD5,0.0976,2.6282,251.351
+spleen,16,myeloid cell,SETD5,0.1,3.2168,272.941
+spleen,16,myeloid cell,SETD5,0.1186,3.7308,371.67
+spleen,16,stromal cell,ARID1B,0.2245,7.7323,910.253
+spleen,16,stromal cell,ARID1B,0.2687,8.508,914.204
+spleen,16,stromal cell,ARID1B,0.35,10.3779,1112.2
+spleen,16,stromal cell,CHD8,0.0204,0.592,58.1013
+spleen,16,stromal cell,CHD8,0.0299,1.0196,99.37
+spleen,16,stromal cell,CHD8,0.055,0.8892,120.238
+spleen,16,stromal cell,CREBBP,0.0746,3.8252,377.606
+spleen,16,stromal cell,CREBBP,0.245,6.3375,651.29
+spleen,16,stromal cell,CREBBP,0.2381,8.1868,813.418
+spleen,16,stromal cell,EHMT1,0.085,2.0359,200.397
+spleen,16,stromal cell,EHMT1,0.0896,2.4457,258.362
+spleen,16,stromal cell,EHMT1,0.0952,3.1906,348.608
+spleen,16,stromal cell,KDM6A,0.135,3.1843,290.575
+spleen,16,stromal cell,KDM6A,0.0884,3.2949,329.24
+spleen,16,stromal cell,KDM6A,0.1343,3.269,377.606
+spleen,16,stromal cell,KMT2D,0,0,0
+spleen,16,stromal cell,KMT2D,0.015,0.3688,40.0794
+spleen,16,stromal cell,KMT2D,0.0272,1.2499,96.8354
+spleen,16,stromal cell,NSD1,0.0612,2.0188,193.671
+spleen,16,stromal cell,NSD1,0.1119,3.0534,337.858
+spleen,16,stromal cell,NSD1,0.145,2.9316,340.675
+spleen,16,stromal cell,SETD5,0.1497,4.6203,445.443
+spleen,16,stromal cell,SETD5,0.18,4.6313,500.992
+spleen,16,stromal cell,SETD5,0.1567,4.9146,596.22
+thymus,16,professional antigen presenting cell,ARID1B,0.1748,6.1371,603.27
+thymus,16,professional antigen presenting cell,ARID1B,0.2917,9.0639,771.88
+thymus,16,professional antigen presenting cell,ARID1B,0.285,10.1272,1007.1
+thymus,16,professional antigen presenting cell,CHD8,0.025,0.6897,63.7406
+thymus,16,professional antigen presenting cell,CHD8,0.0291,0.8916,95.2532
+thymus,16,professional antigen presenting cell,CHD8,0.0556,1.3946,178.126
+thymus,16,professional antigen presenting cell,CREBBP,0.11,3.0644,280.458
+thymus,16,professional antigen presenting cell,CREBBP,0.1068,3.3555,349.262
+thymus,16,professional antigen presenting cell,CREBBP,0.125,4.2848,385.94
+thymus,16,professional antigen presenting cell,EHMT1,0.0388,1.2201,127.004
+thymus,16,professional antigen presenting cell,EHMT1,0.0694,1.5973,237.501
+thymus,16,professional antigen presenting cell,EHMT1,0.17,5.6865,548.169
+thymus,16,professional antigen presenting cell,KDM6A,0.0417,0.8579,118.751
+thymus,16,professional antigen presenting cell,KDM6A,0.0777,2.7864,254.009
+thymus,16,professional antigen presenting cell,KDM6A,0.135,4.4752,420.688
+thymus,16,professional antigen presenting cell,KMT2D,0.0139,0.2591,29.6877
+thymus,16,professional antigen presenting cell,KMT2D,0.0194,0.6679,63.5021
+thymus,16,professional antigen presenting cell,KMT2D,0.03,0.7476,89.2368
+thymus,16,professional antigen presenting cell,NSD1,0.0972,2.3372,207.814
+thymus,16,professional antigen presenting cell,NSD1,0.0874,3.0212,317.511
+thymus,16,professional antigen presenting cell,NSD1,0.135,4.0891,356.947
+thymus,16,professional antigen presenting cell,SETD5,0.0417,1.0407,148.438
+thymus,16,professional antigen presenting cell,SETD5,0.125,3.4997,344.199
+thymus,16,professional antigen presenting cell,SETD5,0.0971,4.0721,412.764
+thymus,16,thymocyte,ARID1B,0.28,9.0967,884.49
+thymus,16,thymocyte,ARID1B,0.265,10.2518,1013.76
+thymus,16,thymocyte,ARID1B,0.275,9.9677,1020.96
+thymus,16,thymocyte,ARID1B,0.2909,10.7281,1070.53
+thymus,16,thymocyte,CHD8,0,0,0
+thymus,16,thymocyte,CHD8,0.05,1.6468,133.169
+thymus,16,thymocyte,CHD8,0.05,1.5868,155.962
+thymus,16,thymocyte,CHD8,0.08,1.8723,203.194
+thymus,16,thymocyte,CREBBP,0.115,3.5301,321.825
+thymus,16,thymocyte,CREBBP,0.095,3.2827,343.117
+thymus,16,thymocyte,CREBBP,0.115,3.6503,358.577
+thymus,16,thymocyte,CREBBP,0.1273,4.7374,566.751
+thymus,16,thymocyte,EHMT1,0.085,2.0117,199.754
+thymus,16,thymocyte,EHMT1,0.09,3.1416,311.925
+thymus,16,thymocyte,EHMT1,0.0909,3.0759,314.861
+thymus,16,thymocyte,EHMT1,0.105,3.2107,334.672
+thymus,16,thymocyte,KDM6A,0.08,1.8962,199.754
+thymus,16,thymocyte,KDM6A,0.1,3.714,358.714
+thymus,16,thymocyte,KDM6A,0.145,4.2636,418.34
+thymus,16,thymocyte,KDM6A,0.1273,6.0386,629.723
+thymus,16,thymocyte,KMT2D,0.025,0.5691,59.7629
+thymus,16,thymocyte,KMT2D,0.0182,0.5363,62.9723
+thymus,16,thymocyte,KMT2D,0.035,0.7175,77.682
+thymus,16,thymocyte,KMT2D,0.04,1.8898,155.962
+thymus,16,thymocyte,NSD1,0.115,2.9805,288.533
+thymus,16,thymocyte,NSD1,0.175,4.9811,442.245
+thymus,16,thymocyte,NSD1,0.135,4.394,452.291
+thymus,16,thymocyte,NSD1,0.2,7.2511,692.695
+thymus,16,thymocyte,SETD5,0.08,2.6667,265.136
+thymus,16,thymocyte,SETD5,0.16,4.5222,421.702
+thymus,16,thymocyte,SETD5,0.17,4.479,502.008
+thymus,16,thymocyte,SETD5,0.2182,7.8765,881.612

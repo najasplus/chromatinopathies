@@ -1,0 +1,49 @@
+schema_version 7.0.0
+title Survey of human embryonic development
+citation Publication: https://doi.org/10.1126/science.aba7721 Dataset Version: https://datasets.cellxgene.cziscience.com/dd2564a6-27a0-433a-893c-72475e4a39fe.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/c114c20f-1ef4-49a5-9c2e-d965787fb90c
+organism Homo sapiens
+panel {'SETD5': 1209, 'CHD8': 2503, 'ARID1B': 36104, 'KMT2D': 43525, 'KDM6A': 39648, 'EHMT1': 11154, 'NSD1': 24788, 'CREBBP': 44031}
+donor_id 28 0
+tissue 15 0
+tissue_ontology_term_id 15 0
+cell_type 72 0
+cell_type_ontology_term_id 72 0
+development_stage 8 0
+development_stage_ontology_term_id 8 0
+assay 1 0
+suspension_type 2 0
+disease 2 0
+is_primary_data 1 0
+n_counts 15508 0
+Development_day 18 0
+n_counts mismatches 4062980
+count    4.062980e+06
+mean     1.057236e+03
+std      1.324175e+03
+min      2.510000e+02
+25%      4.040000e+02
+50%      6.680000e+02
+75%      1.234000e+03
+max      2.241880e+05
+Name: n_counts, dtype: float64 4062980
+development_stage_ontology_term_id  HsapDv:0000047  HsapDv:0000049  HsapDv:0000050  HsapDv:0000051  HsapDv:0000052  HsapDv:0000053  HsapDv:0000054  HsapDv:0000055
+Development_day
+72                                           32423               0               0               0               0               0               0               0
+74                                           12481               0               0               0               0               0               0               0
+85                                               0           32561               0               0               0               0               0               0
+89                                               0          673464               0               0               0               0               0               0
+90                                               0           53389               0               0               0               0               0               0
+94                                               0               0          240133               0               0               0               0               0
+96                                               0               0           15810               0               0               0               0               0
+100                                              0               0               0           37004               0               0               0               0
+110                                              0               0               0               0         1511753               0               0               0
+112                                              0               0               0               0               0           51136               0               0
+113                                              0               0               0               0               0           72051               0               0
+115                                              0               0               0               0               0          424949               0               0
+117                                              0               0               0               0               0          113296               0               0
+119                                              0               0               0               0               0               0           16900               0
+120                                              0               0               0               0               0               0          120336               0
+122                                              0               0               0               0               0               0          257680               0
+125                                              0               0               0               0               0               0          390967               0
+129                                              0               0               0               0               0               0               0            6647
+seconds 3.94 peak_KiB 761384 cumulative_reserved 320672835

@@ -1,0 +1,44 @@
+test_cumulative_budget (test_followup.FollowupTests.test_cumulative_budget) ... ok
+test_denominators_missing_zero (test_followup.FollowupTests.test_denominators_missing_zero) ... ok
+test_exact_gate (test_followup.FollowupTests.test_exact_gate) ... ok
+test_invalid (test_followup.FollowupTests.test_invalid) ... ok
+test_pairs (test_followup.FollowupTests.test_pairs) ... ok
+test_stratified (test_followup.FollowupTests.test_stratified) ... ok
+test_tau (test_followup.FollowupTests.test_tau) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.092s
+
+OK
+test_budget (test_pilot.PilotTests.test_budget) ... ok
+test_denominators (test_pilot.PilotTests.test_denominators) ... ok
+test_gate (test_pilot.PilotTests.test_gate) ... ok
+test_invalid (test_pilot.PilotTests.test_invalid) ... ok
+test_zero_and_donors (test_pilot.PilotTests.test_zero_and_donors) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
+test_abstract_and_retraction_cannot_give_verified_support (test_lea.AuditTests.test_abstract_and_retraction_cannot_give_verified_support) ... ok
+test_cli_writes_both_reports_when_gate_blocks (test_lea.AuditTests.test_cli_writes_both_reports_when_gate_blocks) ... ok
+test_human_gate_and_stale_review (test_lea.AuditTests.test_human_gate_and_stale_review) ... ok
+test_ollama_cache_replays_identical_prompt_without_network (test_lea.AuditTests.test_ollama_cache_replays_identical_prompt_without_network) ... ok
+test_semantic_issue_and_quote_grounding (test_lea.AuditTests.test_semantic_issue_and_quote_grounding) ... ok
+test_citation_conflicts_do_not_disappear (test_lea.MarkdownTests.test_citation_conflicts_do_not_disappear) ... ok
+test_fenced_example_is_ignored (test_lea.MarkdownTests.test_fenced_example_is_ignored) ... ok
+test_heading_claim_is_kept (test_lea.MarkdownTests.test_heading_claim_is_kept) ... ok
+test_inventory_pmids (test_lea.MarkdownTests.test_inventory_pmids) ... ok
+test_link_text_and_doi_parentheses (test_lea.MarkdownTests.test_link_text_and_doi_parentheses) ... ok
+test_sentences_and_citation_scope (test_lea.MarkdownTests.test_sentences_and_citation_scope) ... ok
+test_clingen_requires_exact_assertion (test_lea.SourceTests.test_clingen_requires_exact_assertion) ... ok
+test_crossref_and_europe_pmc_exact_identity_and_provenance (test_lea.SourceTests.test_crossref_and_europe_pmc_exact_identity_and_provenance) ... ok
+test_geo_does_not_inherit_publication_identity (test_lea.SourceTests.test_geo_does_not_inherit_publication_identity) ... ok
+test_missing_and_wrong_identity (test_lea.SourceTests.test_missing_and_wrong_identity) ... ok
+test_snapshot_replay_and_tamper_detection (test_lea.SourceTests.test_snapshot_replay_and_tamper_detection) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.091s
+
+OK
+1 candidate passages. Gate blocked. Reports in /tmp/tmp9farsstw/out

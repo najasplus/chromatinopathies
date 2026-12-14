@@ -1,0 +1,2 @@
+tiledbsoma._exception.SOMAError: [ManagedQuery] [unnamed] Query FAILED: SparseIndexReaderBase: Cannot set array memory budget (30000000.000000) because it is smaller than the current memory usage (206547478).
+seconds 11.12 peak_KiB 2196436 cumulative_reserved 89906800
