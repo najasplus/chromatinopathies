@@ -1,0 +1,57 @@
+gene,week,cell_type,tissues,n,tau
+ARID1B,16,endothelial cell of vascular tree,lung / spleen,2,0.0905621
+ARID1B,16,myeloid cell,lung / spleen,2,0.104642
+ARID1B,16,stromal cell,lung / spleen,2,0.145537
+ARID1B,17,endothelial cell of lymphatic vessel,heart / lung,2,0.418052
+ARID1B,17,endothelial cell of vascular tree,heart / lung,2,0.21735
+ARID1B,17,myeloid cell,heart / lung,2,0.30328
+ARID1B,17,stromal cell,heart / lung,2,0.655262
+CHD8,16,endothelial cell of vascular tree,lung / spleen,2,0.559104
+CHD8,16,myeloid cell,lung / spleen,2,0.40234
+CHD8,16,stromal cell,lung / spleen,2,0.389669
+CHD8,17,endothelial cell of lymphatic vessel,heart / lung,2,0.558255
+CHD8,17,endothelial cell of vascular tree,heart / lung,2,0.0928419
+CHD8,17,myeloid cell,heart / lung,2,0.00893612
+CHD8,17,stromal cell,heart / lung,2,0.409273
+CREBBP,16,endothelial cell of vascular tree,lung / spleen,2,0.0358251
+CREBBP,16,myeloid cell,lung / spleen,2,0.110675
+CREBBP,16,stromal cell,lung / spleen,2,0.285754
+CREBBP,17,endothelial cell of lymphatic vessel,heart / lung,2,0.0698012
+CREBBP,17,endothelial cell of vascular tree,heart / lung,2,0.00155191
+CREBBP,17,myeloid cell,heart / lung,2,0.115424
+CREBBP,17,stromal cell,heart / lung,2,0.229145
+EHMT1,16,endothelial cell of vascular tree,lung / spleen,2,0.180862
+EHMT1,16,myeloid cell,lung / spleen,2,0.216162
+EHMT1,16,stromal cell,lung / spleen,2,0.318156
+EHMT1,17,endothelial cell of lymphatic vessel,heart / lung,2,0.422975
+EHMT1,17,endothelial cell of vascular tree,heart / lung,2,0.274877
+EHMT1,17,myeloid cell,heart / lung,2,0.454582
+EHMT1,17,stromal cell,heart / lung,2,0.402402
+KDM6A,16,endothelial cell of vascular tree,lung / spleen,2,0.299465
+KDM6A,16,myeloid cell,lung / spleen,2,0.354527
+KDM6A,16,stromal cell,lung / spleen,2,0.197413
+KDM6A,17,endothelial cell of lymphatic vessel,heart / lung,2,0.0903502
+KDM6A,17,endothelial cell of vascular tree,heart / lung,2,0.711363
+KDM6A,17,myeloid cell,heart / lung,2,0.11567
+KDM6A,17,stromal cell,heart / lung,2,0.786765
+KMT2D,16,endothelial cell of vascular tree,lung / spleen,2,0.441752
+KMT2D,16,myeloid cell,lung / spleen,2,0.477441
+KMT2D,16,stromal cell,lung / spleen,2,0.0188573
+KMT2D,17,endothelial cell of lymphatic vessel,heart / lung,2,1
+KMT2D,17,endothelial cell of vascular tree,heart / lung,2,0.384734
+KMT2D,17,myeloid cell,heart / lung,2,0.47048
+KMT2D,17,stromal cell,heart / lung,2,0.274326
+NSD1,16,endothelial cell of vascular tree,lung / spleen,2,0.206069
+NSD1,16,myeloid cell,lung / spleen,2,0.0281398
+NSD1,16,stromal cell,lung / spleen,2,0.345994
+NSD1,17,endothelial cell of lymphatic vessel,heart / lung,2,0.156601
+NSD1,17,endothelial cell of vascular tree,heart / lung,2,0.099226
+NSD1,17,myeloid cell,heart / lung,2,0.27497
+NSD1,17,stromal cell,heart / lung,2,0.327817
+SETD5,16,endothelial cell of vascular tree,lung / spleen,2,0.104963
+SETD5,16,myeloid cell,lung / spleen,2,0.0554639
+SETD5,16,stromal cell,lung / spleen,2,0.141119
+SETD5,17,endothelial cell of lymphatic vessel,heart / lung,2,0.13614
+SETD5,17,endothelial cell of vascular tree,heart / lung,2,0.210598
+SETD5,17,myeloid cell,heart / lung,2,0.314505
+SETD5,17,stromal cell,heart / lung,2,0.386611

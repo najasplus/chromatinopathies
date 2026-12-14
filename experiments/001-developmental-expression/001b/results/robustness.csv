@@ -1,0 +1,945 @@
+gene,a,b,axis,mode,delta_cpm,stable_loo,detection_agrees,weight_agrees,alternate,thin,min50,alternate_agrees,thin_agrees,min50_agrees,concordant
+ARID1B,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,heart / 17 / cardiac muscle cell,cell_type,paired,347.328,True,True,True,342.831,335.175,NA,True,True,False,False
+ARID1B,heart / 17 / endocardial cell,heart / 17 / cardiac muscle cell,cell_type,paired,-92.5893,True,True,True,-118.243,16.3344,-92.5893,True,False,True,False
+ARID1B,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / cardiac muscle cell,cell_type,paired,41.5164,False,True,True,37.0193,NA,NA,True,False,False,False
+ARID1B,heart / 17 / endothelial cell of vascular tree,heart / 17 / cardiac muscle cell,cell_type,paired,181.982,True,True,True,221.333,105.29,181.982,True,True,True,True
+ARID1B,heart / 17 / epicardial adipocyte,heart / 17 / cardiac muscle cell,cell_type,paired,99.3206,True,True,True,94.8236,179.619,99.3206,True,True,True,True
+ARID1B,heart / 17 / myeloid cell,heart / 17 / cardiac muscle cell,cell_type,paired,224.483,True,True,True,219.986,NA,NA,True,False,False,False
+ARID1B,heart / 17 / smooth muscle cell,heart / 17 / cardiac muscle cell,cell_type,paired,130.826,True,True,True,132.582,250.326,130.826,True,True,True,True
+ARID1B,heart / 17 / stromal cell,heart / 17 / cardiac muscle cell,cell_type,paired,-4.21228,False,False,False,18.0462,36.0759,-4.21228,False,False,True,False
+ARID1B,heart / 17 / endocardial cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-439.917,True,True,True,-461.073,-318.841,NA,True,True,False,False
+ARID1B,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-305.811,True,True,True,-305.811,NA,NA,True,False,False,False
+ARID1B,heart / 17 / endothelial cell of vascular tree,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-165.346,False,True,True,-121.498,-229.885,NA,True,True,False,False
+ARID1B,heart / 17 / epicardial adipocyte,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-248.007,True,True,True,-248.007,-155.556,NA,True,True,False,False
+ARID1B,heart / 17 / myeloid cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-122.845,False,True,True,-122.845,NA,NA,True,False,False,False
+ARID1B,heart / 17 / smooth muscle cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-216.502,True,True,True,-210.248,-84.8485,NA,True,True,False,False
+ARID1B,heart / 17 / stromal cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-351.54,True,True,True,-324.784,-299.099,NA,True,True,False,False
+ARID1B,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / endocardial cell,cell_type,paired,134.106,True,True,True,155.262,NA,NA,True,False,False,False
+ARID1B,heart / 17 / endothelial cell of vascular tree,heart / 17 / endocardial cell,cell_type,paired,274.571,True,True,True,339.575,88.9555,274.571,True,True,True,True
+ARID1B,heart / 17 / epicardial adipocyte,heart / 17 / endocardial cell,cell_type,paired,191.91,True,True,True,213.066,163.285,191.91,True,True,True,True
+ARID1B,heart / 17 / myeloid cell,heart / 17 / endocardial cell,cell_type,paired,317.072,True,True,True,338.228,NA,NA,True,False,False,False
+ARID1B,heart / 17 / smooth muscle cell,heart / 17 / endocardial cell,cell_type,paired,223.415,True,True,True,250.825,233.992,223.415,True,True,True,True
+ARID1B,heart / 17 / stromal cell,heart / 17 / endocardial cell,cell_type,paired,88.3771,True,True,True,136.289,19.7415,88.3771,True,True,True,True
+ARID1B,heart / 17 / endothelial cell of vascular tree,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,140.465,True,True,True,184.313,NA,NA,True,False,False,False
+ARID1B,heart / 17 / epicardial adipocyte,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,57.8043,True,True,True,57.8043,NA,NA,True,False,False,False
+ARID1B,heart / 17 / myeloid cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,182.966,True,True,True,182.966,NA,NA,True,False,False,False
+ARID1B,heart / 17 / smooth muscle cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,89.3094,True,True,True,95.5632,NA,NA,True,False,False,False
+ARID1B,heart / 17 / stromal cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-45.7286,False,True,False,-18.973,NA,NA,True,False,False,False
+ARID1B,lung / 17 / endothelial cell of lymphatic vessel,heart / 17 / endothelial cell of lymphatic vessel,tissue,insufficient pairs,259.61,True,True,True,266.747,NA,NA,True,False,False,False
+ARID1B,heart / 17 / epicardial adipocyte,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-82.6609,True,False,True,-126.509,74.3295,-82.6609,True,False,True,False
+ARID1B,heart / 17 / myeloid cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,42.5012,False,True,True,-1.347,NA,NA,False,False,False,False
+ARID1B,heart / 17 / smooth muscle cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-51.1558,True,True,True,-88.7502,145.037,-51.1558,True,False,True,False
+ARID1B,heart / 17 / stromal cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-186.194,True,True,True,-203.286,-69.214,-186.194,True,True,True,True
+ARID1B,lung / 17 / endothelial cell of vascular tree,heart / 17 / endothelial cell of vascular tree,tissue,insufficient pairs,139.37,True,True,True,81.3855,167.094,139.37,True,True,True,True
+ARID1B,heart / 17 / myeloid cell,heart / 17 / epicardial adipocyte,cell_type,paired,125.162,True,False,True,125.162,NA,NA,True,False,False,False
+ARID1B,heart / 17 / smooth muscle cell,heart / 17 / epicardial adipocyte,cell_type,paired,31.5051,False,False,False,37.7589,70.7071,31.5051,True,True,True,False
+ARID1B,heart / 17 / stromal cell,heart / 17 / epicardial adipocyte,cell_type,paired,-103.533,False,True,True,-76.7773,-143.544,-103.533,True,True,True,False
+ARID1B,heart / 17 / smooth muscle cell,heart / 17 / myeloid cell,cell_type,paired,-93.657,True,True,True,-87.4032,NA,NA,True,False,False,False
+ARID1B,heart / 17 / stromal cell,heart / 17 / myeloid cell,cell_type,paired,-228.695,True,True,True,-201.939,NA,NA,True,False,False,False
+ARID1B,lung / 17 / myeloid cell,heart / 17 / myeloid cell,tissue,insufficient pairs,236.956,True,True,True,165.666,NA,NA,True,False,False,False
+ARID1B,heart / 17 / stromal cell,heart / 17 / smooth muscle cell,cell_type,paired,-135.038,True,True,True,-114.536,-214.251,-135.038,True,True,True,True
+ARID1B,lung / 17 / stromal cell,heart / 17 / stromal cell,tissue,insufficient pairs,599.994,True,True,True,424.62,637.907,599.994,True,True,True,True
+ARID1B,lung / 16 / endothelial cell of lymphatic vessel,lung / 16 / ciliated epithelial cell,cell_type,paired,339.109,True,True,True,244.241,238.095,339.109,True,True,True,True
+ARID1B,lung / 16 / endothelial cell of vascular tree,lung / 16 / ciliated epithelial cell,cell_type,paired,401.285,True,True,True,343.371,315.615,401.285,True,True,True,True
+ARID1B,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / ciliated epithelial cell,cell_type,paired,474.02,True,True,True,655.995,252.28,474.02,True,True,True,True
+ARID1B,lung / 16 / mesothelial cell,lung / 16 / ciliated epithelial cell,cell_type,paired,209.289,True,True,True,209.289,56.2771,NA,True,True,False,False
+ARID1B,lung / 16 / myeloid cell,lung / 16 / ciliated epithelial cell,cell_type,paired,343.845,True,True,True,401.115,215.873,343.845,True,True,True,True
+ARID1B,lung / 16 / stromal cell,lung / 16 / ciliated epithelial cell,cell_type,paired,765.976,True,True,True,635.875,689.441,765.976,True,True,True,True
+ARID1B,lung / 17 / ciliated epithelial cell,lung / 16 / ciliated epithelial cell,week,cross-sectional,65.8349,True,True,True,116.34,-32.967,65.8349,True,False,True,False
+ARID1B,lung / 16 / endothelial cell of vascular tree,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,62.1756,True,True,True,99.1304,77.5194,62.1756,True,True,True,True
+ARID1B,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,134.911,True,True,True,411.755,14.1844,134.911,True,True,True,True
+ARID1B,lung / 16 / mesothelial cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,-129.821,True,True,True,-34.9517,-181.818,NA,True,True,False,False
+ARID1B,lung / 16 / myeloid cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,4.73533,False,True,True,156.874,-22.2222,4.73533,True,False,True,False
+ARID1B,lung / 16 / stromal cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,426.866,True,True,True,391.634,451.346,426.866,True,True,True,True
+ARID1B,lung / 17 / endothelial cell of lymphatic vessel,lung / 16 / endothelial cell of lymphatic vessel,week,cross-sectional,-22.0516,False,False,False,79.955,-68.9394,-22.0516,False,True,True,False
+ARID1B,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / endothelial cell of vascular tree,cell_type,paired,72.7353,True,True,True,312.624,-63.335,72.7353,True,False,True,False
+ARID1B,lung / 16 / mesothelial cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-191.996,True,True,True,-134.082,-259.338,NA,True,True,False,False
+ARID1B,lung / 16 / myeloid cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-57.4403,False,True,False,57.7439,-99.7416,-57.4403,False,True,True,False
+ARID1B,lung / 16 / stromal cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,364.691,True,True,True,292.504,373.826,364.691,True,True,True,True
+ARID1B,lung / 17 / endothelial cell of vascular tree,lung / 16 / endothelial cell of vascular tree,week,cross-sectional,-64.0014,True,True,True,-20.2239,-140.31,-64.0014,True,True,True,True
+ARID1B,spleen / 16 / endothelial cell of vascular tree,lung / 16 / endothelial cell of vascular tree,tissue,insufficient pairs,70.2266,True,True,True,10.4012,-56.014,70.2266,True,False,True,False
+ARID1B,lung / 16 / mesothelial cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,-264.732,True,True,True,-446.706,-196.003,NA,True,True,False,False
+ARID1B,lung / 16 / myeloid cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,-130.176,False,True,True,-254.88,-36.4066,-130.176,True,True,True,False
+ARID1B,lung / 16 / stromal cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,291.955,True,False,True,-20.1203,437.161,291.955,False,True,True,False
+ARID1B,lung / 17 / epithelial cell of lower respiratory tract,lung / 16 / epithelial cell of lower respiratory tract,week,cross-sectional,-4.24541,False,True,False,-208.944,5.75422,-4.24541,True,False,True,False
+ARID1B,lung / 16 / myeloid cell,lung / 16 / mesothelial cell,cell_type,paired,134.556,True,True,True,191.826,159.596,NA,True,True,False,False
+ARID1B,lung / 16 / stromal cell,lung / 16 / mesothelial cell,cell_type,paired,556.687,True,True,True,426.586,633.164,NA,True,True,False,False
+ARID1B,lung / 17 / mesothelial cell,lung / 16 / mesothelial cell,week,cross-sectional,-194.851,True,True,True,-194.851,-115.168,NA,True,True,False,False
+ARID1B,lung / 16 / stromal cell,lung / 16 / myeloid cell,cell_type,paired,422.131,True,True,True,234.76,473.568,422.131,True,True,True,True
+ARID1B,lung / 17 / myeloid cell,lung / 16 / myeloid cell,week,cross-sectional,133.526,False,True,True,4.96551,30.5556,155.076,True,True,True,False
+ARID1B,spleen / 16 / myeloid cell,lung / 16 / myeloid cell,tissue,insufficient pairs,-67.7856,False,False,True,-33.8249,-73.0159,NA,True,True,False,False
+ARID1B,lung / 17 / stromal cell,lung / 16 / stromal cell,week,cross-sectional,-154.262,True,True,True,-172.78,-112.538,-154.262,True,True,True,True
+ARID1B,spleen / 16 / stromal cell,lung / 16 / stromal cell,tissue,insufficient pairs,-155.713,True,True,True,-29.5631,-160.747,-155.713,True,True,True,True
+ARID1B,lung / 17 / endothelial cell of lymphatic vessel,lung / 17 / ciliated epithelial cell,cell_type,paired,251.223,True,True,True,207.856,202.123,251.223,True,True,True,True
+ARID1B,lung / 17 / endothelial cell of vascular tree,lung / 17 / ciliated epithelial cell,cell_type,paired,271.449,True,True,True,206.807,208.272,271.449,True,True,True,True
+ARID1B,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / ciliated epithelial cell,cell_type,paired,403.94,True,True,True,330.712,291.001,403.94,True,True,True,True
+ARID1B,lung / 17 / innate lymphoid cell,lung / 17 / ciliated epithelial cell,cell_type,paired,632.174,True,True,True,494.257,588.056,663.948,True,True,True,True
+ARID1B,lung / 17 / mesothelial cell,lung / 17 / ciliated epithelial cell,cell_type,paired,-51.3967,False,True,True,-101.901,-25.9235,45.9249,True,True,False,False
+ARID1B,lung / 17 / myeloid cell,lung / 17 / ciliated epithelial cell,cell_type,paired,411.535,True,True,True,289.741,294.048,423.11,True,True,True,True
+ARID1B,lung / 17 / neuroendocrine cell,lung / 17 / ciliated epithelial cell,cell_type,paired,373.489,True,True,True,272.479,278.388,373.489,True,True,True,True
+ARID1B,lung / 17 / stromal cell,lung / 17 / ciliated epithelial cell,cell_type,paired,545.878,True,True,True,346.755,609.87,545.878,True,True,True,True
+ARID1B,lung / 17 / endothelial cell of vascular tree,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,20.2258,False,True,True,-1.04851,6.1487,20.2258,False,True,True,False
+ARID1B,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,152.717,True,True,True,122.856,88.878,152.717,True,True,True,True
+ARID1B,lung / 17 / innate lymphoid cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,380.951,True,True,True,286.401,385.933,390.819,True,True,True,True
+ARID1B,lung / 17 / mesothelial cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-302.62,True,True,True,-309.757,-228.046,-227.204,True,True,True,True
+ARID1B,lung / 17 / myeloid cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,160.312,True,True,True,81.8848,61.3636,149.981,True,True,True,True
+ARID1B,lung / 17 / neuroendocrine cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,100.36,True,True,True,123.615,45.7043,100.36,True,True,True,True
+ARID1B,lung / 17 / stromal cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,294.656,True,True,True,138.899,407.747,294.656,True,True,True,True
+ARID1B,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / endothelial cell of vascular tree,cell_type,paired,132.491,True,True,True,123.905,82.7293,132.491,True,True,True,True
+ARID1B,lung / 17 / innate lymphoid cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,360.725,True,True,True,287.449,379.784,386.022,True,True,True,True
+ARID1B,lung / 17 / mesothelial cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-322.845,True,True,True,-308.709,-234.195,-232.002,True,True,True,True
+ARID1B,lung / 17 / myeloid cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,140.087,True,False,True,82.9333,0.581395,145.184,True,True,True,False
+ARID1B,lung / 17 / neuroendocrine cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,95.5625,False,True,True,192.324,-15.0779,95.5625,True,False,True,False
+ARID1B,lung / 17 / stromal cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,274.43,True,True,True,139.948,401.598,274.43,True,True,True,True
+ARID1B,lung / 17 / innate lymphoid cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,228.234,True,False,True,163.545,297.055,240.706,True,True,True,False
+ARID1B,lung / 17 / mesothelial cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-455.337,True,True,True,-432.614,-316.924,-377.317,True,True,True,True
+ARID1B,lung / 17 / myeloid cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,7.59534,False,False,True,-40.9714,-16.8919,-0.131948,False,False,False,False
+ARID1B,lung / 17 / neuroendocrine cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-49.753,True,True,True,-9.53559,-32.5512,-49.753,True,True,True,True
+ARID1B,lung / 17 / stromal cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,141.938,True,False,True,16.0432,318.869,141.938,True,True,True,False
+ARID1B,lung / 17 / mesothelial cell,lung / 17 / innate lymphoid cell,cell_type,paired,-683.57,True,True,True,-596.158,-613.979,-618.024,True,True,True,True
+ARID1B,lung / 17 / myeloid cell,lung / 17 / innate lymphoid cell,cell_type,paired,-220.638,True,True,True,-204.516,-292.32,-240.838,True,True,True,True
+ARID1B,lung / 17 / neuroendocrine cell,lung / 17 / innate lymphoid cell,cell_type,paired,-290.459,True,True,True,-206.958,-307.98,-290.459,True,True,True,True
+ARID1B,lung / 17 / stromal cell,lung / 17 / innate lymphoid cell,cell_type,paired,-86.2951,True,True,True,-147.502,21.814,-141.198,True,False,True,False
+ARID1B,lung / 17 / myeloid cell,lung / 17 / mesothelial cell,cell_type,paired,462.932,True,True,True,391.642,185.638,377.185,True,True,True,True
+ARID1B,lung / 17 / neuroendocrine cell,lung / 17 / mesothelial cell,cell_type,paired,327.564,True,True,True,327.564,169.979,327.564,True,True,True,True
+ARID1B,lung / 17 / stromal cell,lung / 17 / mesothelial cell,cell_type,paired,597.275,True,True,True,448.657,635.793,476.825,True,True,True,True
+ARID1B,lung / 17 / neuroendocrine cell,lung / 17 / myeloid cell,cell_type,paired,-49.621,True,False,True,20.1769,-15.6593,-49.621,False,True,True,False
+ARID1B,lung / 17 / stromal cell,lung / 17 / myeloid cell,cell_type,paired,134.343,True,True,True,57.0146,249.855,99.64,True,True,True,True
+ARID1B,lung / 17 / stromal cell,lung / 17 / neuroendocrine cell,cell_type,paired,149.261,True,False,True,65.0674,265.515,149.261,True,True,True,False
+ARID1B,spleen / 16 / hematopoietic cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,-313.506,True,True,True,-213.793,-269.567,-313.506,True,True,True,True
+ARID1B,spleen / 16 / innate lymphoid cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,748.206,True,True,True,1030.72,806.081,748.206,True,True,True,True
+ARID1B,spleen / 16 / myeloid cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,-195.453,True,True,True,13.5178,-116.743,NA,False,True,False,False
+ARID1B,spleen / 16 / stromal cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,138.751,True,True,True,252.54,269.093,138.751,True,True,True,True
+ARID1B,spleen / 16 / innate lymphoid cell,spleen / 16 / hematopoietic cell,cell_type,paired,1061.71,True,True,True,1244.51,1075.65,1061.71,True,True,True,True
+ARID1B,spleen / 16 / myeloid cell,spleen / 16 / hematopoietic cell,cell_type,paired,118.053,True,True,True,227.311,152.824,NA,True,True,False,False
+ARID1B,spleen / 16 / stromal cell,spleen / 16 / hematopoietic cell,cell_type,paired,452.257,True,True,True,466.333,538.66,452.257,True,True,True,True
+ARID1B,spleen / 16 / myeloid cell,spleen / 16 / innate lymphoid cell,cell_type,paired,-943.658,True,True,True,-1017.2,-922.824,NA,True,True,False,False
+ARID1B,spleen / 16 / stromal cell,spleen / 16 / innate lymphoid cell,cell_type,paired,-609.455,True,True,True,-778.176,-536.988,-609.455,True,True,True,True
+ARID1B,spleen / 16 / stromal cell,spleen / 16 / myeloid cell,cell_type,paired,334.204,True,True,True,239.022,385.836,NA,True,True,False,False
+ARID1B,thymus / 16 / thymocyte,thymus / 16 / professional antigen presenting cell,cell_type,paired,241.876,True,False,True,121.046,265.512,241.876,True,True,True,False
+CHD8,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,heart / 17 / cardiac muscle cell,cell_type,paired,22.1127,False,True,True,30.3299,44.9355,NA,True,True,False,False
+CHD8,heart / 17 / endocardial cell,heart / 17 / cardiac muscle cell,cell_type,paired,17.3795,True,False,True,12.3885,-23.1804,17.3795,True,False,True,False
+CHD8,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / cardiac muscle cell,cell_type,paired,122.806,True,True,True,131.023,NA,NA,True,False,False,False
+CHD8,heart / 17 / endothelial cell of vascular tree,heart / 17 / cardiac muscle cell,cell_type,paired,51.8571,True,True,True,53.6728,-18.6303,51.8571,True,False,True,False
+CHD8,heart / 17 / epicardial adipocyte,heart / 17 / cardiac muscle cell,cell_type,paired,-11.9593,False,True,True,-3.7421,-21.7311,-11.9593,True,True,True,False
+CHD8,heart / 17 / myeloid cell,heart / 17 / cardiac muscle cell,cell_type,paired,67.512,True,True,True,75.7292,NA,NA,True,False,False,False
+CHD8,heart / 17 / smooth muscle cell,heart / 17 / cardiac muscle cell,cell_type,paired,131.224,True,True,True,140.676,30.6498,131.224,True,True,True,True
+CHD8,heart / 17 / stromal cell,heart / 17 / cardiac muscle cell,cell_type,paired,-4.7197,False,True,True,-20.125,-45.1545,-4.7197,True,True,True,False
+CHD8,heart / 17 / endocardial cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-4.73316,False,True,True,-17.9414,-68.1159,NA,True,True,False,False
+CHD8,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,100.693,True,True,True,100.693,NA,NA,True,False,False,False
+CHD8,heart / 17 / endothelial cell of vascular tree,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,29.7444,True,True,True,23.3429,-63.5659,NA,True,False,False,False
+CHD8,heart / 17 / epicardial adipocyte,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-34.072,True,True,True,-34.072,-66.6667,NA,True,True,False,False
+CHD8,heart / 17 / myeloid cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,45.3993,False,True,True,45.3993,NA,NA,True,False,False,False
+CHD8,heart / 17 / smooth muscle cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,109.111,True,True,True,110.346,-14.2857,NA,True,False,False,False
+CHD8,heart / 17 / stromal cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-26.8324,True,True,True,-50.4549,-90.0901,NA,True,True,False,False
+CHD8,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / endocardial cell,cell_type,paired,105.426,True,True,True,118.635,NA,NA,True,False,False,False
+CHD8,heart / 17 / endothelial cell of vascular tree,heart / 17 / endocardial cell,cell_type,paired,34.4776,True,True,True,41.2843,4.55005,34.4776,True,True,True,True
+CHD8,heart / 17 / epicardial adipocyte,heart / 17 / endocardial cell,cell_type,paired,-29.3388,False,True,True,-16.1306,1.44928,-29.3388,True,False,True,False
+CHD8,heart / 17 / myeloid cell,heart / 17 / endocardial cell,cell_type,paired,50.1325,True,True,True,63.3407,NA,NA,True,False,False,False
+CHD8,heart / 17 / smooth muscle cell,heart / 17 / endocardial cell,cell_type,paired,113.844,True,True,True,128.287,53.8302,113.844,True,True,True,True
+CHD8,heart / 17 / stromal cell,heart / 17 / endocardial cell,cell_type,paired,-22.0992,True,True,True,-32.5135,-21.9741,-22.0992,True,True,True,True
+CHD8,heart / 17 / endothelial cell of vascular tree,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-70.9489,True,True,True,-77.3505,NA,NA,True,False,False,False
+CHD8,heart / 17 / epicardial adipocyte,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-134.765,True,True,True,-134.765,NA,NA,True,False,False,False
+CHD8,heart / 17 / myeloid cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-55.294,False,True,True,-55.294,NA,NA,True,False,False,False
+CHD8,heart / 17 / smooth muscle cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,8.41795,False,False,False,9.65271,NA,NA,True,False,False,False
+CHD8,heart / 17 / stromal cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-127.526,True,True,True,-151.148,NA,NA,True,False,False,False
+CHD8,lung / 17 / endothelial cell of lymphatic vessel,heart / 17 / endothelial cell of lymphatic vessel,tissue,insufficient pairs,-106.436,True,True,True,-116.636,NA,NA,True,False,False,False
+CHD8,heart / 17 / epicardial adipocyte,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-63.8164,True,True,True,-57.4149,-3.10078,-63.8164,True,True,True,True
+CHD8,heart / 17 / myeloid cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,15.6549,False,False,True,22.0565,NA,NA,True,False,False,False
+CHD8,heart / 17 / smooth muscle cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,79.3669,True,True,True,87.0032,49.2802,79.3669,True,True,True,True
+CHD8,heart / 17 / stromal cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-56.5768,True,True,True,-73.7978,-26.5242,-56.5768,True,True,True,True
+CHD8,lung / 17 / endothelial cell of vascular tree,heart / 17 / endothelial cell of vascular tree,tissue,insufficient pairs,12.2514,False,True,False,47.8304,44.8693,12.2514,True,True,True,False
+CHD8,heart / 17 / myeloid cell,heart / 17 / epicardial adipocyte,cell_type,paired,79.4713,True,True,True,79.4713,NA,NA,True,False,False,False
+CHD8,heart / 17 / smooth muscle cell,heart / 17 / epicardial adipocyte,cell_type,paired,143.183,True,True,True,144.418,52.381,143.183,True,True,True,True
+CHD8,heart / 17 / stromal cell,heart / 17 / epicardial adipocyte,cell_type,paired,7.23965,False,False,False,-16.3829,-23.4234,7.23965,False,False,True,False
+CHD8,heart / 17 / smooth muscle cell,heart / 17 / myeloid cell,cell_type,paired,63.7119,True,True,True,64.9467,NA,NA,True,False,False,False
+CHD8,heart / 17 / stromal cell,heart / 17 / myeloid cell,cell_type,paired,-72.2317,True,True,True,-95.8542,NA,NA,True,False,False,False
+CHD8,lung / 17 / myeloid cell,heart / 17 / myeloid cell,tissue,insufficient pairs,-1.20963,False,True,False,-5.39419,NA,NA,True,False,False,False
+CHD8,heart / 17 / stromal cell,heart / 17 / smooth muscle cell,cell_type,paired,-135.944,True,True,True,-160.801,-75.8044,-135.944,True,True,True,True
+CHD8,lung / 17 / stromal cell,heart / 17 / stromal cell,tissue,insufficient pairs,43.7398,False,True,True,55.7195,22.1592,43.7398,True,True,True,False
+CHD8,lung / 16 / endothelial cell of lymphatic vessel,lung / 16 / ciliated epithelial cell,cell_type,paired,-54.4939,False,True,True,-40.4098,-86.8352,-54.4939,True,True,True,False
+CHD8,lung / 16 / endothelial cell of vascular tree,lung / 16 / ciliated epithelial cell,cell_type,paired,-5.18213,False,True,True,-23.0471,-35.0723,-5.18213,True,True,True,False
+CHD8,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / ciliated epithelial cell,cell_type,paired,31.0518,False,True,True,-12.2615,-2.41518,31.0518,False,False,True,False
+CHD8,lung / 16 / mesothelial cell,lung / 16 / ciliated epithelial cell,cell_type,paired,-108.936,True,True,True,-108.936,-118.564,NA,True,True,False,False
+CHD8,lung / 16 / myeloid cell,lung / 16 / ciliated epithelial cell,cell_type,paired,-71.8121,True,True,True,-85.4504,-58.3281,-71.8121,True,True,True,True
+CHD8,lung / 16 / stromal cell,lung / 16 / ciliated epithelial cell,cell_type,paired,13.267,False,False,True,-3.98597,17.9608,13.267,False,True,True,False
+CHD8,lung / 17 / ciliated epithelial cell,lung / 16 / ciliated epithelial cell,week,cross-sectional,-7.75687,False,False,True,-20.3801,-1.36514,-7.75687,True,True,True,False
+CHD8,lung / 16 / endothelial cell of vascular tree,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,49.3117,True,True,True,17.3628,51.7629,49.3117,True,True,True,True
+CHD8,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,85.5457,True,True,True,28.1483,84.42,85.5457,True,True,True,True
+CHD8,lung / 16 / mesothelial cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,-54.4417,True,True,True,-68.5258,-31.7292,NA,True,True,False,False
+CHD8,lung / 16 / myeloid cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,-17.3182,False,True,False,-45.0406,28.5071,-17.3182,True,False,True,False
+CHD8,lung / 16 / stromal cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,67.7609,True,False,True,36.4239,104.796,67.7609,True,True,True,False
+CHD8,lung / 17 / endothelial cell of lymphatic vessel,lung / 16 / endothelial cell of lymphatic vessel,week,cross-sectional,-10.8304,False,True,True,-35.1147,13.2906,-10.8304,True,False,True,False
+CHD8,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / endothelial cell of vascular tree,cell_type,paired,36.234,True,True,True,10.7855,32.6571,36.234,True,True,True,True
+CHD8,lung / 16 / mesothelial cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-103.753,True,True,True,-85.8885,-83.4922,NA,True,True,False,False
+CHD8,lung / 16 / myeloid cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-66.6299,True,True,True,-62.4033,-23.2558,-66.6299,True,True,True,True
+CHD8,lung / 16 / stromal cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,18.4492,False,False,True,19.0611,53.0331,18.4492,True,True,True,False
+CHD8,lung / 17 / endothelial cell of vascular tree,lung / 16 / endothelial cell of vascular tree,week,cross-sectional,-12.4039,False,False,True,34.6384,-1.64236,-12.4039,False,True,True,False
+CHD8,spleen / 16 / endothelial cell of vascular tree,lung / 16 / endothelial cell of vascular tree,tissue,insufficient pairs,-80.7146,True,True,True,-45.1978,-77.8175,-80.7146,True,True,True,True
+CHD8,lung / 16 / mesothelial cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,-139.987,True,True,True,-96.6741,-116.149,NA,True,True,False,False
+CHD8,lung / 16 / myeloid cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,-102.864,True,True,True,-73.1889,-55.9129,-102.864,True,True,True,True
+CHD8,lung / 16 / stromal cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,-17.7848,True,True,True,8.27556,20.376,-17.7848,False,False,True,False
+CHD8,lung / 17 / epithelial cell of lower respiratory tract,lung / 16 / epithelial cell of lower respiratory tract,week,cross-sectional,-86.1056,True,True,True,34.3271,-71.0253,-86.1056,False,True,True,False
+CHD8,lung / 16 / myeloid cell,lung / 16 / mesothelial cell,cell_type,paired,37.1235,False,True,True,23.4852,60.2364,NA,True,True,False,False
+CHD8,lung / 16 / stromal cell,lung / 16 / mesothelial cell,cell_type,paired,122.203,True,True,True,104.95,136.525,NA,True,True,False,False
+CHD8,lung / 17 / mesothelial cell,lung / 16 / mesothelial cell,week,cross-sectional,-11.8553,False,True,True,-11.8553,-32.7869,NA,True,True,False,False
+CHD8,lung / 16 / stromal cell,lung / 16 / myeloid cell,cell_type,paired,85.0791,True,True,True,81.4644,76.2889,85.0791,True,True,True,True
+CHD8,lung / 17 / myeloid cell,lung / 16 / myeloid cell,week,cross-sectional,56.4199,True,True,True,65.8736,-18.0233,63.9472,True,False,True,False
+CHD8,spleen / 16 / myeloid cell,lung / 16 / myeloid cell,tissue,insufficient pairs,-31.2756,True,True,True,-17.6373,-9.68992,NA,True,True,False,False
+CHD8,lung / 17 / stromal cell,lung / 16 / stromal cell,week,cross-sectional,-55.9415,True,True,True,-50.3313,-103.91,-55.9415,True,True,True,True
+CHD8,spleen / 16 / stromal cell,lung / 16 / stromal cell,tissue,insufficient pairs,-63.4434,True,True,True,-46.1904,-101.896,-63.4434,True,True,True,True
+CHD8,lung / 17 / endothelial cell of lymphatic vessel,lung / 17 / ciliated epithelial cell,cell_type,paired,-57.5674,True,True,True,-55.1444,-72.1795,-57.5674,True,True,True,True
+CHD8,lung / 17 / endothelial cell of vascular tree,lung / 17 / ciliated epithelial cell,cell_type,paired,-9.8292,False,True,True,31.9715,-35.3495,-9.8292,False,True,True,False
+CHD8,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / ciliated epithelial cell,cell_type,paired,-47.2969,True,True,True,42.4457,-72.0754,-47.2969,False,True,True,False
+CHD8,lung / 17 / innate lymphoid cell,lung / 17 / ciliated epithelial cell,cell_type,paired,22.7463,True,False,True,28.9959,-61.0484,24.0099,True,False,True,False
+CHD8,lung / 17 / mesothelial cell,lung / 17 / ciliated epithelial cell,cell_type,paired,-113.034,True,True,True,-100.411,-149.986,-102.869,True,True,True,True
+CHD8,lung / 17 / myeloid cell,lung / 17 / ciliated epithelial cell,cell_type,paired,-7.63534,False,True,False,0.803366,-54.0323,-3.75539,False,True,True,False
+CHD8,lung / 17 / neuroendocrine cell,lung / 17 / ciliated epithelial cell,cell_type,paired,-59.8107,True,True,True,-52.5159,-67.9636,-59.8107,True,True,True,True
+CHD8,lung / 17 / stromal cell,lung / 17 / ciliated epithelial cell,cell_type,paired,-34.9176,False,True,True,-33.9371,-84.5837,-34.9176,True,True,True,False
+CHD8,lung / 17 / endothelial cell of vascular tree,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,47.7382,True,True,True,87.1159,36.83,47.7382,True,True,True,True
+CHD8,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,10.2705,True,True,True,97.5901,0.104097,10.2705,True,True,True,True
+CHD8,lung / 17 / innate lymphoid cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,80.3137,True,True,True,84.1403,11.131,79.7987,True,True,True,True
+CHD8,lung / 17 / mesothelial cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-55.4666,True,True,True,-45.2664,-77.8068,-47.0805,True,True,True,True
+CHD8,lung / 17 / myeloid cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,49.9321,True,True,True,55.9477,-12.4317,52.0333,True,False,True,False
+CHD8,lung / 17 / neuroendocrine cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-4.02198,False,False,True,-3.89485,-26.363,-4.02198,True,True,True,False
+CHD8,lung / 17 / stromal cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,22.6499,False,False,True,21.2072,-12.4043,22.6499,True,False,True,False
+CHD8,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-37.4677,True,False,True,10.4742,-36.7259,-37.4677,False,True,True,False
+CHD8,lung / 17 / innate lymphoid cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,32.5755,True,True,True,-2.9756,-25.6989,50.9558,False,False,True,False
+CHD8,lung / 17 / mesothelial cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-103.205,True,True,True,-132.382,-114.637,-75.9234,True,True,True,True
+CHD8,lung / 17 / myeloid cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,2.19386,False,False,True,-31.1681,-37.9944,23.1905,False,False,True,False
+CHD8,lung / 17 / neuroendocrine cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-32.8649,True,True,True,-76.6663,-51.9256,-32.8649,True,True,True,True
+CHD8,lung / 17 / stromal cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-25.0884,False,True,False,-65.9086,-49.2342,-25.0884,True,True,True,False
+CHD8,lung / 17 / innate lymphoid cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,70.0432,True,True,True,-13.4498,11.0269,75.9024,False,True,True,False
+CHD8,lung / 17 / mesothelial cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-65.7372,True,True,True,-142.856,-77.9109,-50.9768,True,True,True,True
+CHD8,lung / 17 / myeloid cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,39.6615,True,False,True,-41.6423,9.06593,48.137,False,True,True,False
+CHD8,lung / 17 / neuroendocrine cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-7.91828,True,True,True,-92.272,-4.86536,-7.91828,True,True,True,True
+CHD8,lung / 17 / stromal cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,12.3793,False,False,True,-76.3829,-12.5084,12.3793,False,False,True,False
+CHD8,lung / 17 / mesothelial cell,lung / 17 / innate lymphoid cell,cell_type,paired,-135.78,True,True,True,-129.407,-88.9378,-126.879,True,True,True,True
+CHD8,lung / 17 / myeloid cell,lung / 17 / innate lymphoid cell,cell_type,paired,-30.3816,True,True,True,-28.1925,-33.1081,-27.7653,True,True,True,True
+CHD8,lung / 17 / neuroendocrine cell,lung / 17 / innate lymphoid cell,cell_type,paired,-83.8206,True,True,True,-83.8206,-47.0394,-83.8206,True,True,True,True
+CHD8,lung / 17 / stromal cell,lung / 17 / innate lymphoid cell,cell_type,paired,-57.6639,True,True,True,-62.933,-23.5353,-113.908,True,True,True,True
+CHD8,lung / 17 / myeloid cell,lung / 17 / mesothelial cell,cell_type,paired,105.399,True,True,True,101.214,75.0,99.1138,True,True,True,True
+CHD8,lung / 17 / neuroendocrine cell,lung / 17 / mesothelial cell,cell_type,paired,43.0585,True,True,True,43.0585,61.0687,43.0585,True,True,True,True
+CHD8,lung / 17 / stromal cell,lung / 17 / mesothelial cell,cell_type,paired,78.1165,True,True,True,66.4736,65.4025,12.9709,True,True,True,True
+CHD8,lung / 17 / neuroendocrine cell,lung / 17 / myeloid cell,cell_type,paired,-56.0553,True,True,True,-83.1054,-13.9313,-56.0553,True,True,True,True
+CHD8,lung / 17 / stromal cell,lung / 17 / myeloid cell,cell_type,paired,-27.2822,False,True,True,-34.7405,-50.1553,-86.1429,True,True,True,False
+CHD8,lung / 17 / stromal cell,lung / 17 / neuroendocrine cell,cell_type,paired,-30.0876,False,True,False,36.6396,-36.224,-30.0876,False,True,True,False
+CHD8,spleen / 16 / hematopoietic cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,64.669,False,True,True,23.6234,54.5617,64.669,True,True,True,False
+CHD8,spleen / 16 / innate lymphoid cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,67.6726,True,True,True,50.0207,26.0546,67.6726,True,True,True,True
+CHD8,spleen / 16 / myeloid cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,-17.191,True,True,True,-34.8429,44.8718,NA,True,False,False,False
+CHD8,spleen / 16 / stromal cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,35.7203,False,True,False,18.0684,28.9542,35.7203,True,True,True,False
+CHD8,spleen / 16 / innate lymphoid cell,spleen / 16 / hematopoietic cell,cell_type,paired,3.00359,False,False,True,26.3973,-28.5071,3.00359,True,False,True,False
+CHD8,spleen / 16 / myeloid cell,spleen / 16 / hematopoietic cell,cell_type,paired,-81.86,True,True,True,-58.4662,-9.68992,NA,True,True,False,False
+CHD8,spleen / 16 / stromal cell,spleen / 16 / hematopoietic cell,cell_type,paired,-28.9486,False,True,True,-5.55492,-25.6075,-28.9486,True,True,True,False
+CHD8,spleen / 16 / myeloid cell,spleen / 16 / innate lymphoid cell,cell_type,paired,-84.8635,True,True,True,-84.8635,18.8172,NA,True,False,False,False
+CHD8,spleen / 16 / stromal cell,spleen / 16 / innate lymphoid cell,cell_type,paired,-31.9522,True,True,True,-31.9522,2.8996,-31.9522,True,False,True,False
+CHD8,spleen / 16 / stromal cell,spleen / 16 / myeloid cell,cell_type,paired,52.9113,True,True,True,52.9113,-15.9176,NA,True,False,False,False
+CHD8,thymus / 16 / thymocyte,thymus / 16 / professional antigen presenting cell,cell_type,paired,60.7092,True,True,True,27.909,90.2326,60.7092,True,True,True,True
+CREBBP,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,heart / 17 / cardiac muscle cell,cell_type,paired,51.0919,True,True,True,-27.5924,477.377,NA,False,True,False,False
+CREBBP,heart / 17 / endocardial cell,heart / 17 / cardiac muscle cell,cell_type,paired,23.5051,True,True,True,-23.3825,108.102,23.5051,False,True,True,False
+CREBBP,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / cardiac muscle cell,cell_type,paired,3.58496,False,False,True,-75.0994,NA,NA,False,False,False,False
+CREBBP,heart / 17 / endothelial cell of vascular tree,heart / 17 / cardiac muscle cell,cell_type,paired,106.952,True,True,True,-43.8863,239.548,106.952,False,True,True,False
+CREBBP,heart / 17 / epicardial adipocyte,heart / 17 / cardiac muscle cell,cell_type,paired,-7.30361,False,False,True,-85.988,24.0437,-7.30361,True,False,True,False
+CREBBP,heart / 17 / myeloid cell,heart / 17 / cardiac muscle cell,cell_type,paired,57.479,True,True,True,-21.2053,NA,NA,False,False,False,False
+CREBBP,heart / 17 / smooth muscle cell,heart / 17 / cardiac muscle cell,cell_type,paired,62.1784,True,False,True,-16.506,205.317,62.1784,False,True,True,False
+CREBBP,heart / 17 / stromal cell,heart / 17 / cardiac muscle cell,cell_type,paired,77.1592,True,True,True,-62.4699,128.548,77.1592,False,True,True,False
+CREBBP,heart / 17 / endocardial cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-27.5868,True,True,True,4.20994,-369.275,NA,False,True,False,False
+CREBBP,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-47.507,False,True,False,-47.507,NA,NA,True,False,False,False
+CREBBP,heart / 17 / endothelial cell of vascular tree,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,55.8604,False,False,True,-16.2938,-237.829,NA,False,False,False,False
+CREBBP,heart / 17 / epicardial adipocyte,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-58.3955,False,True,True,-58.3955,-453.333,NA,True,True,False,False
+CREBBP,heart / 17 / myeloid cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,6.38711,False,False,False,6.38711,NA,NA,True,False,False,False
+CREBBP,heart / 17 / smooth muscle cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,11.0864,False,False,False,11.0864,-272.06,NA,True,False,False,False
+CREBBP,heart / 17 / stromal cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,26.0672,False,False,False,-34.8774,-348.829,NA,False,False,False,False
+CREBBP,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / endocardial cell,cell_type,paired,-19.9201,False,True,False,-51.7169,NA,NA,True,False,False,False
+CREBBP,heart / 17 / endothelial cell of vascular tree,heart / 17 / endocardial cell,cell_type,paired,83.4472,True,True,True,-20.5038,131.446,83.4472,False,True,True,False
+CREBBP,heart / 17 / epicardial adipocyte,heart / 17 / endocardial cell,cell_type,paired,-30.8087,False,True,True,-62.6055,-84.058,-30.8087,True,True,True,False
+CREBBP,heart / 17 / myeloid cell,heart / 17 / endocardial cell,cell_type,paired,33.9739,True,False,True,2.17717,NA,NA,True,False,False,False
+CREBBP,heart / 17 / smooth muscle cell,heart / 17 / endocardial cell,cell_type,paired,38.6733,True,False,True,6.8765,97.2154,38.6733,True,True,True,False
+CREBBP,heart / 17 / stromal cell,heart / 17 / endocardial cell,cell_type,paired,53.6541,True,True,True,-39.0874,20.4465,53.6541,False,True,True,False
+CREBBP,heart / 17 / endothelial cell of vascular tree,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,103.367,False,True,False,31.2131,NA,NA,True,False,False,False
+CREBBP,heart / 17 / epicardial adipocyte,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-10.8886,False,False,True,-10.8886,NA,NA,True,False,False,False
+CREBBP,heart / 17 / myeloid cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,53.8941,False,True,False,53.8941,NA,NA,True,False,False,False
+CREBBP,heart / 17 / smooth muscle cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,58.5934,False,True,False,58.5934,NA,NA,True,False,False,False
+CREBBP,heart / 17 / stromal cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,73.5742,False,True,False,12.6295,NA,NA,True,False,False,False
+CREBBP,lung / 17 / endothelial cell of lymphatic vessel,heart / 17 / endothelial cell of lymphatic vessel,tissue,insufficient pairs,16.271,False,True,False,43.6151,NA,NA,True,False,False,False
+CREBBP,heart / 17 / epicardial adipocyte,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-114.256,True,True,True,-42.1017,-215.504,-114.256,True,True,True,True
+CREBBP,heart / 17 / myeloid cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-49.4732,False,True,True,22.6809,NA,NA,False,False,False,False
+CREBBP,heart / 17 / smooth muscle cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-44.7739,False,True,True,27.3803,-34.2305,-44.7739,False,True,True,False
+CREBBP,heart / 17 / stromal cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-29.7931,True,True,True,-18.5836,-110.999,-29.7931,True,True,True,True
+CREBBP,lung / 17 / endothelial cell of vascular tree,heart / 17 / endothelial cell of vascular tree,tissue,insufficient pairs,0.497696,False,True,True,117.411,-45.1906,0.497696,True,False,True,False
+CREBBP,heart / 17 / myeloid cell,heart / 17 / epicardial adipocyte,cell_type,paired,64.7826,True,False,True,64.7826,NA,NA,True,False,False,False
+CREBBP,heart / 17 / smooth muscle cell,heart / 17 / epicardial adipocyte,cell_type,paired,69.482,False,False,True,69.482,181.273,69.482,True,True,True,False
+CREBBP,heart / 17 / stromal cell,heart / 17 / epicardial adipocyte,cell_type,paired,84.4628,True,True,True,23.5181,104.505,84.4628,True,True,True,True
+CREBBP,heart / 17 / smooth muscle cell,heart / 17 / myeloid cell,cell_type,paired,4.69933,False,False,True,4.69933,NA,NA,True,False,False,False
+CREBBP,heart / 17 / stromal cell,heart / 17 / myeloid cell,cell_type,paired,19.6801,False,True,True,-41.2645,NA,NA,False,False,False,False
+CREBBP,lung / 17 / myeloid cell,heart / 17 / myeloid cell,tissue,insufficient pairs,-31.2483,False,False,False,-29.2846,NA,NA,True,False,False,False
+CREBBP,heart / 17 / stromal cell,heart / 17 / smooth muscle cell,cell_type,paired,14.9808,False,True,True,-45.9639,-76.7689,14.9808,False,False,True,False
+CREBBP,lung / 17 / stromal cell,heart / 17 / stromal cell,tissue,insufficient pairs,86.3269,True,True,True,216.356,89.2468,86.3269,True,True,True,True
+CREBBP,lung / 16 / endothelial cell of lymphatic vessel,lung / 16 / ciliated epithelial cell,cell_type,paired,103.459,True,False,True,100.912,108.726,103.459,True,True,True,False
+CREBBP,lung / 16 / endothelial cell of vascular tree,lung / 16 / ciliated epithelial cell,cell_type,paired,131.121,True,True,True,110.446,164.139,131.121,True,True,True,True
+CREBBP,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / ciliated epithelial cell,cell_type,paired,149.7,True,True,True,197.204,220.921,149.7,True,True,True,True
+CREBBP,lung / 16 / mesothelial cell,lung / 16 / ciliated epithelial cell,cell_type,paired,48.0763,True,False,True,48.0763,89.7736,NA,True,True,False,False
+CREBBP,lung / 16 / myeloid cell,lung / 16 / ciliated epithelial cell,cell_type,paired,-4.70455,False,True,False,29.1315,17.7187,-4.70455,False,False,True,False
+CREBBP,lung / 16 / stromal cell,lung / 16 / ciliated epithelial cell,cell_type,paired,207.629,True,True,True,111.236,239.177,207.629,True,True,True,True
+CREBBP,lung / 17 / ciliated epithelial cell,lung / 16 / ciliated epithelial cell,week,cross-sectional,-51.732,True,True,True,-34.9537,-89.1793,-51.732,True,True,True,True
+CREBBP,lung / 16 / endothelial cell of vascular tree,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,27.6621,False,True,True,9.53359,55.4138,27.6621,True,True,True,False
+CREBBP,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,46.2415,True,True,True,96.2917,112.196,46.2415,True,True,True,True
+CREBBP,lung / 16 / mesothelial cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,-55.3824,True,True,True,-52.836,-18.952,NA,True,True,False,False
+CREBBP,lung / 16 / myeloid cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,-108.163,True,True,True,-71.7808,-91.0069,-108.163,True,True,True,True
+CREBBP,lung / 16 / stromal cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,104.17,True,True,True,10.3242,130.452,104.17,True,True,True,True
+CREBBP,lung / 17 / endothelial cell of lymphatic vessel,lung / 16 / endothelial cell of lymphatic vessel,week,cross-sectional,-127.906,True,True,True,-98.0157,-127.921,-127.906,True,True,True,True
+CREBBP,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / endothelial cell of vascular tree,cell_type,paired,18.5794,False,True,True,86.7581,56.7818,18.5794,True,True,True,False
+CREBBP,lung / 16 / mesothelial cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-83.0446,True,True,True,-62.3696,-74.3658,NA,True,True,False,False
+CREBBP,lung / 16 / myeloid cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-135.825,True,True,True,-81.3144,-146.421,-135.825,True,True,True,True
+CREBBP,lung / 16 / stromal cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,76.5082,True,False,True,0.790613,75.0381,76.5082,True,True,True,False
+CREBBP,lung / 17 / endothelial cell of vascular tree,lung / 16 / endothelial cell of vascular tree,week,cross-sectional,-67.9744,True,True,True,-2.54003,-98.588,-67.9744,True,True,True,True
+CREBBP,spleen / 16 / endothelial cell of vascular tree,lung / 16 / endothelial cell of vascular tree,tissue,insufficient pairs,14.4416,False,False,False,83.6773,-55.4138,14.4416,True,False,True,False
+CREBBP,lung / 16 / mesothelial cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,-101.624,True,True,True,-149.128,-131.148,NA,True,True,False,False
+CREBBP,lung / 16 / myeloid cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,-154.405,True,True,True,-168.073,-203.202,-154.405,True,True,True,True
+CREBBP,lung / 16 / stromal cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,57.9288,True,False,True,-85.9675,18.2563,57.9288,False,True,True,False
+CREBBP,lung / 17 / epithelial cell of lower respiratory tract,lung / 16 / epithelial cell of lower respiratory tract,week,cross-sectional,-15.2869,False,True,True,-111.127,2.69026,-15.2869,True,False,True,False
+CREBBP,lung / 16 / myeloid cell,lung / 16 / mesothelial cell,cell_type,paired,-52.7808,False,True,True,-18.9448,-72.0549,NA,True,True,False,False
+CREBBP,lung / 16 / stromal cell,lung / 16 / mesothelial cell,cell_type,paired,159.553,True,True,True,63.1602,149.404,NA,True,True,False,False
+CREBBP,lung / 17 / mesothelial cell,lung / 16 / mesothelial cell,week,cross-sectional,60.6249,True,True,True,71.8165,61.8187,NA,True,True,False,False
+CREBBP,lung / 16 / stromal cell,lung / 16 / myeloid cell,cell_type,paired,212.334,True,True,True,82.105,221.459,212.334,True,True,True,True
+CREBBP,lung / 17 / myeloid cell,lung / 16 / myeloid cell,week,cross-sectional,-13.3683,False,True,False,-45.2406,105.297,37.2022,True,False,False,False
+CREBBP,spleen / 16 / myeloid cell,lung / 16 / myeloid cell,tissue,insufficient pairs,31.4663,False,False,True,15.2979,-25.9289,NA,True,False,False,False
+CREBBP,lung / 17 / stromal cell,lung / 16 / stromal cell,week,cross-sectional,-88.4466,True,True,True,77.0306,-150.188,-88.4466,False,True,True,False
+CREBBP,spleen / 16 / stromal cell,lung / 16 / stromal cell,tissue,insufficient pairs,186.108,True,True,True,157.517,84.525,186.108,True,True,True,True
+CREBBP,lung / 17 / endothelial cell of lymphatic vessel,lung / 17 / ciliated epithelial cell,cell_type,paired,27.2843,False,False,True,37.8502,69.9836,27.2843,True,True,True,False
+CREBBP,lung / 17 / endothelial cell of vascular tree,lung / 17 / ciliated epithelial cell,cell_type,paired,114.878,True,True,True,142.86,154.731,114.878,True,True,True,True
+CREBBP,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / ciliated epithelial cell,cell_type,paired,186.145,True,True,True,121.03,312.791,186.145,True,True,True,True
+CREBBP,lung / 17 / innate lymphoid cell,lung / 17 / ciliated epithelial cell,cell_type,paired,120.717,True,False,True,96.6665,234.663,179.2,True,True,True,False
+CREBBP,lung / 17 / mesothelial cell,lung / 17 / ciliated epithelial cell,cell_type,paired,160.433,True,True,True,154.847,240.772,178.586,True,True,True,True
+CREBBP,lung / 17 / myeloid cell,lung / 17 / ciliated epithelial cell,cell_type,paired,33.6591,False,False,True,18.8445,295.537,109.71,True,True,True,False
+CREBBP,lung / 17 / neuroendocrine cell,lung / 17 / ciliated epithelial cell,cell_type,paired,57.5253,True,True,True,23.9687,246.115,57.5253,True,True,True,True
+CREBBP,lung / 17 / stromal cell,lung / 17 / ciliated epithelial cell,cell_type,paired,170.914,True,True,True,223.221,178.169,170.914,True,True,True,True
+CREBBP,lung / 17 / endothelial cell of vascular tree,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,87.5941,True,True,True,105.009,84.7471,87.5941,True,True,True,True
+CREBBP,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,158.861,True,True,True,83.18,242.807,158.861,True,True,True,True
+CREBBP,lung / 17 / innate lymphoid cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,93.4329,True,True,True,58.8163,164.679,145.665,True,True,True,True
+CREBBP,lung / 17 / mesothelial cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,133.149,True,True,True,116.996,170.788,145.051,True,True,True,True
+CREBBP,lung / 17 / myeloid cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,6.37476,False,False,True,-19.0057,133.838,76.1749,False,True,True,False
+CREBBP,lung / 17 / neuroendocrine cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,23.9907,False,True,True,-30.6976,84.4156,23.9907,False,True,True,False
+CREBBP,lung / 17 / stromal cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,143.63,True,True,True,185.371,108.185,143.63,True,True,True,True
+CREBBP,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / endothelial cell of vascular tree,cell_type,paired,71.267,True,True,True,-21.8293,158.06,71.267,False,True,True,False
+CREBBP,lung / 17 / innate lymphoid cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,5.83882,False,False,False,-46.193,79.9318,30.5283,False,True,True,False
+CREBBP,lung / 17 / mesothelial cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,45.5547,True,True,False,11.987,86.0409,29.9146,True,True,True,False
+CREBBP,lung / 17 / myeloid cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-81.2193,True,True,True,-124.015,44.7269,-38.9617,True,False,True,False
+CREBBP,lung / 17 / neuroendocrine cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-91.146,True,True,True,-133.089,-4.69587,-91.146,True,True,True,True
+CREBBP,lung / 17 / stromal cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,56.0361,True,False,True,80.3613,23.438,56.0361,True,True,True,False
+CREBBP,lung / 17 / innate lymphoid cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-65.4282,True,True,True,-24.3637,-78.1282,-23.5399,True,True,True,True
+CREBBP,lung / 17 / mesothelial cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-25.7123,True,True,True,33.8163,-72.0191,-24.1536,False,True,True,False
+CREBBP,lung / 17 / myeloid cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-152.486,True,True,True,-102.186,-157.808,-93.0299,True,True,True,True
+CREBBP,lung / 17 / neuroendocrine cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-145.214,True,True,True,-138.71,-207.231,-145.214,True,True,True,True
+CREBBP,lung / 17 / stromal cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-15.2309,False,True,False,102.191,-134.622,-15.2309,False,True,True,False
+CREBBP,lung / 17 / mesothelial cell,lung / 17 / innate lymphoid cell,cell_type,paired,39.7159,False,True,False,58.18,6.10913,-0.613696,True,True,False,False
+CREBBP,lung / 17 / myeloid cell,lung / 17 / innate lymphoid cell,cell_type,paired,-87.0581,True,True,True,-77.822,-31.0458,-69.49,True,True,True,True
+CREBBP,lung / 17 / neuroendocrine cell,lung / 17 / innate lymphoid cell,cell_type,paired,-121.674,True,False,True,-107.129,-80.4686,-121.674,True,True,True,False
+CREBBP,lung / 17 / stromal cell,lung / 17 / innate lymphoid cell,cell_type,paired,50.1973,False,True,True,126.554,-56.4938,-12.4236,True,False,False,False
+CREBBP,lung / 17 / myeloid cell,lung / 17 / mesothelial cell,cell_type,paired,-126.774,True,True,True,-136.002,-21.8676,-68.8763,True,True,True,True
+CREBBP,lung / 17 / neuroendocrine cell,lung / 17 / mesothelial cell,cell_type,paired,-121.061,False,True,True,-135.715,-71.2904,-121.061,True,True,True,False
+CREBBP,lung / 17 / stromal cell,lung / 17 / mesothelial cell,cell_type,paired,10.4814,False,False,True,68.3743,-62.603,-11.8099,True,False,False,False
+CREBBP,lung / 17 / neuroendocrine cell,lung / 17 / myeloid cell,cell_type,paired,-52.1842,False,False,True,-52.1842,-49.4228,-52.1842,True,True,True,False
+CREBBP,lung / 17 / stromal cell,lung / 17 / myeloid cell,cell_type,paired,137.255,True,True,True,204.376,-60.5331,57.0664,True,False,True,False
+CREBBP,lung / 17 / stromal cell,lung / 17 / neuroendocrine cell,cell_type,paired,109.251,True,False,True,190.065,-11.1103,109.251,True,False,True,False
+CREBBP,spleen / 16 / hematopoietic cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,-82.318,True,True,True,-228.71,10.322,-82.318,True,False,True,False
+CREBBP,spleen / 16 / innate lymphoid cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,47.133,True,True,True,-1.42763,182.591,47.133,False,True,True,False
+CREBBP,spleen / 16 / myeloid cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,-118.801,True,True,True,-149.694,-116.936,NA,True,True,False,False
+CREBBP,spleen / 16 / stromal cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,248.175,True,True,True,74.6299,214.977,248.175,True,True,True,True
+CREBBP,spleen / 16 / innate lymphoid cell,spleen / 16 / hematopoietic cell,cell_type,paired,129.451,True,True,True,227.282,172.269,129.451,True,True,True,True
+CREBBP,spleen / 16 / myeloid cell,spleen / 16 / hematopoietic cell,cell_type,paired,-36.4828,True,True,True,79.016,-127.258,NA,False,True,False,False
+CREBBP,spleen / 16 / stromal cell,spleen / 16 / hematopoietic cell,cell_type,paired,330.493,True,True,True,303.34,204.655,330.493,True,True,True,True
+CREBBP,spleen / 16 / myeloid cell,spleen / 16 / innate lymphoid cell,cell_type,paired,-165.934,True,True,True,-148.266,-299.527,NA,True,True,False,False
+CREBBP,spleen / 16 / stromal cell,spleen / 16 / innate lymphoid cell,cell_type,paired,201.042,True,True,True,76.0575,32.386,201.042,True,True,True,True
+CREBBP,spleen / 16 / stromal cell,spleen / 16 / myeloid cell,cell_type,paired,366.976,True,True,True,224.324,331.913,NA,True,True,False,False
+CREBBP,thymus / 16 / thymocyte,thymus / 16 / professional antigen presenting cell,cell_type,paired,-6.14441,False,False,False,81.8059,-41.3157,-6.14441,False,True,True,False
+EHMT1,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,heart / 17 / cardiac muscle cell,cell_type,paired,14.046,False,True,True,35.8716,44.4444,NA,True,True,False,False
+EHMT1,heart / 17 / endocardial cell,heart / 17 / cardiac muscle cell,cell_type,paired,0.84708,False,False,True,16.9682,19.8068,0.84708,True,True,True,False
+EHMT1,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / cardiac muscle cell,cell_type,paired,15.7848,False,False,True,37.6104,NA,NA,True,False,False,False
+EHMT1,heart / 17 / endothelial cell of vascular tree,heart / 17 / cardiac muscle cell,cell_type,paired,78.7823,True,True,True,120.544,73.9018,78.7823,True,True,True,True
+EHMT1,heart / 17 / epicardial adipocyte,heart / 17 / cardiac muscle cell,cell_type,paired,-6.26577,False,False,False,15.5599,-26.3889,-6.26577,False,True,True,False
+EHMT1,heart / 17 / myeloid cell,heart / 17 / cardiac muscle cell,cell_type,paired,56.4821,False,False,True,78.3078,NA,NA,True,False,False,False
+EHMT1,heart / 17 / smooth muscle cell,heart / 17 / cardiac muscle cell,cell_type,paired,53.0632,True,False,True,49.4577,32.3232,53.0632,True,True,True,False
+EHMT1,heart / 17 / stromal cell,heart / 17 / cardiac muscle cell,cell_type,paired,63.9766,True,True,True,115.99,21.0012,63.9766,True,True,True,True
+EHMT1,heart / 17 / endocardial cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-13.1989,False,True,True,-18.9034,-24.6377,NA,True,True,False,False
+EHMT1,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,1.73878,False,False,False,1.73878,NA,NA,True,False,False,False
+EHMT1,heart / 17 / endothelial cell of vascular tree,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,64.7363,False,False,True,84.6726,29.4574,NA,True,True,False,False
+EHMT1,heart / 17 / epicardial adipocyte,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-20.3117,False,True,True,-20.3117,-70.8333,NA,True,True,False,False
+EHMT1,heart / 17 / myeloid cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,42.4361,False,False,True,42.4361,NA,NA,True,False,False,False
+EHMT1,heart / 17 / smooth muscle cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,39.0172,False,False,False,13.586,-12.1212,NA,True,False,False,False
+EHMT1,heart / 17 / stromal cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,49.9306,False,False,True,80.118,-23.4432,NA,True,False,False,False
+EHMT1,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / endocardial cell,cell_type,paired,14.9377,False,False,True,20.6422,NA,NA,True,False,False,False
+EHMT1,heart / 17 / endothelial cell of vascular tree,heart / 17 / endocardial cell,cell_type,paired,77.9352,True,True,True,103.576,54.095,77.9352,True,True,True,True
+EHMT1,heart / 17 / epicardial adipocyte,heart / 17 / endocardial cell,cell_type,paired,-7.11285,False,False,False,-1.40831,-46.1957,-7.11285,True,True,True,False
+EHMT1,heart / 17 / myeloid cell,heart / 17 / endocardial cell,cell_type,paired,55.635,False,False,True,61.3395,NA,NA,True,False,False,False
+EHMT1,heart / 17 / smooth muscle cell,heart / 17 / endocardial cell,cell_type,paired,52.2161,True,False,True,32.4894,12.5165,52.2161,True,True,True,False
+EHMT1,heart / 17 / stromal cell,heart / 17 / endocardial cell,cell_type,paired,63.1295,True,True,True,99.0214,1.19446,63.1295,True,True,True,True
+EHMT1,heart / 17 / endothelial cell of vascular tree,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,62.9976,True,True,True,82.9338,NA,NA,True,False,False,False
+EHMT1,heart / 17 / epicardial adipocyte,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-22.0505,True,False,True,-22.0505,NA,NA,True,False,False,False
+EHMT1,heart / 17 / myeloid cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,40.6973,False,True,True,40.6973,NA,NA,True,False,False,False
+EHMT1,heart / 17 / smooth muscle cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,37.2784,True,True,True,11.8472,NA,NA,True,False,False,False
+EHMT1,heart / 17 / stromal cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,48.1918,True,True,True,78.3792,NA,NA,True,False,False,False
+EHMT1,lung / 17 / endothelial cell of lymphatic vessel,heart / 17 / endothelial cell of lymphatic vessel,tissue,insufficient pairs,66.4847,True,True,True,44.3484,NA,NA,True,False,False,False
+EHMT1,heart / 17 / epicardial adipocyte,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-85.0481,True,True,True,-104.984,-100.291,-85.0481,True,True,True,True
+EHMT1,heart / 17 / myeloid cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-22.3002,False,True,False,-42.2365,NA,NA,True,False,False,False
+EHMT1,heart / 17 / smooth muscle cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-25.7191,False,True,True,-71.0866,-41.5786,-25.7191,True,True,True,False
+EHMT1,heart / 17 / stromal cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-14.8058,True,True,True,-4.5546,-52.9006,-14.8058,True,True,True,True
+EHMT1,lung / 17 / endothelial cell of vascular tree,heart / 17 / endothelial cell of vascular tree,tissue,insufficient pairs,58.2626,True,True,True,14.7178,62.184,58.2626,True,True,True,True
+EHMT1,heart / 17 / myeloid cell,heart / 17 / epicardial adipocyte,cell_type,paired,62.7479,True,False,True,62.7479,NA,NA,True,False,False,False
+EHMT1,heart / 17 / smooth muscle cell,heart / 17 / epicardial adipocyte,cell_type,paired,59.3289,True,False,True,33.8978,58.7121,59.3289,True,True,True,False
+EHMT1,heart / 17 / stromal cell,heart / 17 / epicardial adipocyte,cell_type,paired,70.2423,True,True,True,100.43,47.3901,70.2423,True,True,True,True
+EHMT1,heart / 17 / smooth muscle cell,heart / 17 / myeloid cell,cell_type,paired,-3.41893,False,False,True,-28.8501,NA,NA,True,False,False,False
+EHMT1,heart / 17 / stromal cell,heart / 17 / myeloid cell,cell_type,paired,7.49446,False,True,False,37.6819,NA,NA,True,False,False,False
+EHMT1,lung / 17 / myeloid cell,heart / 17 / myeloid cell,tissue,insufficient pairs,109.513,True,True,True,59.039,NA,NA,True,False,False,False
+EHMT1,heart / 17 / stromal cell,heart / 17 / smooth muscle cell,cell_type,paired,10.9134,False,True,True,66.532,-11.322,10.9134,True,False,True,False
+EHMT1,lung / 17 / stromal cell,heart / 17 / stromal cell,tissue,insufficient pairs,93.5241,True,True,True,27.3509,133.539,93.5241,True,True,True,True
+EHMT1,lung / 16 / endothelial cell of lymphatic vessel,lung / 16 / ciliated epithelial cell,cell_type,paired,43.3665,True,True,True,31.9556,96.0547,43.3665,True,True,True,True
+EHMT1,lung / 16 / endothelial cell of vascular tree,lung / 16 / ciliated epithelial cell,cell_type,paired,136.303,True,True,True,110.493,241.146,136.303,True,True,True,True
+EHMT1,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / ciliated epithelial cell,cell_type,paired,80.6704,True,True,True,87.9489,129.73,80.6704,True,True,True,True
+EHMT1,lung / 16 / mesothelial cell,lung / 16 / ciliated epithelial cell,cell_type,paired,-11.4915,False,True,False,-11.4915,38.5834,NA,True,False,False,False
+EHMT1,lung / 16 / myeloid cell,lung / 16 / ciliated epithelial cell,cell_type,paired,177.25,True,True,True,177.25,224.99,177.25,True,True,True,True
+EHMT1,lung / 16 / stromal cell,lung / 16 / ciliated epithelial cell,cell_type,paired,68.157,True,True,True,143.417,83.2833,68.157,True,True,True,True
+EHMT1,lung / 17 / ciliated epithelial cell,lung / 16 / ciliated epithelial cell,week,cross-sectional,2.95087,False,True,True,2.95087,98.0246,2.95087,True,True,True,False
+EHMT1,lung / 16 / endothelial cell of vascular tree,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,92.9365,True,True,True,78.5375,145.091,92.9365,True,True,True,True
+EHMT1,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,37.3039,False,True,True,55.9933,33.6751,37.3039,True,True,True,False
+EHMT1,lung / 16 / mesothelial cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,-54.858,True,True,True,-43.447,-57.4713,NA,True,True,False,False
+EHMT1,lung / 16 / myeloid cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,133.884,True,True,True,145.295,128.936,133.884,True,True,True,True
+EHMT1,lung / 16 / stromal cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,24.7904,False,False,True,111.461,-12.7714,24.7904,True,False,True,False
+EHMT1,lung / 17 / endothelial cell of lymphatic vessel,lung / 16 / endothelial cell of lymphatic vessel,week,cross-sectional,5.81132,False,False,False,-4.91407,20.8463,5.81132,False,True,True,False
+EHMT1,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-55.6326,True,False,True,-22.5442,-111.416,-55.6326,True,True,True,False
+EHMT1,lung / 16 / mesothelial cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-147.794,True,True,True,-121.985,-202.563,NA,True,True,False,False
+EHMT1,lung / 16 / myeloid cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,40.9471,True,True,True,66.757,-16.1559,40.9471,True,False,True,False
+EHMT1,lung / 16 / stromal cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-68.146,True,True,True,32.9237,-157.863,-68.146,False,True,True,False
+EHMT1,lung / 17 / endothelial cell of vascular tree,lung / 16 / endothelial cell of vascular tree,week,cross-sectional,-32.3498,False,True,True,-30.1484,-81.0362,-32.3498,True,True,True,False
+EHMT1,spleen / 16 / endothelial cell of vascular tree,lung / 16 / endothelial cell of vascular tree,tissue,insufficient pairs,53.9423,True,True,True,88.6404,-26.441,53.9423,True,False,True,False
+EHMT1,lung / 16 / mesothelial cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,-92.1619,True,True,True,-99.4404,-91.1463,NA,True,True,False,False
+EHMT1,lung / 16 / myeloid cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,96.5797,True,True,True,89.3012,95.2605,96.5797,True,True,True,True
+EHMT1,lung / 16 / stromal cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,-12.5135,True,True,True,55.4679,-46.4464,-12.5135,False,True,True,False
+EHMT1,lung / 17 / epithelial cell of lower respiratory tract,lung / 16 / epithelial cell of lower respiratory tract,week,cross-sectional,-34.5532,True,True,True,10.6258,-62.7391,-34.5532,False,True,True,False
+EHMT1,lung / 16 / myeloid cell,lung / 16 / mesothelial cell,cell_type,paired,188.742,True,True,True,188.742,186.407,NA,True,True,False,False
+EHMT1,lung / 16 / stromal cell,lung / 16 / mesothelial cell,cell_type,paired,79.6484,True,True,True,154.908,44.6999,NA,True,True,False,False
+EHMT1,lung / 17 / mesothelial cell,lung / 16 / mesothelial cell,week,cross-sectional,20.0653,False,True,True,19.8078,-20.0788,NA,True,False,False,False
+EHMT1,lung / 16 / stromal cell,lung / 16 / myeloid cell,cell_type,paired,-109.093,True,True,True,-33.8333,-141.707,-109.093,True,True,True,True
+EHMT1,lung / 17 / myeloid cell,lung / 16 / myeloid cell,week,cross-sectional,-44.3468,True,True,False,-94.8207,-108.037,-1.89279,True,True,True,False
+EHMT1,spleen / 16 / myeloid cell,lung / 16 / myeloid cell,tissue,insufficient pairs,78.6659,False,True,True,16.7981,-39.8551,NA,True,False,False,False
+EHMT1,lung / 17 / stromal cell,lung / 16 / stromal cell,week,cross-sectional,56.252,True,True,True,-54.9936,95.2808,56.252,False,True,True,False
+EHMT1,spleen / 16 / stromal cell,lung / 16 / stromal cell,tissue,insufficient pairs,82.1993,True,True,True,6.93946,227.92,82.1993,True,True,True,True
+EHMT1,lung / 17 / endothelial cell of lymphatic vessel,lung / 17 / ciliated epithelial cell,cell_type,paired,46.227,True,True,True,24.0906,18.8764,46.227,True,True,True,True
+EHMT1,lung / 17 / endothelial cell of vascular tree,lung / 17 / ciliated epithelial cell,cell_type,paired,101.002,True,True,True,77.3938,62.0853,101.002,True,True,True,True
+EHMT1,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / ciliated epithelial cell,cell_type,paired,43.1664,True,True,True,95.6239,-31.034,43.1664,True,False,True,False
+EHMT1,lung / 17 / innate lymphoid cell,lung / 17 / ciliated epithelial cell,cell_type,paired,180.46,True,True,True,167.713,136.529,212.986,True,True,True,True
+EHMT1,lung / 17 / mesothelial cell,lung / 17 / ciliated epithelial cell,cell_type,paired,5.62295,False,True,True,5.36544,-79.5199,21.355,True,False,True,False
+EHMT1,lung / 17 / myeloid cell,lung / 17 / ciliated epithelial cell,cell_type,paired,129.952,True,True,True,79.4786,26.9795,177.1,True,True,True,True
+EHMT1,lung / 17 / neuroendocrine cell,lung / 17 / ciliated epithelial cell,cell_type,paired,7.90513,True,False,True,7.90513,-93.77,7.90513,True,False,True,False
+EHMT1,lung / 17 / stromal cell,lung / 17 / ciliated epithelial cell,cell_type,paired,121.458,True,True,True,85.4724,80.5395,121.458,True,True,True,True
+EHMT1,lung / 17 / endothelial cell of vascular tree,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,54.7754,True,True,True,53.3032,43.2088,54.7754,True,True,True,True
+EHMT1,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-3.06059,False,False,True,71.5333,-49.9104,-3.06059,False,True,True,False
+EHMT1,lung / 17 / innate lymphoid cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,134.233,True,True,True,143.622,117.653,158.565,True,True,True,True
+EHMT1,lung / 17 / mesothelial cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-40.604,True,False,True,-18.7252,-98.3964,-33.0663,True,True,True,False
+EHMT1,lung / 17 / myeloid cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,83.7255,True,True,True,55.3879,28.8127,122.679,True,True,True,True
+EHMT1,lung / 17 / neuroendocrine cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-46.5162,True,True,True,-27.1763,-91.9368,-46.5162,True,True,True,True
+EHMT1,lung / 17 / stromal cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,75.2311,True,True,True,61.3817,61.663,75.2311,True,True,True,True
+EHMT1,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-57.836,True,True,True,18.2301,-93.1193,-57.836,False,True,True,False
+EHMT1,lung / 17 / innate lymphoid cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,79.4578,True,True,True,90.319,74.4439,71.4955,True,True,True,True
+EHMT1,lung / 17 / mesothelial cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-95.3794,True,True,True,-72.0284,-141.605,-120.136,True,True,True,True
+EHMT1,lung / 17 / myeloid cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,28.9501,True,False,True,2.08474,-50.74,35.609,True,False,True,False
+EHMT1,lung / 17 / neuroendocrine cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-133.586,True,True,True,-102.55,-171.489,-133.586,True,True,True,True
+EHMT1,lung / 17 / stromal cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,20.4557,False,False,True,8.07854,18.4542,20.4557,True,True,True,False
+EHMT1,lung / 17 / innate lymphoid cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,137.294,True,True,True,72.0889,167.563,135.077,True,True,True,True
+EHMT1,lung / 17 / mesothelial cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-37.5434,False,True,True,-90.2584,-48.4859,-56.5547,True,True,True,False
+EHMT1,lung / 17 / myeloid cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,86.7861,True,True,True,-16.1453,30.4668,99.1901,False,True,True,False
+EHMT1,lung / 17 / neuroendocrine cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-70.0046,True,True,True,-97.0812,-90.2826,-70.0046,True,True,True,True
+EHMT1,lung / 17 / stromal cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,78.2917,True,True,True,-10.1515,111.573,78.2917,False,True,True,False
+EHMT1,lung / 17 / mesothelial cell,lung / 17 / innate lymphoid cell,cell_type,paired,-174.837,True,True,True,-162.347,-216.049,-191.631,True,True,True,True
+EHMT1,lung / 17 / myeloid cell,lung / 17 / innate lymphoid cell,cell_type,paired,-50.5077,True,True,True,-88.2342,-167.019,-35.8865,True,True,True,True
+EHMT1,lung / 17 / neuroendocrine cell,lung / 17 / innate lymphoid cell,cell_type,paired,-205.081,True,True,True,-179.586,-287.769,-205.081,True,True,True,True
+EHMT1,lung / 17 / stromal cell,lung / 17 / innate lymphoid cell,cell_type,paired,-59.0021,True,True,True,-82.2404,-55.9897,-76.5745,True,True,True,True
+EHMT1,lung / 17 / myeloid cell,lung / 17 / mesothelial cell,cell_type,paired,124.33,True,True,True,74.1131,96.7118,155.745,True,True,True,True
+EHMT1,lung / 17 / neuroendocrine cell,lung / 17 / mesothelial cell,cell_type,paired,-13.4499,False,True,True,-12.9349,-24.0377,-13.4499,True,True,True,False
+EHMT1,lung / 17 / stromal cell,lung / 17 / mesothelial cell,cell_type,paired,115.835,True,True,True,80.1069,160.059,115.057,True,True,True,True
+EHMT1,lung / 17 / neuroendocrine cell,lung / 17 / myeloid cell,cell_type,paired,-169.195,True,True,True,-84.2868,-120.749,-169.195,True,True,True,True
+EHMT1,lung / 17 / stromal cell,lung / 17 / myeloid cell,cell_type,paired,-8.49438,False,True,True,5.9938,66.629,-40.688,False,False,True,False
+EHMT1,lung / 17 / stromal cell,lung / 17 / neuroendocrine cell,cell_type,paired,128.507,True,True,True,105.91,187.379,128.507,True,True,True,True
+EHMT1,spleen / 16 / hematopoietic cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,-131.159,True,True,True,-187.356,-116.779,-131.159,True,True,True,True
+EHMT1,spleen / 16 / innate lymphoid cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,58.195,True,False,True,49.3069,42.2692,58.195,True,True,True,False
+EHMT1,spleen / 16 / myeloid cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,65.6707,False,True,False,-5.08521,-29.5699,NA,False,False,False,False
+EHMT1,spleen / 16 / stromal cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,-39.8891,False,True,True,-48.7772,96.4985,-39.8891,True,False,True,False
+EHMT1,spleen / 16 / innate lymphoid cell,spleen / 16 / hematopoietic cell,cell_type,paired,189.354,True,True,True,236.663,159.048,189.354,True,True,True,True
+EHMT1,spleen / 16 / myeloid cell,spleen / 16 / hematopoietic cell,cell_type,paired,196.83,True,True,True,182.271,87.2093,NA,True,True,False,False
+EHMT1,spleen / 16 / stromal cell,spleen / 16 / hematopoietic cell,cell_type,paired,91.2702,True,True,True,138.579,213.278,91.2702,True,True,True,True
+EHMT1,spleen / 16 / myeloid cell,spleen / 16 / innate lymphoid cell,cell_type,paired,7.47567,False,True,False,-54.3921,-71.8391,NA,False,False,False,False
+EHMT1,spleen / 16 / stromal cell,spleen / 16 / innate lymphoid cell,cell_type,paired,-98.0841,True,True,True,-98.0841,54.2293,-98.0841,True,False,True,False
+EHMT1,spleen / 16 / stromal cell,spleen / 16 / myeloid cell,cell_type,paired,-105.56,False,True,True,-43.692,126.068,NA,True,False,False,False
+EHMT1,thymus / 16 / thymocyte,thymus / 16 / professional antigen presenting cell,cell_type,paired,74.4234,False,True,False,92.1529,12.6984,74.4234,True,True,True,False
+KDM6A,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,heart / 17 / cardiac muscle cell,cell_type,paired,153.76,True,True,True,163.914,169.176,NA,True,True,False,False
+KDM6A,heart / 17 / endocardial cell,heart / 17 / cardiac muscle cell,cell_type,paired,-8.4113,True,True,True,-13.4318,19.8068,-8.4113,True,False,True,False
+KDM6A,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / cardiac muscle cell,cell_type,paired,33.4626,False,True,True,43.6168,NA,NA,True,False,False,False
+KDM6A,heart / 17 / endothelial cell of vascular tree,heart / 17 / cardiac muscle cell,cell_type,paired,-42.4105,False,True,True,40.5349,-65.9004,-42.4105,False,True,True,False
+KDM6A,heart / 17 / epicardial adipocyte,heart / 17 / cardiac muscle cell,cell_type,paired,18.1423,False,True,True,28.2965,44.4444,18.1423,True,True,True,False
+KDM6A,heart / 17 / myeloid cell,heart / 17 / cardiac muscle cell,cell_type,paired,112.837,True,True,True,122.991,NA,NA,True,False,False,False
+KDM6A,heart / 17 / smooth muscle cell,heart / 17 / cardiac muscle cell,cell_type,paired,14.8423,False,False,True,24.0298,-41.2698,14.8423,True,False,True,False
+KDM6A,heart / 17 / stromal cell,heart / 17 / cardiac muscle cell,cell_type,paired,-17.8841,False,True,True,-17.6391,-24.024,-17.8841,True,True,True,False
+KDM6A,heart / 17 / endocardial cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-162.171,True,True,True,-177.346,-149.369,NA,True,True,False,False
+KDM6A,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-120.297,True,True,True,-120.297,NA,NA,True,False,False,False
+KDM6A,heart / 17 / endothelial cell of vascular tree,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-196.17,True,True,True,-123.379,-235.076,NA,True,True,False,False
+KDM6A,heart / 17 / epicardial adipocyte,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-135.617,False,True,True,-135.617,-124.731,NA,True,True,False,False
+KDM6A,heart / 17 / myeloid cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-40.9226,False,True,False,-40.9226,NA,NA,True,False,False,False
+KDM6A,heart / 17 / smooth muscle cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-138.917,False,True,True,-139.884,-210.445,NA,True,True,False,False
+KDM6A,heart / 17 / stromal cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-171.644,True,True,True,-181.553,-193.2,NA,True,True,False,False
+KDM6A,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / endocardial cell,cell_type,paired,41.8739,True,True,True,57.0486,NA,NA,True,False,False,False
+KDM6A,heart / 17 / endothelial cell of vascular tree,heart / 17 / endocardial cell,cell_type,paired,-33.9992,False,True,False,53.9667,-85.7071,-33.9992,False,True,True,False
+KDM6A,heart / 17 / epicardial adipocyte,heart / 17 / endocardial cell,cell_type,paired,26.5536,False,True,True,41.7283,24.6377,26.5536,True,True,True,False
+KDM6A,heart / 17 / myeloid cell,heart / 17 / endocardial cell,cell_type,paired,121.248,True,True,True,136.423,NA,NA,True,False,False,False
+KDM6A,heart / 17 / smooth muscle cell,heart / 17 / endocardial cell,cell_type,paired,23.2536,False,True,True,37.4616,-61.0766,23.2536,True,False,True,False
+KDM6A,heart / 17 / stromal cell,heart / 17 / endocardial cell,cell_type,paired,-9.47278,False,True,False,-4.20737,-43.8308,-9.47278,True,True,True,False
+KDM6A,heart / 17 / endothelial cell of vascular tree,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-75.873,False,True,True,-3.08186,NA,NA,True,False,False,False
+KDM6A,heart / 17 / epicardial adipocyte,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-15.3203,False,False,False,-15.3203,NA,NA,True,False,False,False
+KDM6A,heart / 17 / myeloid cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,79.3745,True,True,True,79.3745,NA,NA,True,False,False,False
+KDM6A,heart / 17 / smooth muscle cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-18.6203,False,True,True,-19.587,NA,NA,True,False,False,False
+KDM6A,heart / 17 / stromal cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-51.3466,True,True,True,-61.2559,NA,NA,True,False,False,False
+KDM6A,lung / 17 / endothelial cell of lymphatic vessel,heart / 17 / endothelial cell of lymphatic vessel,tissue,insufficient pairs,12.6246,False,False,True,36.1586,NA,NA,True,False,False,False
+KDM6A,heart / 17 / epicardial adipocyte,heart / 17 / endothelial cell of vascular tree,cell_type,paired,60.5528,False,True,True,-12.2384,110.345,60.5528,False,True,True,False
+KDM6A,heart / 17 / myeloid cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,155.248,True,True,True,82.4564,NA,NA,True,False,False,False
+KDM6A,heart / 17 / smooth muscle cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,57.2527,False,True,True,-16.5051,24.6305,57.2527,False,True,True,False
+KDM6A,heart / 17 / stromal cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,24.5264,False,True,False,-58.1741,41.8764,24.5264,False,True,True,False
+KDM6A,lung / 17 / endothelial cell of vascular tree,heart / 17 / endothelial cell of vascular tree,tissue,insufficient pairs,126.265,True,True,True,65.2028,171.401,126.265,True,True,True,True
+KDM6A,heart / 17 / myeloid cell,heart / 17 / epicardial adipocyte,cell_type,paired,94.6948,True,True,True,94.6948,NA,NA,True,False,False,False
+KDM6A,heart / 17 / smooth muscle cell,heart / 17 / epicardial adipocyte,cell_type,paired,-3.30005,True,True,True,-4.26671,-85.7143,-3.30005,True,True,True,True
+KDM6A,heart / 17 / stromal cell,heart / 17 / epicardial adipocyte,cell_type,paired,-36.0264,False,True,True,-45.9357,-68.4685,-36.0264,True,True,True,False
+KDM6A,heart / 17 / smooth muscle cell,heart / 17 / myeloid cell,cell_type,paired,-97.9948,True,True,True,-98.9615,NA,NA,True,False,False,False
+KDM6A,heart / 17 / stromal cell,heart / 17 / myeloid cell,cell_type,paired,-130.721,True,True,True,-140.63,NA,NA,True,False,False,False
+KDM6A,lung / 17 / myeloid cell,heart / 17 / myeloid cell,tissue,insufficient pairs,27.0075,True,True,False,44.1188,NA,NA,True,False,False,False
+KDM6A,heart / 17 / stromal cell,heart / 17 / smooth muscle cell,cell_type,paired,-32.7263,False,True,True,-41.669,17.2458,-32.7263,True,False,True,False
+KDM6A,lung / 17 / stromal cell,heart / 17 / stromal cell,tissue,insufficient pairs,279.524,True,True,True,136.074,290.702,279.524,True,True,True,True
+KDM6A,lung / 16 / endothelial cell of lymphatic vessel,lung / 16 / ciliated epithelial cell,cell_type,paired,5.74189,True,False,True,-5.66908,44.841,5.74189,False,True,True,False
+KDM6A,lung / 16 / endothelial cell of vascular tree,lung / 16 / ciliated epithelial cell,cell_type,paired,187.518,True,True,True,91.7174,108.857,187.518,True,True,True,True
+KDM6A,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / ciliated epithelial cell,cell_type,paired,125.267,True,True,True,163.261,127.66,125.267,True,True,True,True
+KDM6A,lung / 16 / mesothelial cell,lung / 16 / ciliated epithelial cell,cell_type,paired,192.169,True,True,True,192.169,140.132,NA,True,True,False,False
+KDM6A,lung / 16 / myeloid cell,lung / 16 / ciliated epithelial cell,cell_type,paired,178.263,True,True,True,200.488,132.113,178.263,True,True,True,True
+KDM6A,lung / 16 / stromal cell,lung / 16 / ciliated epithelial cell,cell_type,paired,118.614,True,True,True,223.158,125.242,118.614,True,True,True,True
+KDM6A,lung / 17 / ciliated epithelial cell,lung / 16 / ciliated epithelial cell,week,cross-sectional,-40.2001,True,True,True,-36.4959,-127.191,-40.2001,True,True,True,True
+KDM6A,lung / 16 / endothelial cell of vascular tree,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,181.776,True,True,True,97.3865,64.016,181.776,True,True,True,True
+KDM6A,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,119.525,True,True,True,168.93,82.8186,119.525,True,True,True,True
+KDM6A,lung / 16 / mesothelial cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,186.428,True,True,True,197.839,95.2911,NA,True,True,False,False
+KDM6A,lung / 16 / myeloid cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,172.521,True,True,True,206.157,87.2718,172.521,True,True,True,True
+KDM6A,lung / 16 / stromal cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,112.872,True,True,True,228.827,80.4008,112.872,True,True,True,True
+KDM6A,lung / 17 / endothelial cell of lymphatic vessel,lung / 16 / endothelial cell of lymphatic vessel,week,cross-sectional,-11.6425,False,True,True,23.3025,-91.3578,-11.6425,False,True,True,False
+KDM6A,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-62.251,False,False,True,71.5432,18.8026,-62.251,False,False,True,False
+KDM6A,lung / 16 / mesothelial cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,4.65155,True,True,False,100.452,31.2751,NA,True,True,False,False
+KDM6A,lung / 16 / myeloid cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-9.25532,False,False,True,108.771,23.2558,-9.25532,False,False,True,False
+KDM6A,lung / 16 / stromal cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-68.9042,False,True,True,131.441,16.3848,-68.9042,False,False,True,False
+KDM6A,lung / 17 / endothelial cell of vascular tree,lung / 16 / endothelial cell of vascular tree,week,cross-sectional,-155.651,True,True,True,-48.1216,-84.6801,-155.651,True,True,True,True
+KDM6A,spleen / 16 / endothelial cell of vascular tree,lung / 16 / endothelial cell of vascular tree,tissue,insufficient pairs,-99.7661,True,True,True,-5.37762,21.5083,-99.7661,True,False,True,False
+KDM6A,lung / 16 / mesothelial cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,66.9025,False,False,False,28.9089,12.4725,NA,True,True,False,False
+KDM6A,lung / 16 / myeloid cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,52.9956,False,False,False,37.2274,4.45324,52.9956,True,True,True,False
+KDM6A,lung / 16 / stromal cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,-6.65328,False,True,True,59.8977,-2.41779,-6.65328,False,True,True,False
+KDM6A,lung / 17 / epithelial cell of lower respiratory tract,lung / 16 / epithelial cell of lower respiratory tract,week,cross-sectional,-66.067,True,True,True,-96.0402,-68.8851,-66.067,True,True,True,True
+KDM6A,lung / 16 / myeloid cell,lung / 16 / mesothelial cell,cell_type,paired,-13.9069,True,True,True,8.31855,-8.01925,NA,False,True,False,False
+KDM6A,lung / 16 / stromal cell,lung / 16 / mesothelial cell,cell_type,paired,-73.5558,False,True,True,30.9888,-14.8903,NA,False,True,False,False
+KDM6A,lung / 17 / mesothelial cell,lung / 16 / mesothelial cell,week,cross-sectional,-210.734,True,True,True,-214.948,-231.756,NA,True,True,False,False
+KDM6A,lung / 16 / stromal cell,lung / 16 / myeloid cell,cell_type,paired,-59.6489,False,True,False,22.6702,-6.87104,-59.6489,False,True,True,False
+KDM6A,lung / 17 / myeloid cell,lung / 16 / myeloid cell,week,cross-sectional,-90.4057,True,True,True,-95.5199,-52.3256,-110.172,True,True,True,True
+KDM6A,spleen / 16 / myeloid cell,lung / 16 / myeloid cell,tissue,insufficient pairs,-114.829,True,True,True,-122.375,-52.3256,NA,True,True,False,False
+KDM6A,lung / 17 / stromal cell,lung / 16 / stromal cell,week,cross-sectional,91.0387,True,True,True,-166.865,60.1124,91.0387,False,True,True,False
+KDM6A,spleen / 16 / stromal cell,lung / 16 / stromal cell,tissue,insufficient pairs,64.9964,True,True,True,-34.7873,64.096,64.9964,False,True,True,False
+KDM6A,lung / 17 / endothelial cell of lymphatic vessel,lung / 17 / ciliated epithelial cell,cell_type,paired,34.2995,True,False,True,54.1292,80.674,34.2995,True,True,True,False
+KDM6A,lung / 17 / endothelial cell of vascular tree,lung / 17 / ciliated epithelial cell,cell_type,paired,72.0666,True,True,True,80.0916,151.368,72.0666,True,True,True,True
+KDM6A,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / ciliated epithelial cell,cell_type,paired,99.4,True,True,True,103.716,185.965,99.4,True,True,True,True
+KDM6A,lung / 17 / innate lymphoid cell,lung / 17 / ciliated epithelial cell,cell_type,paired,171.955,True,True,True,152.631,262.116,197.416,True,True,True,True
+KDM6A,lung / 17 / mesothelial cell,lung / 17 / ciliated epithelial cell,cell_type,paired,21.6352,False,True,True,13.7176,35.5673,46.9236,True,True,True,False
+KDM6A,lung / 17 / myeloid cell,lung / 17 / ciliated epithelial cell,cell_type,paired,128.057,True,True,True,141.464,207.672,141.002,True,True,True,True
+KDM6A,lung / 17 / neuroendocrine cell,lung / 17 / ciliated epithelial cell,cell_type,paired,19.7848,False,False,True,12.3763,9.62001,19.7848,True,True,True,False
+KDM6A,lung / 17 / stromal cell,lung / 17 / ciliated epithelial cell,cell_type,paired,249.852,True,True,True,92.7892,312.545,249.852,True,True,True,True
+KDM6A,lung / 17 / endothelial cell of vascular tree,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,37.7671,False,True,True,25.9624,70.6937,37.7671,True,True,True,False
+KDM6A,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,65.1005,True,True,True,49.587,105.291,65.1005,True,True,True,True
+KDM6A,lung / 17 / innate lymphoid cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,137.655,True,True,True,98.502,181.442,193.293,True,True,True,True
+KDM6A,lung / 17 / mesothelial cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-12.6643,False,False,False,-40.4116,-45.1067,42.8007,True,True,False,False
+KDM6A,lung / 17 / myeloid cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,93.7574,True,True,True,87.3348,184.426,136.88,True,True,True,True
+KDM6A,lung / 17 / neuroendocrine cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,15.662,False,True,False,-46.7517,-13.6257,15.662,False,False,True,False
+KDM6A,lung / 17 / stromal cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,215.553,True,True,True,38.66,231.871,215.553,True,True,True,True
+KDM6A,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / endothelial cell of vascular tree,cell_type,paired,27.3334,True,True,True,23.6246,34.5975,27.3334,True,True,True,True
+KDM6A,lung / 17 / innate lymphoid cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,99.888,True,True,True,72.5397,110.748,87.0116,True,True,True,True
+KDM6A,lung / 17 / mesothelial cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-50.4314,True,False,True,-66.374,-115.8,-63.4805,True,True,True,False
+KDM6A,lung / 17 / myeloid cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,55.9903,True,True,True,61.3724,87.2093,30.5983,True,True,True,True
+KDM6A,lung / 17 / neuroendocrine cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-90.6193,True,True,True,-85.9703,-110.843,-90.6193,True,True,True,True
+KDM6A,lung / 17 / stromal cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,177.786,True,True,True,12.6976,161.177,177.786,True,True,True,True
+KDM6A,lung / 17 / innate lymphoid cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,72.5546,True,False,True,48.9151,76.1503,66.2715,True,True,True,False
+KDM6A,lung / 17 / mesothelial cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-77.7648,True,True,True,-89.9986,-150.398,-84.2207,True,True,True,True
+KDM6A,lung / 17 / myeloid cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,28.6569,True,False,False,37.7478,33.7838,9.85812,True,True,True,False
+KDM6A,lung / 17 / neuroendocrine cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-111.359,True,True,True,-127.931,-164.268,-111.359,True,True,True,True
+KDM6A,lung / 17 / stromal cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,150.452,True,True,True,-10.927,126.58,150.452,False,True,True,False
+KDM6A,lung / 17 / mesothelial cell,lung / 17 / innate lymphoid cell,cell_type,paired,-150.319,True,True,True,-138.914,-226.548,-150.492,True,True,True,True
+KDM6A,lung / 17 / myeloid cell,lung / 17 / innate lymphoid cell,cell_type,paired,-43.8977,True,True,True,-11.1673,-11.4379,-56.4133,True,True,True,True
+KDM6A,lung / 17 / neuroendocrine cell,lung / 17 / innate lymphoid cell,cell_type,paired,-177.631,True,True,True,-137.493,-209.49,-177.631,True,True,True,True
+KDM6A,lung / 17 / stromal cell,lung / 17 / innate lymphoid cell,cell_type,paired,77.8977,False,True,True,-59.842,50.4294,10.858,False,True,True,False
+KDM6A,lung / 17 / myeloid cell,lung / 17 / mesothelial cell,cell_type,paired,106.422,True,True,True,127.746,177.928,94.0788,True,True,True,True
+KDM6A,lung / 17 / neuroendocrine cell,lung / 17 / mesothelial cell,cell_type,paired,-27.1388,True,True,True,-18.712,-20.124,-27.1388,True,True,True,True
+KDM6A,lung / 17 / stromal cell,lung / 17 / mesothelial cell,cell_type,paired,228.217,True,True,True,79.0716,276.978,161.35,True,True,True,True
+KDM6A,lung / 17 / neuroendocrine cell,lung / 17 / myeloid cell,cell_type,paired,-121.218,True,True,True,-121.218,-198.052,-121.218,True,True,True,True
+KDM6A,lung / 17 / stromal cell,lung / 17 / myeloid cell,cell_type,paired,121.795,True,True,True,-48.6747,37.2928,67.2713,False,True,True,False
+KDM6A,lung / 17 / stromal cell,lung / 17 / neuroendocrine cell,cell_type,paired,188.489,True,True,True,115.719,235.345,188.489,True,True,True,True
+KDM6A,spleen / 16 / hematopoietic cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,-126.951,True,True,True,-93.245,-230.811,-126.951,True,True,True,True
+KDM6A,spleen / 16 / innate lymphoid cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,48.0226,True,True,True,110.437,-116.67,48.0226,True,False,True,False
+KDM6A,spleen / 16 / myeloid cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,-24.318,False,True,True,-8.22644,-50.578,NA,True,True,False,False
+KDM6A,spleen / 16 / stromal cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,95.8583,True,True,True,102.031,58.9725,95.8583,True,True,True,True
+KDM6A,spleen / 16 / innate lymphoid cell,spleen / 16 / hematopoietic cell,cell_type,paired,174.974,True,True,True,203.682,114.141,174.974,True,True,True,True
+KDM6A,spleen / 16 / myeloid cell,spleen / 16 / hematopoietic cell,cell_type,paired,102.633,True,True,True,85.0186,180.233,NA,True,True,False,False
+KDM6A,spleen / 16 / stromal cell,spleen / 16 / hematopoietic cell,cell_type,paired,222.809,True,True,True,195.276,289.783,222.809,True,True,True,True
+KDM6A,spleen / 16 / myeloid cell,spleen / 16 / innate lymphoid cell,cell_type,paired,-72.3407,True,True,True,-118.663,66.092,NA,True,False,False,False
+KDM6A,spleen / 16 / stromal cell,spleen / 16 / innate lymphoid cell,cell_type,paired,47.8357,False,True,True,-8.40579,175.643,47.8357,False,True,True,False
+KDM6A,spleen / 16 / stromal cell,spleen / 16 / myeloid cell,cell_type,paired,120.176,True,True,True,110.258,109.551,NA,True,True,False,False
+KDM6A,thymus / 16 / thymocyte,thymus / 16 / professional antigen presenting cell,cell_type,paired,104.705,True,True,True,115.478,-8.76712,104.705,True,False,True,False
+KMT2D,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,heart / 17 / cardiac muscle cell,cell_type,paired,-29.0793,False,True,False,-11.9269,-22.0994,NA,True,True,False,False
+KMT2D,heart / 17 / endocardial cell,heart / 17 / cardiac muscle cell,cell_type,paired,1.69983,False,False,False,23.1014,0.246921,1.69983,True,True,True,False
+KMT2D,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / cardiac muscle cell,cell_type,paired,-29.0793,True,True,True,-11.9269,NA,NA,True,False,False,False
+KMT2D,heart / 17 / endothelial cell of vascular tree,heart / 17 / cardiac muscle cell,cell_type,paired,42.746,True,True,True,62.4871,70.9238,42.746,True,True,True,True
+KMT2D,heart / 17 / epicardial adipocyte,heart / 17 / cardiac muscle cell,cell_type,paired,-1.13312,False,False,False,16.0193,44.5672,-1.13312,False,False,True,False
+KMT2D,heart / 17 / myeloid cell,heart / 17 / cardiac muscle cell,cell_type,paired,10.2639,False,False,True,26.7334,NA,NA,True,False,False,False
+KMT2D,heart / 17 / smooth muscle cell,heart / 17 / cardiac muscle cell,cell_type,paired,-0.639959,False,True,False,13.1119,25.5196,-0.639959,False,False,True,False
+KMT2D,heart / 17 / stromal cell,heart / 17 / cardiac muscle cell,cell_type,paired,10.3225,False,True,True,27.5826,-0.121426,10.3225,True,False,True,False
+KMT2D,heart / 17 / endocardial cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,30.7792,False,True,False,35.0283,22.3464,NA,True,True,False,False
+KMT2D,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,0.0,False,False,False,0.0,NA,NA,False,False,False,False
+KMT2D,heart / 17 / endothelial cell of vascular tree,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,71.8253,True,True,True,74.414,93.0233,NA,True,True,False,False
+KMT2D,heart / 17 / epicardial adipocyte,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,27.9462,False,True,False,27.9462,66.6667,NA,True,True,False,False
+KMT2D,heart / 17 / myeloid cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,39.3432,True,True,True,38.6603,NA,NA,True,False,False,False
+KMT2D,heart / 17 / smooth muscle cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,28.4394,False,True,True,25.0388,47.619,NA,True,True,False,False
+KMT2D,heart / 17 / stromal cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,39.4019,True,True,True,39.5096,21.978,NA,True,True,False,False
+KMT2D,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / endocardial cell,cell_type,paired,-30.7792,False,True,True,-35.0283,NA,NA,True,False,False,False
+KMT2D,heart / 17 / endothelial cell of vascular tree,heart / 17 / endocardial cell,cell_type,paired,41.0461,True,True,True,39.3857,70.6769,41.0461,True,True,True,True
+KMT2D,heart / 17 / epicardial adipocyte,heart / 17 / endocardial cell,cell_type,paired,-2.83294,False,False,False,-7.08208,44.3203,-2.83294,True,False,True,False
+KMT2D,heart / 17 / myeloid cell,heart / 17 / endocardial cell,cell_type,paired,8.56406,True,False,True,3.63198,NA,NA,True,False,False,False
+KMT2D,heart / 17 / smooth muscle cell,heart / 17 / endocardial cell,cell_type,paired,-2.33979,False,True,False,-9.9895,25.2727,-2.33979,True,False,True,False
+KMT2D,heart / 17 / stromal cell,heart / 17 / endocardial cell,cell_type,paired,8.6227,False,True,True,4.48124,-0.368347,8.6227,True,False,True,False
+KMT2D,heart / 17 / endothelial cell of vascular tree,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,71.8253,True,True,True,74.414,NA,NA,True,False,False,False
+KMT2D,heart / 17 / epicardial adipocyte,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,27.9462,False,True,True,27.9462,NA,NA,True,False,False,False
+KMT2D,heart / 17 / myeloid cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,39.3432,True,True,True,38.6603,NA,NA,True,False,False,False
+KMT2D,heart / 17 / smooth muscle cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,28.4394,True,True,True,25.0388,NA,NA,True,False,False,False
+KMT2D,heart / 17 / stromal cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,39.4019,True,True,True,39.5096,NA,NA,True,False,False,False
+KMT2D,lung / 17 / endothelial cell of lymphatic vessel,heart / 17 / endothelial cell of lymphatic vessel,tissue,insufficient pairs,34.2745,True,True,True,11.3981,NA,NA,True,False,False,False
+KMT2D,heart / 17 / epicardial adipocyte,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-43.8791,True,True,True,-46.4678,-26.3566,-43.8791,True,True,True,True
+KMT2D,heart / 17 / myeloid cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-32.4821,False,True,True,-35.7537,NA,NA,True,False,False,False
+KMT2D,heart / 17 / smooth muscle cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-43.3859,True,True,True,-49.3752,-45.4042,-43.3859,True,True,True,True
+KMT2D,heart / 17 / stromal cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-32.4234,True,True,True,-34.9044,-71.0452,-32.4234,True,True,True,True
+KMT2D,lung / 17 / endothelial cell of vascular tree,heart / 17 / endothelial cell of vascular tree,tissue,insufficient pairs,44.9133,True,True,True,-8.94055,24.08,44.9133,False,True,True,False
+KMT2D,heart / 17 / myeloid cell,heart / 17 / epicardial adipocyte,cell_type,paired,11.397,True,False,True,10.7141,NA,NA,True,False,False,False
+KMT2D,heart / 17 / smooth muscle cell,heart / 17 / epicardial adipocyte,cell_type,paired,0.493157,True,False,True,-2.90742,-19.0476,0.493157,False,False,True,False
+KMT2D,heart / 17 / stromal cell,heart / 17 / epicardial adipocyte,cell_type,paired,11.4556,True,True,True,11.5633,-44.6886,11.4556,True,False,True,False
+KMT2D,heart / 17 / smooth muscle cell,heart / 17 / myeloid cell,cell_type,paired,-10.9038,True,True,True,-13.6215,NA,NA,True,False,False,False
+KMT2D,heart / 17 / stromal cell,heart / 17 / myeloid cell,cell_type,paired,0.0586491,False,True,False,0.849263,NA,NA,True,False,False,False
+KMT2D,lung / 17 / myeloid cell,heart / 17 / myeloid cell,tissue,insufficient pairs,34.9565,False,True,True,-11.3423,NA,NA,False,False,False,False
+KMT2D,heart / 17 / stromal cell,heart / 17 / smooth muscle cell,cell_type,paired,10.9625,False,True,True,14.4707,-25.641,10.9625,True,False,True,False
+KMT2D,lung / 17 / stromal cell,heart / 17 / stromal cell,tissue,insufficient pairs,-10.809,True,True,True,8.50444,12.1931,-10.809,False,False,True,False
+KMT2D,lung / 16 / endothelial cell of lymphatic vessel,lung / 16 / ciliated epithelial cell,cell_type,paired,22.8477,False,True,True,48.8178,21.2729,22.8477,True,True,True,False
+KMT2D,lung / 16 / endothelial cell of vascular tree,lung / 16 / ciliated epithelial cell,cell_type,paired,20.4224,True,True,True,59.8103,1.44949,20.4224,True,True,True,True
+KMT2D,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / ciliated epithelial cell,cell_type,paired,25.7717,False,True,True,14.3715,64.8649,25.7717,True,True,True,False
+KMT2D,lung / 16 / mesothelial cell,lung / 16 / ciliated epithelial cell,cell_type,paired,-27.6034,True,True,True,-27.6034,-43.2432,NA,True,True,False,False
+KMT2D,lung / 16 / myeloid cell,lung / 16 / ciliated epithelial cell,cell_type,paired,-8.03213,False,True,False,27.9818,-21.021,-8.03213,False,True,True,False
+KMT2D,lung / 16 / stromal cell,lung / 16 / ciliated epithelial cell,cell_type,paired,-2.83944,False,True,False,19.1862,6.4462,-2.83944,False,False,True,False
+KMT2D,lung / 17 / ciliated epithelial cell,lung / 16 / ciliated epithelial cell,week,cross-sectional,-8.47463,False,True,True,-8.47463,12.8027,-8.47463,True,False,True,False
+KMT2D,lung / 16 / endothelial cell of vascular tree,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,-2.42529,False,True,True,10.9925,-19.8234,-2.42529,False,True,True,False
+KMT2D,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,2.92408,False,True,True,-34.4463,43.592,2.92408,False,True,True,False
+KMT2D,lung / 16 / mesothelial cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,-50.4511,True,True,True,-76.4212,-64.5161,NA,True,True,False,False
+KMT2D,lung / 16 / myeloid cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,-30.8798,True,True,True,-20.8361,-42.2939,-30.8798,True,True,True,True
+KMT2D,lung / 16 / stromal cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,-25.6871,False,True,True,-29.6317,-14.8267,-25.6871,True,True,True,False
+KMT2D,lung / 17 / endothelial cell of lymphatic vessel,lung / 16 / endothelial cell of lymphatic vessel,week,cross-sectional,-32.2623,True,True,True,-81.1088,-41.7889,-32.2623,True,True,True,True
+KMT2D,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / endothelial cell of vascular tree,cell_type,paired,5.34938,False,True,True,-45.4388,63.4154,5.34938,False,True,True,False
+KMT2D,lung / 16 / mesothelial cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-48.0258,True,True,True,-87.4137,-44.6927,NA,True,True,False,False
+KMT2D,lung / 16 / myeloid cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-28.4545,False,True,True,-31.8285,-22.4705,-28.4545,True,True,True,False
+KMT2D,lung / 16 / stromal cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-23.2618,True,True,True,-40.6241,4.9967,-23.2618,True,False,True,False
+KMT2D,lung / 17 / endothelial cell of vascular tree,lung / 16 / endothelial cell of vascular tree,week,cross-sectional,52.6271,True,True,True,-38.026,72.4105,52.6271,False,True,True,False
+KMT2D,spleen / 16 / endothelial cell of vascular tree,lung / 16 / endothelial cell of vascular tree,tissue,insufficient pairs,-28.3213,True,True,True,-67.3654,24.6714,-28.3213,True,False,True,False
+KMT2D,lung / 16 / mesothelial cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,-53.3751,True,True,True,-41.9749,-108.108,NA,True,True,False,False
+KMT2D,lung / 16 / myeloid cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,-33.8039,True,True,True,13.6103,-85.8859,-33.8039,False,True,True,False
+KMT2D,lung / 16 / stromal cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,-28.6112,False,True,True,4.81466,-58.4187,-28.6112,False,True,True,False
+KMT2D,lung / 17 / epithelial cell of lower respiratory tract,lung / 16 / epithelial cell of lower respiratory tract,week,cross-sectional,-23.9157,True,True,True,-25.9986,-74.1306,-23.9157,True,True,True,True
+KMT2D,lung / 16 / myeloid cell,lung / 16 / mesothelial cell,cell_type,paired,19.5713,True,True,True,55.5852,22.2222,NA,True,True,False,False
+KMT2D,lung / 16 / stromal cell,lung / 16 / mesothelial cell,cell_type,paired,24.764,True,True,True,46.7896,49.6894,NA,True,True,False,False
+KMT2D,lung / 17 / mesothelial cell,lung / 16 / mesothelial cell,week,cross-sectional,-16.0857,True,True,True,-16.0857,0.0,NA,True,False,False,False
+KMT2D,lung / 16 / stromal cell,lung / 16 / myeloid cell,cell_type,paired,5.19269,False,False,True,-8.7956,27.4672,5.19269,False,True,True,False
+KMT2D,lung / 17 / myeloid cell,lung / 16 / myeloid cell,week,cross-sectional,38.6428,False,True,True,-44.3529,5.55556,-5.12543,False,True,False,False
+KMT2D,spleen / 16 / myeloid cell,lung / 16 / myeloid cell,tissue,insufficient pairs,32.5783,True,True,True,21.2465,23.7548,NA,True,True,False,False
+KMT2D,lung / 17 / stromal cell,lung / 16 / stromal cell,week,cross-sectional,-12.2568,True,False,True,-14.8613,-15.5183,-12.2568,True,True,True,False
+KMT2D,spleen / 16 / stromal cell,lung / 16 / stromal cell,tissue,insufficient pairs,-0.770316,False,False,True,-32.5115,-4.74562,-0.770316,True,True,True,False
+KMT2D,lung / 17 / endothelial cell of lymphatic vessel,lung / 17 / ciliated epithelial cell,cell_type,paired,-0.939975,False,True,False,-23.8163,-33.3187,-0.939975,True,True,True,False
+KMT2D,lung / 17 / endothelial cell of vascular tree,lung / 17 / ciliated epithelial cell,cell_type,paired,81.5241,True,True,True,30.259,61.0573,81.5241,True,True,True,True
+KMT2D,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / ciliated epithelial cell,cell_type,paired,10.3306,True,True,True,-3.15248,-22.0684,10.3306,False,False,True,False
+KMT2D,lung / 17 / innate lymphoid cell,lung / 17 / ciliated epithelial cell,cell_type,paired,-10.8199,True,True,False,-25.8008,-11.8841,-1.9173,True,True,True,False
+KMT2D,lung / 17 / mesothelial cell,lung / 17 / ciliated epithelial cell,cell_type,paired,-35.2145,True,True,True,-35.2145,-56.046,-31.8789,True,True,True,True
+KMT2D,lung / 17 / myeloid cell,lung / 17 / ciliated epithelial cell,cell_type,paired,39.0853,False,False,True,-7.89644,-15.9381,-1.34739,False,False,False,False
+KMT2D,lung / 17 / neuroendocrine cell,lung / 17 / ciliated epithelial cell,cell_type,paired,-3.33687,False,True,False,-3.33687,0.240197,-3.33687,True,False,True,False
+KMT2D,lung / 17 / stromal cell,lung / 17 / ciliated epithelial cell,cell_type,paired,-6.62157,True,True,True,12.7995,-21.8748,-6.62157,False,True,True,False
+KMT2D,lung / 17 / endothelial cell of vascular tree,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,82.4641,True,True,True,54.0753,94.376,82.4641,True,True,True,True
+KMT2D,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,11.2706,True,True,True,20.6639,11.2502,11.2706,True,True,True,True
+KMT2D,lung / 17 / innate lymphoid cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-9.87996,True,True,False,-1.98443,21.4345,-8.45901,True,False,True,False
+KMT2D,lung / 17 / mesothelial cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-34.2745,True,True,True,-11.3981,-22.7273,-38.4207,True,True,True,True
+KMT2D,lung / 17 / myeloid cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,40.0252,False,True,True,15.9199,-17.6768,-7.8891,True,False,False,False
+KMT2D,lung / 17 / neuroendocrine cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-9.87858,False,True,False,15.6926,-1.4985,-9.87858,False,True,True,False
+KMT2D,lung / 17 / stromal cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-5.6816,False,True,True,36.6158,11.4438,-5.6816,False,False,True,False
+KMT2D,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-71.1935,True,True,True,-33.4114,-83.1257,-71.1935,True,True,True,True
+KMT2D,lung / 17 / innate lymphoid cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-92.344,True,True,True,-56.0597,-72.9414,-110.969,True,True,True,True
+KMT2D,lung / 17 / mesothelial cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-116.739,True,True,True,-65.4734,-117.103,-140.931,True,True,True,True
+KMT2D,lung / 17 / myeloid cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-42.4388,False,True,True,-38.1554,-85.2166,-110.4,True,True,True,False
+KMT2D,lung / 17 / neuroendocrine cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-112.389,True,True,True,-35.7453,-69.0383,-112.389,True,True,True,True
+KMT2D,lung / 17 / stromal cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-88.1457,True,True,True,-17.4594,-82.9321,-88.1457,True,True,True,True
+KMT2D,lung / 17 / innate lymphoid cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-21.1506,True,True,False,-22.6483,10.1843,-14.3563,True,False,True,False
+KMT2D,lung / 17 / mesothelial cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-45.5451,True,True,True,-32.062,-33.9775,-44.318,True,True,True,True
+KMT2D,lung / 17 / myeloid cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,28.7546,False,False,True,-4.74396,5.79976,-13.7864,False,True,False,False
+KMT2D,lung / 17 / neuroendocrine cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-15.7759,False,True,False,-1.37073,21.978,-15.7759,True,False,True,False
+KMT2D,lung / 17 / stromal cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-16.9522,True,True,True,15.952,0.193594,-16.9522,False,False,True,False
+KMT2D,lung / 17 / mesothelial cell,lung / 17 / innate lymphoid cell,cell_type,paired,-24.3945,True,True,True,-9.41371,-44.1618,-29.9616,True,True,True,True
+KMT2D,lung / 17 / myeloid cell,lung / 17 / innate lymphoid cell,cell_type,paired,49.9052,True,True,True,17.9043,-24.5098,0.569905,True,False,True,False
+KMT2D,lung / 17 / neuroendocrine cell,lung / 17 / innate lymphoid cell,cell_type,paired,-1.41958,False,False,True,9.71464,-8.33154,-1.41958,False,True,True,False
+KMT2D,lung / 17 / stromal cell,lung / 17 / innate lymphoid cell,cell_type,paired,4.19836,False,True,False,38.6003,-9.9907,-4.41691,True,False,False,False
+KMT2D,lung / 17 / myeloid cell,lung / 17 / mesothelial cell,cell_type,paired,74.2997,True,True,True,27.318,27.7778,30.5316,True,True,True,True
+KMT2D,lung / 17 / neuroendocrine cell,lung / 17 / mesothelial cell,cell_type,paired,28.5421,True,True,True,28.5421,43.956,28.5421,True,True,True,True
+KMT2D,lung / 17 / stromal cell,lung / 17 / mesothelial cell,cell_type,paired,28.5929,True,True,True,48.014,34.1711,25.5447,True,True,True,True
+KMT2D,lung / 17 / neuroendocrine cell,lung / 17 / myeloid cell,cell_type,paired,-1.98948,False,True,True,4.43755,16.1783,-1.98948,False,False,True,False
+KMT2D,lung / 17 / stromal cell,lung / 17 / myeloid cell,cell_type,paired,-45.7068,True,True,True,20.696,-5.67833,-4.98681,False,True,True,False
+KMT2D,lung / 17 / stromal cell,lung / 17 / neuroendocrine cell,cell_type,paired,-2.99733,True,True,True,20.3643,-21.8566,-2.99733,False,True,True,False
+KMT2D,spleen / 16 / hematopoietic cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,41.2011,True,False,True,-9.90279,-21.7451,41.2011,False,False,True,False
+KMT2D,spleen / 16 / innate lymphoid cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,20.4908,False,False,False,20.1469,-37.1061,20.4908,True,False,True,False
+KMT2D,spleen / 16 / myeloid cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,32.4452,True,True,True,56.7834,-23.3872,NA,True,False,False,False
+KMT2D,spleen / 16 / stromal cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,4.28923,False,False,False,-5.77026,-24.4203,4.28923,False,False,True,False
+KMT2D,spleen / 16 / innate lymphoid cell,spleen / 16 / hematopoietic cell,cell_type,paired,-20.7102,False,True,True,30.0497,-15.361,-20.7102,False,True,True,False
+KMT2D,spleen / 16 / myeloid cell,spleen / 16 / hematopoietic cell,cell_type,paired,-8.75586,False,False,False,66.6861,-1.64204,NA,False,True,False,False
+KMT2D,spleen / 16 / stromal cell,spleen / 16 / hematopoietic cell,cell_type,paired,-36.9118,False,False,True,4.13253,-2.67523,-36.9118,False,True,True,False
+KMT2D,spleen / 16 / myeloid cell,spleen / 16 / innate lymphoid cell,cell_type,paired,11.9544,True,True,True,36.6364,13.7189,NA,True,True,False,False
+KMT2D,spleen / 16 / stromal cell,spleen / 16 / innate lymphoid cell,cell_type,paired,-16.2016,False,False,False,-25.9172,12.6858,-16.2016,True,False,True,False
+KMT2D,spleen / 16 / stromal cell,spleen / 16 / myeloid cell,cell_type,paired,-28.156,True,True,True,-62.5536,-1.03319,NA,True,True,False,False
+KMT2D,thymus / 16 / thymocyte,thymus / 16 / professional antigen presenting cell,cell_type,paired,14.1798,True,True,True,15.3764,6.27538,14.1798,True,True,True,True
+NSD1,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,heart / 17 / cardiac muscle cell,cell_type,paired,105.148,True,True,True,121.218,148.775,NA,True,True,False,False
+NSD1,heart / 17 / endocardial cell,heart / 17 / cardiac muscle cell,cell_type,paired,-43.7705,True,False,True,-45.4836,-22.3331,-43.7705,True,True,True,False
+NSD1,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / cardiac muscle cell,cell_type,paired,21.5022,False,True,True,37.5716,NA,NA,True,False,False,False
+NSD1,heart / 17 / endothelial cell of vascular tree,heart / 17 / cardiac muscle cell,cell_type,paired,73.3743,True,True,True,92.5214,123.269,73.3743,True,True,True,True
+NSD1,heart / 17 / epicardial adipocyte,heart / 17 / cardiac muscle cell,cell_type,paired,-47.4075,True,True,True,-31.338,1.82149,-47.4075,True,False,True,False
+NSD1,heart / 17 / myeloid cell,heart / 17 / cardiac muscle cell,cell_type,paired,76.867,True,True,True,88.8388,NA,NA,True,False,False,False
+NSD1,heart / 17 / smooth muscle cell,heart / 17 / cardiac muscle cell,cell_type,paired,-10.0257,False,True,True,-17.9289,36.1649,-10.0257,True,False,True,False
+NSD1,heart / 17 / stromal cell,heart / 17 / cardiac muscle cell,cell_type,paired,18.116,True,True,True,13.8781,48.0138,18.116,True,True,True,True
+NSD1,heart / 17 / endocardial cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-148.919,True,True,True,-166.701,-171.108,NA,True,True,False,False
+NSD1,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-83.6459,False,True,True,-83.6459,NA,NA,True,False,False,False
+NSD1,heart / 17 / endothelial cell of vascular tree,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-31.7738,True,True,True,-28.6962,-25.5064,NA,True,True,False,False
+NSD1,heart / 17 / epicardial adipocyte,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-152.556,True,True,True,-152.556,-146.953,NA,True,True,False,False
+NSD1,heart / 17 / myeloid cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-28.2811,False,True,False,-32.3787,NA,NA,True,False,False,False
+NSD1,heart / 17 / smooth muscle cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-115.174,True,True,True,-139.146,-112.61,NA,True,True,False,False
+NSD1,heart / 17 / stromal cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-87.032,True,True,True,-107.339,-100.761,NA,True,True,False,False
+NSD1,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / endocardial cell,cell_type,paired,65.2727,False,True,True,83.0553,NA,NA,True,False,False,False
+NSD1,heart / 17 / endothelial cell of vascular tree,heart / 17 / endocardial cell,cell_type,paired,117.145,True,True,True,138.005,145.602,117.145,True,True,True,True
+NSD1,heart / 17 / epicardial adipocyte,heart / 17 / endocardial cell,cell_type,paired,-3.63698,True,True,True,14.1456,24.1546,-3.63698,False,False,True,False
+NSD1,heart / 17 / myeloid cell,heart / 17 / endocardial cell,cell_type,paired,120.637,True,True,True,134.322,NA,NA,True,False,False,False
+NSD1,heart / 17 / smooth muscle cell,heart / 17 / endocardial cell,cell_type,paired,33.7448,True,False,True,27.5548,58.498,33.7448,True,True,True,False
+NSD1,heart / 17 / stromal cell,heart / 17 / endocardial cell,cell_type,paired,61.8866,True,True,True,59.3617,70.3468,61.8866,True,True,True,True
+NSD1,heart / 17 / endothelial cell of vascular tree,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,51.8721,False,True,True,54.9497,NA,NA,True,False,False,False
+NSD1,heart / 17 / epicardial adipocyte,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-68.9097,False,True,True,-68.9097,NA,NA,True,False,False,False
+NSD1,heart / 17 / myeloid cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,55.3648,True,True,True,51.2672,NA,NA,True,False,False,False
+NSD1,heart / 17 / smooth muscle cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-31.5279,False,True,True,-55.5005,NA,NA,True,False,False,False
+NSD1,heart / 17 / stromal cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-3.38613,False,True,True,-23.6936,NA,NA,True,False,False,False
+NSD1,lung / 17 / endothelial cell of lymphatic vessel,heart / 17 / endothelial cell of lymphatic vessel,tissue,insufficient pairs,33.551,False,True,True,38.4552,NA,NA,True,False,False,False
+NSD1,heart / 17 / epicardial adipocyte,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-120.782,True,True,True,-123.859,-121.447,-120.782,True,True,True,True
+NSD1,heart / 17 / myeloid cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,3.4927,False,True,True,-3.68255,NA,NA,False,False,False,False
+NSD1,heart / 17 / smooth muscle cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-83.4,True,True,True,-110.45,-87.1036,-83.4,True,True,True,True
+NSD1,heart / 17 / stromal cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-55.2582,True,True,True,-78.6433,-75.2548,-55.2582,True,True,True,True
+NSD1,lung / 17 / endothelial cell of vascular tree,heart / 17 / endothelial cell of vascular tree,tissue,insufficient pairs,-23.0767,False,False,True,-31.8712,-8.34176,-23.0767,True,True,True,False
+NSD1,heart / 17 / myeloid cell,heart / 17 / epicardial adipocyte,cell_type,paired,124.274,True,True,True,120.177,NA,NA,True,False,False,False
+NSD1,heart / 17 / smooth muscle cell,heart / 17 / epicardial adipocyte,cell_type,paired,37.3818,True,True,True,13.4091,34.3434,37.3818,True,True,True,True
+NSD1,heart / 17 / stromal cell,heart / 17 / epicardial adipocyte,cell_type,paired,65.5235,True,True,True,45.2161,46.1923,65.5235,True,True,True,True
+NSD1,heart / 17 / smooth muscle cell,heart / 17 / myeloid cell,cell_type,paired,-86.8927,True,True,True,-106.768,NA,NA,True,False,False,False
+NSD1,heart / 17 / stromal cell,heart / 17 / myeloid cell,cell_type,paired,-58.7509,True,True,True,-74.9607,NA,NA,True,False,False,False
+NSD1,lung / 17 / myeloid cell,heart / 17 / myeloid cell,tissue,insufficient pairs,89.5264,True,True,True,127.191,NA,NA,True,False,False,False
+NSD1,heart / 17 / stromal cell,heart / 17 / smooth muscle cell,cell_type,paired,28.1418,True,True,True,31.807,11.8488,28.1418,True,True,True,True
+NSD1,lung / 17 / stromal cell,heart / 17 / stromal cell,tissue,insufficient pairs,86.4716,True,True,True,63.0371,107.372,86.4716,True,True,True,True
+NSD1,lung / 16 / endothelial cell of lymphatic vessel,lung / 16 / ciliated epithelial cell,cell_type,paired,75.6381,True,False,True,112.705,208.092,75.6381,True,True,True,False
+NSD1,lung / 16 / endothelial cell of vascular tree,lung / 16 / ciliated epithelial cell,cell_type,paired,137.012,True,True,True,136.222,223.464,137.012,True,True,True,True
+NSD1,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / ciliated epithelial cell,cell_type,paired,100.166,True,True,True,90.8957,151.351,100.166,True,True,True,True
+NSD1,lung / 16 / mesothelial cell,lung / 16 / ciliated epithelial cell,cell_type,paired,83.6984,True,True,True,83.6984,310.345,NA,True,True,False,False
+NSD1,lung / 16 / myeloid cell,lung / 16 / ciliated epithelial cell,cell_type,paired,273.833,True,True,True,163.47,377.778,273.833,True,True,True,True
+NSD1,lung / 16 / stromal cell,lung / 16 / ciliated epithelial cell,cell_type,paired,133.583,True,True,True,210.032,223.602,133.583,True,True,True,True
+NSD1,lung / 17 / ciliated epithelial cell,lung / 16 / ciliated epithelial cell,week,cross-sectional,47.0547,True,True,True,36.4749,136.269,47.0547,True,True,True,True
+NSD1,lung / 16 / endothelial cell of vascular tree,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,61.3739,True,True,True,23.5169,15.3712,61.3739,True,True,True,True
+NSD1,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,24.528,False,True,True,-21.8098,-56.7411,24.528,False,False,True,False
+NSD1,lung / 16 / mesothelial cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,8.06038,False,True,True,-29.007,102.252,NA,False,True,False,False
+NSD1,lung / 16 / myeloid cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,198.195,True,True,True,50.7644,169.685,198.195,True,True,True,True
+NSD1,lung / 16 / stromal cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,57.9448,True,True,True,97.3265,15.51,57.9448,True,True,True,True
+NSD1,lung / 17 / endothelial cell of lymphatic vessel,lung / 16 / endothelial cell of lymphatic vessel,week,cross-sectional,51.2294,True,True,True,19.0661,-11.1228,51.2294,True,False,True,False
+NSD1,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-36.8459,True,False,True,-45.3267,-72.1123,-36.8459,True,True,True,False
+NSD1,lung / 16 / mesothelial cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-53.3135,True,True,True,-52.5239,86.8811,NA,True,False,False,False
+NSD1,lung / 16 / myeloid cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,136.821,True,True,True,27.2476,154.314,136.821,True,True,True,True
+NSD1,lung / 16 / stromal cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-3.42908,False,False,False,73.8096,0.138797,-3.42908,False,False,True,False
+NSD1,lung / 17 / endothelial cell of vascular tree,lung / 16 / endothelial cell of vascular tree,week,cross-sectional,-14.9001,False,True,True,-19.8274,0.752693,-14.9001,True,False,True,False
+NSD1,spleen / 16 / endothelial cell of vascular tree,lung / 16 / endothelial cell of vascular tree,tissue,insufficient pairs,58.2416,False,True,True,-14.8274,-8.40992,58.2416,False,False,True,False
+NSD1,lung / 16 / mesothelial cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,-16.4676,False,True,True,-7.19725,158.993,NA,True,False,False,False
+NSD1,lung / 16 / myeloid cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,173.666,True,True,True,72.5742,226.426,173.666,True,True,True,True
+NSD1,lung / 16 / stromal cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,33.4168,True,False,True,119.136,72.2511,33.4168,True,True,True,False
+NSD1,lung / 17 / epithelial cell of lower respiratory tract,lung / 16 / epithelial cell of lower respiratory tract,week,cross-sectional,7.93159,False,True,False,11.6309,59.1685,7.93159,True,True,True,False
+NSD1,lung / 16 / myeloid cell,lung / 16 / mesothelial cell,cell_type,paired,190.134,True,True,True,79.7715,67.433,NA,True,True,False,False
+NSD1,lung / 16 / stromal cell,lung / 16 / mesothelial cell,cell_type,paired,49.8844,True,True,True,126.334,-86.7423,NA,True,False,False,False
+NSD1,lung / 17 / mesothelial cell,lung / 16 / mesothelial cell,week,cross-sectional,10.3082,False,True,True,9.93805,-124.51,NA,True,False,False,False
+NSD1,lung / 16 / stromal cell,lung / 16 / myeloid cell,cell_type,paired,-140.25,True,True,True,46.562,-154.175,-140.25,False,True,True,False
+NSD1,lung / 17 / myeloid cell,lung / 16 / myeloid cell,week,cross-sectional,-35.625,False,True,True,108.305,-102.778,-40.6295,False,True,True,False
+NSD1,spleen / 16 / myeloid cell,lung / 16 / myeloid cell,tissue,insufficient pairs,10.4587,False,False,True,120.821,-2.77778,NA,True,False,False,False
+NSD1,lung / 17 / stromal cell,lung / 16 / stromal cell,week,cross-sectional,42.819,True,True,True,-77.3721,41.0728,42.819,False,True,True,False
+NSD1,spleen / 16 / stromal cell,lung / 16 / stromal cell,tissue,insufficient pairs,116.897,True,True,True,40.4478,68.5323,116.897,True,True,True,True
+NSD1,lung / 17 / endothelial cell of lymphatic vessel,lung / 17 / ciliated epithelial cell,cell_type,paired,79.8127,True,True,True,95.2967,60.7007,79.8127,True,True,True,True
+NSD1,lung / 17 / endothelial cell of vascular tree,lung / 17 / ciliated epithelial cell,cell_type,paired,75.0571,True,True,True,79.9201,87.9474,75.0571,True,True,True,True
+NSD1,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / ciliated epithelial cell,cell_type,paired,61.043,True,True,True,66.0517,74.2508,61.043,True,True,True,True
+NSD1,lung / 17 / innate lymphoid cell,lung / 17 / ciliated epithelial cell,cell_type,paired,149.091,True,True,True,156.886,112.45,154.896,True,True,True,True
+NSD1,lung / 17 / mesothelial cell,lung / 17 / ciliated epithelial cell,cell_type,paired,46.952,True,True,True,57.1616,49.5658,51.8028,True,True,True,True
+NSD1,lung / 17 / myeloid cell,lung / 17 / ciliated epithelial cell,cell_type,paired,191.153,True,True,True,235.3,171.774,193.066,True,True,True,True
+NSD1,lung / 17 / neuroendocrine cell,lung / 17 / ciliated epithelial cell,cell_type,paired,72.2787,True,True,True,79.6041,208.463,72.2787,True,True,True,True
+NSD1,lung / 17 / stromal cell,lung / 17 / ciliated epithelial cell,cell_type,paired,129.347,True,True,True,96.185,128.406,129.347,True,True,True,True
+NSD1,lung / 17 / endothelial cell of vascular tree,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-4.75561,False,False,True,-15.3766,27.2467,-4.75561,True,False,True,False
+NSD1,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-18.7698,False,False,True,-29.245,13.5501,-18.7698,True,False,True,False
+NSD1,lung / 17 / innate lymphoid cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,69.2779,True,True,True,61.5895,51.7496,90.3081,True,True,True,True
+NSD1,lung / 17 / mesothelial cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-32.8608,True,False,True,-38.1351,-11.1349,-12.7847,True,True,True,False
+NSD1,lung / 17 / myeloid cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,111.34,True,True,True,140.003,153.788,128.478,True,True,True,True
+NSD1,lung / 17 / neuroendocrine cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,7.69122,False,True,True,30.6992,190.476,7.69122,True,True,True,False
+NSD1,lung / 17 / stromal cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,49.5344,True,True,True,0.888319,67.7056,49.5344,True,True,True,True
+NSD1,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-14.0142,False,False,True,-13.8683,-13.6966,-14.0142,True,True,True,False
+NSD1,lung / 17 / innate lymphoid cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,74.0335,True,True,True,76.9661,24.5029,110.061,True,True,True,True
+NSD1,lung / 17 / mesothelial cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-28.1052,False,True,True,-22.7584,-38.3816,6.96794,True,True,False,False
+NSD1,lung / 17 / myeloid cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,116.096,True,True,True,155.38,65.6977,148.231,True,True,True,True
+NSD1,lung / 17 / neuroendocrine cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,27.4438,False,False,True,-4.17526,102.386,27.4438,False,True,True,False
+NSD1,lung / 17 / stromal cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,54.2901,False,True,True,16.265,40.4589,54.2901,True,True,True,False
+NSD1,lung / 17 / innate lymphoid cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,88.0477,True,False,True,90.8344,38.1995,95.3224,True,True,True,False
+NSD1,lung / 17 / mesothelial cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-14.091,True,True,False,-8.89012,-24.685,-7.7704,True,True,True,False
+NSD1,lung / 17 / myeloid cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,130.11,True,True,True,169.248,11.2637,133.492,True,True,True,True
+NSD1,lung / 17 / neuroendocrine cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,12.7055,True,False,True,21.8963,47.952,12.7055,True,True,True,False
+NSD1,lung / 17 / stromal cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,68.3042,True,False,True,30.1333,54.1554,68.3042,True,True,True,False
+NSD1,lung / 17 / mesothelial cell,lung / 17 / innate lymphoid cell,cell_type,paired,-102.139,True,True,True,-99.7245,-62.8845,-103.093,True,True,True,True
+NSD1,lung / 17 / myeloid cell,lung / 17 / innate lymphoid cell,cell_type,paired,42.0622,True,True,True,78.4137,65.8497,38.1699,True,True,True,True
+NSD1,lung / 17 / neuroendocrine cell,lung / 17 / innate lymphoid cell,cell_type,paired,-82.6169,False,True,True,-79.2725,102.538,-82.6169,True,False,True,False
+NSD1,lung / 17 / stromal cell,lung / 17 / innate lymphoid cell,cell_type,paired,-19.7435,False,False,True,-60.7011,15.956,7.84075,True,False,False,False
+NSD1,lung / 17 / myeloid cell,lung / 17 / mesothelial cell,cell_type,paired,144.201,True,True,True,178.138,94.8198,141.263,True,True,True,True
+NSD1,lung / 17 / neuroendocrine cell,lung / 17 / mesothelial cell,cell_type,paired,20.4759,True,False,True,20.4759,131.508,20.4759,True,True,True,False
+NSD1,lung / 17 / stromal cell,lung / 17 / mesothelial cell,cell_type,paired,82.3952,True,True,True,39.0234,78.8405,110.934,True,True,True,True
+NSD1,lung / 17 / neuroendocrine cell,lung / 17 / myeloid cell,cell_type,paired,-120.787,False,True,True,-120.787,36.6883,-120.787,True,False,True,False
+NSD1,lung / 17 / stromal cell,lung / 17 / myeloid cell,cell_type,paired,-61.8057,True,True,True,-139.115,23.1366,-30.3291,True,False,True,False
+NSD1,lung / 17 / stromal cell,lung / 17 / neuroendocrine cell,cell_type,paired,90.4577,False,True,True,32.0595,-13.5517,90.4577,True,False,True,False
+NSD1,spleen / 16 / hematopoietic cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,-70.9821,False,True,True,1.07672,-5.75144,-70.9821,False,True,True,False
+NSD1,spleen / 16 / innate lymphoid cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,5.30371,False,False,True,222.714,75.2688,5.30371,True,True,True,False
+NSD1,spleen / 16 / myeloid cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,89.0377,True,False,True,162.896,159.946,NA,True,True,False,False
+NSD1,spleen / 16 / stromal cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,55.2262,False,False,True,129.085,77.0811,55.2262,True,True,True,False
+NSD1,spleen / 16 / innate lymphoid cell,spleen / 16 / hematopoietic cell,cell_type,paired,76.2859,False,True,True,221.637,81.0203,76.2859,True,True,True,False
+NSD1,spleen / 16 / myeloid cell,spleen / 16 / hematopoietic cell,cell_type,paired,160.02,True,True,True,161.82,165.698,NA,True,True,False,False
+NSD1,spleen / 16 / stromal cell,spleen / 16 / hematopoietic cell,cell_type,paired,126.208,True,True,True,128.008,82.8325,126.208,True,True,True,True
+NSD1,spleen / 16 / myeloid cell,spleen / 16 / innate lymphoid cell,cell_type,paired,83.734,False,True,True,-59.8178,84.6774,NA,False,True,False,False
+NSD1,spleen / 16 / stromal cell,spleen / 16 / innate lymphoid cell,cell_type,paired,49.9225,False,True,False,-93.6293,1.81225,49.9225,False,True,True,False
+NSD1,spleen / 16 / stromal cell,spleen / 16 / myeloid cell,cell_type,paired,-33.8115,True,True,True,-33.8115,-82.8652,NA,True,True,False,False
+NSD1,thymus / 16 / thymocyte,thymus / 16 / professional antigen presenting cell,cell_type,paired,124.734,True,True,True,-35.8015,162.791,124.734,False,True,True,False
+SETD5,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,heart / 17 / cardiac muscle cell,cell_type,paired,112.374,True,True,True,107.855,102.509,NA,True,True,False,False
+SETD5,heart / 17 / endocardial cell,heart / 17 / cardiac muscle cell,cell_type,paired,-22.006,True,False,True,-75.4646,-21.4773,-22.006,True,True,True,False
+SETD5,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / cardiac muscle cell,cell_type,paired,53.9862,False,False,True,49.4668,NA,NA,True,False,False,False
+SETD5,heart / 17 / endothelial cell of vascular tree,heart / 17 / cardiac muscle cell,cell_type,paired,172.447,True,True,True,168.564,286.305,172.447,True,True,True,True
+SETD5,heart / 17 / epicardial adipocyte,heart / 17 / cardiac muscle cell,cell_type,paired,108.422,False,True,True,85.0713,111.111,108.422,True,True,True,False
+SETD5,heart / 17 / myeloid cell,heart / 17 / cardiac muscle cell,cell_type,paired,4.05947,True,False,True,-0.45992,NA,NA,False,False,False,False
+SETD5,heart / 17 / smooth muscle cell,heart / 17 / cardiac muscle cell,cell_type,paired,113.847,True,True,True,145.929,86.8687,113.847,True,True,True,True
+SETD5,heart / 17 / stromal cell,heart / 17 / cardiac muscle cell,cell_type,paired,43.0458,True,True,True,86.2311,69.1635,43.0458,True,True,True,True
+SETD5,heart / 17 / endocardial cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-134.38,True,True,True,-183.319,-123.986,NA,True,True,False,False
+SETD5,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-58.3878,False,True,True,-58.3878,NA,NA,True,False,False,False
+SETD5,heart / 17 / endothelial cell of vascular tree,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,60.0728,False,False,True,60.7097,183.796,NA,True,True,False,False
+SETD5,heart / 17 / epicardial adipocyte,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-3.95165,False,True,True,-22.7833,8.60215,NA,True,False,False,False
+SETD5,heart / 17 / myeloid cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-108.315,True,True,True,-108.315,NA,NA,True,False,False,False
+SETD5,heart / 17 / smooth muscle cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,1.47307,False,False,True,38.074,-15.6403,NA,True,False,False,False
+SETD5,heart / 17 / stromal cell,heart / 17 / dermis microvascular lymphatic vessel endothelial cell,cell_type,paired,-69.3281,False,True,True,-21.6235,-33.3454,NA,True,True,False,False
+SETD5,heart / 17 / endothelial cell of lymphatic vessel,heart / 17 / endocardial cell,cell_type,paired,75.9922,False,False,True,124.931,NA,NA,True,False,False,False
+SETD5,heart / 17 / endothelial cell of vascular tree,heart / 17 / endocardial cell,cell_type,paired,194.453,True,True,True,244.029,307.782,194.453,True,True,True,True
+SETD5,heart / 17 / epicardial adipocyte,heart / 17 / endocardial cell,cell_type,paired,130.428,True,True,True,160.536,132.588,130.428,True,True,True,True
+SETD5,heart / 17 / myeloid cell,heart / 17 / endocardial cell,cell_type,paired,26.0654,True,False,True,75.0047,NA,NA,True,False,False,False
+SETD5,heart / 17 / smooth muscle cell,heart / 17 / endocardial cell,cell_type,paired,135.853,True,False,True,221.393,108.346,135.853,True,True,True,False
+SETD5,heart / 17 / stromal cell,heart / 17 / endocardial cell,cell_type,paired,65.0518,True,False,True,161.696,90.6409,65.0518,True,True,True,False
+SETD5,heart / 17 / endothelial cell of vascular tree,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,118.461,True,True,True,119.098,NA,NA,True,False,False,False
+SETD5,heart / 17 / epicardial adipocyte,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,54.4361,False,True,True,35.6044,NA,NA,True,False,False,False
+SETD5,heart / 17 / myeloid cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-49.9267,False,False,False,-49.9267,NA,NA,True,False,False,False
+SETD5,heart / 17 / smooth muscle cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,59.8608,False,True,True,96.4618,NA,NA,True,False,False,False
+SETD5,heart / 17 / stromal cell,heart / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-10.9404,False,False,False,36.7643,NA,NA,False,False,False,False
+SETD5,lung / 17 / endothelial cell of lymphatic vessel,heart / 17 / endothelial cell of lymphatic vessel,tissue,insufficient pairs,39.867,False,True,True,39.3861,NA,NA,True,False,False,False
+SETD5,heart / 17 / epicardial adipocyte,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-64.0244,True,False,True,-83.4931,-175.194,-64.0244,True,True,True,False
+SETD5,heart / 17 / myeloid cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-168.387,True,True,True,-169.024,NA,NA,True,False,False,False
+SETD5,heart / 17 / smooth muscle cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-58.5997,False,True,True,-22.6358,-199.436,-58.5997,True,True,True,False
+SETD5,heart / 17 / stromal cell,heart / 17 / endothelial cell of vascular tree,cell_type,paired,-129.401,True,True,True,-82.3332,-217.141,-129.401,True,True,True,True
+SETD5,lung / 17 / endothelial cell of vascular tree,heart / 17 / endothelial cell of vascular tree,tissue,insufficient pairs,-78.2232,True,True,True,-18.8398,-84.6371,-78.2232,True,True,True,True
+SETD5,heart / 17 / myeloid cell,heart / 17 / epicardial adipocyte,cell_type,paired,-104.363,False,True,True,-85.5312,NA,NA,True,False,False,False
+SETD5,heart / 17 / smooth muscle cell,heart / 17 / epicardial adipocyte,cell_type,paired,5.42473,True,False,True,60.8573,-24.2424,5.42473,True,False,True,False
+SETD5,heart / 17 / stromal cell,heart / 17 / epicardial adipocyte,cell_type,paired,-65.3765,False,True,True,1.15987,-41.9476,-65.3765,False,True,True,False
+SETD5,heart / 17 / smooth muscle cell,heart / 17 / myeloid cell,cell_type,paired,109.788,True,True,True,146.389,NA,NA,True,False,False,False
+SETD5,heart / 17 / stromal cell,heart / 17 / myeloid cell,cell_type,paired,38.9864,True,True,False,86.691,NA,NA,True,False,False,False
+SETD5,lung / 17 / myeloid cell,heart / 17 / myeloid cell,tissue,insufficient pairs,93.1574,True,False,False,94.0564,NA,NA,True,False,False,False
+SETD5,heart / 17 / stromal cell,heart / 17 / smooth muscle cell,cell_type,paired,-70.8012,True,False,True,-59.6975,-17.7051,-70.8012,True,True,True,False
+SETD5,lung / 17 / stromal cell,heart / 17 / stromal cell,tissue,insufficient pairs,152.549,True,True,True,76.577,159.139,152.549,True,True,True,True
+SETD5,lung / 16 / endothelial cell of lymphatic vessel,lung / 16 / ciliated epithelial cell,cell_type,paired,-63.1347,True,True,True,-36.8666,-36.8664,-63.1347,True,True,True,True
+SETD5,lung / 16 / endothelial cell of vascular tree,lung / 16 / ciliated epithelial cell,cell_type,paired,-13.6372,True,True,True,7.73763,-112.796,-13.6372,False,True,True,False
+SETD5,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / ciliated epithelial cell,cell_type,paired,90.7739,False,True,True,136.936,-125.633,90.7739,True,False,True,False
+SETD5,lung / 16 / mesothelial cell,lung / 16 / ciliated epithelial cell,cell_type,paired,-17.8037,True,True,True,-17.8037,-138.528,NA,True,True,False,False
+SETD5,lung / 16 / myeloid cell,lung / 16 / ciliated epithelial cell,cell_type,paired,-2.2921,True,True,True,67.6768,-149.068,-2.2921,False,True,True,False
+SETD5,lung / 16 / stromal cell,lung / 16 / ciliated epithelial cell,cell_type,paired,139.032,True,False,True,117.429,16.5631,139.032,True,True,True,False
+SETD5,lung / 17 / ciliated epithelial cell,lung / 16 / ciliated epithelial cell,week,cross-sectional,5.99113,False,False,False,-15.9699,-96.0521,5.99113,False,False,True,False
+SETD5,lung / 16 / endothelial cell of vascular tree,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,49.4975,False,True,True,44.6043,-75.9296,49.4975,True,False,True,False
+SETD5,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,153.909,True,True,True,173.803,-88.7669,153.909,True,False,True,False
+SETD5,lung / 16 / mesothelial cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,45.3309,False,True,False,19.0629,-101.662,NA,True,False,False,False
+SETD5,lung / 16 / myeloid cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,60.8426,False,True,True,104.543,-112.202,60.8426,True,False,True,False
+SETD5,lung / 16 / stromal cell,lung / 16 / endothelial cell of lymphatic vessel,cell_type,paired,202.167,True,True,True,154.295,53.4295,202.167,True,True,True,True
+SETD5,lung / 17 / endothelial cell of lymphatic vessel,lung / 16 / endothelial cell of lymphatic vessel,week,cross-sectional,64.7134,True,True,True,37.9644,-57.7472,64.7134,True,False,True,False
+SETD5,lung / 16 / epithelial cell of lower respiratory tract,lung / 16 / endothelial cell of vascular tree,cell_type,paired,104.411,False,True,True,129.199,-12.8373,104.411,True,False,True,False
+SETD5,lung / 16 / mesothelial cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,-4.16656,True,False,True,-25.5414,-25.7322,NA,True,True,False,False
+SETD5,lung / 16 / myeloid cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,11.3451,False,True,True,59.9392,-36.2724,11.3451,True,False,True,False
+SETD5,lung / 16 / stromal cell,lung / 16 / endothelial cell of vascular tree,cell_type,paired,152.669,True,True,True,109.691,129.359,152.669,True,True,True,True
+SETD5,lung / 17 / endothelial cell of vascular tree,lung / 16 / endothelial cell of vascular tree,week,cross-sectional,15.5862,False,True,True,54.2318,89.067,15.5862,True,True,True,False
+SETD5,spleen / 16 / endothelial cell of vascular tree,lung / 16 / endothelial cell of vascular tree,tissue,insufficient pairs,32.5576,False,True,True,62.3419,55.543,32.5576,True,True,True,False
+SETD5,lung / 16 / mesothelial cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,-108.578,True,True,True,-154.74,-12.8949,NA,True,True,False,False
+SETD5,lung / 16 / myeloid cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,-93.066,False,True,True,-69.2596,-23.4351,-93.066,True,True,True,False
+SETD5,lung / 16 / stromal cell,lung / 16 / epithelial cell of lower respiratory tract,cell_type,paired,48.258,True,False,True,-19.5078,142.196,48.258,False,True,True,False
+SETD5,lung / 17 / epithelial cell of lower respiratory tract,lung / 16 / epithelial cell of lower respiratory tract,week,cross-sectional,1.89307,False,False,True,-74.0745,70.9408,1.89307,False,True,True,False
+SETD5,lung / 16 / myeloid cell,lung / 16 / mesothelial cell,cell_type,paired,15.5116,True,True,True,85.4806,-10.5402,NA,True,False,False,False
+SETD5,lung / 16 / stromal cell,lung / 16 / mesothelial cell,cell_type,paired,156.836,True,True,True,135.232,155.091,NA,True,True,False,False
+SETD5,lung / 17 / mesothelial cell,lung / 16 / mesothelial cell,week,cross-sectional,-30.1,False,False,False,-30.5667,10.9312,NA,True,False,False,False
+SETD5,lung / 16 / stromal cell,lung / 16 / myeloid cell,cell_type,paired,141.324,True,True,True,49.7518,165.631,141.324,True,True,True,True
+SETD5,lung / 17 / myeloid cell,lung / 16 / myeloid cell,week,cross-sectional,7.23447,False,False,False,-61.8355,-4.61133,29.8148,False,False,True,False
+SETD5,spleen / 16 / myeloid cell,lung / 16 / myeloid cell,tissue,insufficient pairs,-16.0273,False,True,False,-68.0708,89.955,NA,True,False,False,False
+SETD5,lung / 17 / stromal cell,lung / 16 / stromal cell,week,cross-sectional,-35.7113,False,True,True,-42.3756,-13.6577,-35.7113,True,True,True,False
+SETD5,spleen / 16 / stromal cell,lung / 16 / stromal cell,tissue,insufficient pairs,70.6994,True,True,True,46.767,149.493,70.6994,True,True,True,True
+SETD5,lung / 17 / endothelial cell of lymphatic vessel,lung / 17 / ciliated epithelial cell,cell_type,paired,-4.41241,False,True,False,17.0677,1.43851,-4.41241,False,False,True,False
+SETD5,lung / 17 / endothelial cell of vascular tree,lung / 17 / ciliated epithelial cell,cell_type,paired,-4.04209,False,True,False,77.9393,72.3231,-4.04209,False,False,True,False
+SETD5,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / ciliated epithelial cell,cell_type,paired,86.6759,True,True,True,78.8318,41.3597,86.6759,True,True,True,True
+SETD5,lung / 17 / innate lymphoid cell,lung / 17 / ciliated epithelial cell,cell_type,paired,83.8498,True,False,True,109.198,6.21436,58.7675,True,True,True,False
+SETD5,lung / 17 / mesothelial cell,lung / 17 / ciliated epithelial cell,cell_type,paired,-53.8948,True,True,True,-32.4005,-31.5449,-67.6457,True,True,True,True
+SETD5,lung / 17 / myeloid cell,lung / 17 / ciliated epithelial cell,cell_type,paired,-1.04876,False,True,True,21.8112,-69.0236,19.8298,False,True,False,False
+SETD5,lung / 17 / neuroendocrine cell,lung / 17 / ciliated epithelial cell,cell_type,paired,18.2004,True,False,True,62.1225,70.1159,18.2004,True,True,True,False
+SETD5,lung / 17 / stromal cell,lung / 17 / ciliated epithelial cell,cell_type,paired,97.3295,True,False,True,91.023,98.9575,97.3295,True,True,True,False
+SETD5,lung / 17 / endothelial cell of vascular tree,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,0.370322,False,True,True,60.8716,70.8846,0.370322,True,True,True,False
+SETD5,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,91.0883,True,True,True,61.7641,39.9211,91.0883,True,True,True,True
+SETD5,lung / 17 / innate lymphoid cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,88.2623,True,True,True,92.1304,4.77585,75.9697,True,True,True,True
+SETD5,lung / 17 / mesothelial cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,-49.4824,True,False,True,-49.4682,-32.9834,-50.4435,True,True,True,False
+SETD5,lung / 17 / myeloid cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,3.36365,False,False,False,4.74355,-39.3939,37.032,True,False,True,False
+SETD5,lung / 17 / neuroendocrine cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,35.4026,True,True,True,60.1639,99.7455,35.4026,True,True,True,True
+SETD5,lung / 17 / stromal cell,lung / 17 / endothelial cell of lymphatic vessel,cell_type,paired,101.742,True,True,True,73.9553,97.519,101.742,True,True,True,True
+SETD5,lung / 17 / epithelial cell of lower respiratory tract,lung / 17 / endothelial cell of vascular tree,cell_type,paired,90.7179,True,True,True,0.892499,-30.9634,90.7179,True,False,True,False
+SETD5,lung / 17 / innate lymphoid cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,87.8919,True,True,True,31.2588,-66.1088,101.823,True,False,True,False
+SETD5,lung / 17 / mesothelial cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,-49.8528,True,False,True,-110.34,-103.868,-24.5899,True,True,True,False
+SETD5,lung / 17 / myeloid cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,2.99333,False,False,False,-56.1281,-75.0529,62.8856,False,False,True,False
+SETD5,lung / 17 / neuroendocrine cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,61.2562,False,True,True,-14.2968,64.0866,61.2562,False,True,True,False
+SETD5,lung / 17 / stromal cell,lung / 17 / endothelial cell of vascular tree,cell_type,paired,101.372,True,True,True,13.0836,26.6344,101.372,True,True,True,True
+SETD5,lung / 17 / innate lymphoid cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-2.82602,False,True,True,30.3663,-35.1453,-47.4593,False,True,True,False
+SETD5,lung / 17 / mesothelial cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-140.571,True,True,True,-111.232,-72.9046,-173.872,True,True,True,True
+SETD5,lung / 17 / myeloid cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-87.7246,True,True,True,-57.0206,-117.555,-86.397,True,True,True,True
+SETD5,lung / 17 / neuroendocrine cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,-88.0263,False,True,True,-26.8432,21.5846,-88.0263,True,False,True,False
+SETD5,lung / 17 / stromal cell,lung / 17 / epithelial cell of lower respiratory tract,cell_type,paired,10.6536,False,False,True,12.1911,57.5978,10.6536,True,True,True,False
+SETD5,lung / 17 / mesothelial cell,lung / 17 / innate lymphoid cell,cell_type,paired,-137.745,True,True,True,-141.599,-37.7592,-126.413,True,True,True,True
+SETD5,lung / 17 / myeloid cell,lung / 17 / innate lymphoid cell,cell_type,paired,-84.8986,True,True,True,-87.3869,11.0565,-38.9377,True,False,True,False
+SETD5,lung / 17 / neuroendocrine cell,lung / 17 / innate lymphoid cell,cell_type,paired,-40.5671,False,False,False,-40.5671,150.196,-40.5671,True,False,True,False
+SETD5,lung / 17 / stromal cell,lung / 17 / innate lymphoid cell,cell_type,paired,13.4797,False,True,True,-18.1751,92.7432,-12.8671,False,True,False,False
+SETD5,lung / 17 / myeloid cell,lung / 17 / mesothelial cell,cell_type,paired,52.8461,True,False,True,54.2118,47.0925,87.4755,True,True,True,False
+SETD5,lung / 17 / neuroendocrine cell,lung / 17 / mesothelial cell,cell_type,paired,85.8461,True,True,True,86.7796,186.232,85.8461,True,True,True,True
+SETD5,lung / 17 / stromal cell,lung / 17 / mesothelial cell,cell_type,paired,151.224,True,True,True,123.423,130.502,113.546,True,True,True,True
+SETD5,lung / 17 / neuroendocrine cell,lung / 17 / myeloid cell,cell_type,paired,-1.62936,False,False,False,-3.42725,139.139,-1.62936,True,False,True,False
+SETD5,lung / 17 / stromal cell,lung / 17 / myeloid cell,cell_type,paired,98.3783,True,True,True,69.2117,120.553,26.0706,True,True,True,True
+SETD5,lung / 17 / stromal cell,lung / 17 / neuroendocrine cell,cell_type,paired,27.6999,False,True,True,47.2347,-18.5861,27.6999,True,False,True,False
+SETD5,spleen / 16 / hematopoietic cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,10.6155,False,False,False,-83.89,9.63391,10.6155,False,True,True,False
+SETD5,spleen / 16 / innate lymphoid cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,13.7463,False,False,True,-43.3907,-33.3768,13.7463,False,False,True,False
+SETD5,spleen / 16 / myeloid cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,-37.2398,False,True,True,-70.4734,-1.86034,NA,True,True,False,False
+SETD5,spleen / 16 / stromal cell,spleen / 16 / endothelial cell of vascular tree,cell_type,paired,190.811,True,True,True,94.1162,223.309,190.811,True,True,True,True
+SETD5,spleen / 16 / innate lymphoid cell,spleen / 16 / hematopoietic cell,cell_type,paired,3.13084,False,True,True,40.4992,-43.0108,3.13084,True,False,True,False
+SETD5,spleen / 16 / myeloid cell,spleen / 16 / hematopoietic cell,cell_type,paired,-47.8553,False,False,False,13.4166,-11.4943,NA,False,True,False,False
+SETD5,spleen / 16 / stromal cell,spleen / 16 / hematopoietic cell,cell_type,paired,180.195,True,True,True,178.006,213.675,180.195,True,True,True,True
+SETD5,spleen / 16 / myeloid cell,spleen / 16 / innate lymphoid cell,cell_type,paired,-50.9862,True,True,True,-27.0827,31.5165,NA,True,False,False,False
+SETD5,spleen / 16 / stromal cell,spleen / 16 / innate lymphoid cell,cell_type,paired,177.065,True,True,True,137.507,256.686,177.065,True,True,True,True
+SETD5,spleen / 16 / stromal cell,spleen / 16 / myeloid cell,cell_type,paired,228.051,True,True,True,164.59,225.169,NA,True,True,False,False
+SETD5,thymus / 16 / thymocyte,thymus / 16 / professional antigen presenting cell,cell_type,paired,77.5032,True,True,True,35.5816,35.043,77.5032,True,True,True,True

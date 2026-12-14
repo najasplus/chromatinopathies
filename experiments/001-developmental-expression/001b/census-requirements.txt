@@ -1,0 +1,6 @@
+cellxgene-census==1.18.0
+tiledbsoma==2.3.0
+pandas==2.3.3
+h5py==3.14.0
+numpy==2.5.5
+pyarrow==26.0.1

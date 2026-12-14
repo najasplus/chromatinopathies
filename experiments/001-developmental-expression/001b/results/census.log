@@ -1,0 +1,41 @@
+opened
+   soma_joinid                                                                                                                                                                                                                                                                                                     citation                         collection_id                              collection_name           collection_doi       collection_doi_label                            dataset_id                    dataset_version_id                          dataset_title                          dataset_h5ad_path  dataset_total_cell_count
+0         1826  Publication: https://doi.org/10.1126/science.aba7721 Dataset Version: https://datasets.cellxgene.cziscience.com/dd2564a6-27a0-433a-893c-72475e4a39fe.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/c114c20f-1ef4-49a5-9c2e-d965787fb90c  c114c20f-1ef4-49a5-9c2e-d965787fb90c  A human cell atlas of fetal gene expression  10.1126/science.aba7721  Cao et al. (2020) Science  f7c1c579-2dc0-47e2-ba19-8165c5a0e353  dd2564a6-27a0-433a-893c-72475e4a39fe  Survey of human embryonic development  f7c1c579-2dc0-47e2-ba19-8165c5a0e353.h5ad                   4062980
+['soma_joinid', 'dataset_id', 'assay', 'assay_ontology_term_id', 'cell_type', 'cell_type_ontology_term_id', 'development_stage', 'development_stage_ontology_term_id', 'disease', 'disease_ontology_term_id', 'donor_id', 'is_primary_data', 'observation_joinid', 'self_reported_ethnicity', 'self_reported_ethnicity_ontology_term_id', 'sex', 'sex_ontology_term_id', 'suspension_type', 'tissue', 'tissue_ontology_term_id', 'tissue_type', 'tissue_general', 'tissue_general_ontology_term_id', 'raw_sum', 'nnz', 'raw_mean_nnz', 'raw_variance_nnz', 'n_measured_vars']
+   soma_joinid       feature_id feature_name
+0         2152  ENSG00000168137        SETD5
+1         3850  ENSG00000165671         NSD1
+2         4488  ENSG00000049618       ARID1B
+3         5215  ENSG00000147050        KDM6A
+4         6471  ENSG00000181090        EHMT1
+5         7901  ENSG00000167548        KMT2D
+6         8601  ENSG00000100888         CHD8
+7         9484  ENSG00000005339       CREBBP
+pyarrow.Table
+soma_dim_0: int64 not null
+soma_dim_1: int64 not null
+soma_data: bool not null
+----
+soma_dim_0: [[1826,1826,1826,1826,1826,1826,1826,1826]]
+soma_dim_1: [[2152,3850,4488,5215,6471,7901,8601,9484]]
+soma_data: [[true,true,true,true,true,true,true,true]]
+((0, 158982718),)
+        soma_joinid       raw_sum           nnz
+count  4.062980e+06  4.062980e+06  4.062980e+06
+mean   1.369434e+08  9.625548e+02  5.847882e+02
+std    1.172881e+06  1.206140e+03  4.559267e+02
+min    1.349119e+08  1.270000e+02  8.800000e+01
+25%    1.359277e+08  3.680000e+02  2.850000e+02
+50%    1.369434e+08  6.080000e+02  4.410000e+02
+75%    1.379592e+08  1.125000e+03  7.270000e+02
+max    1.389749e+08  2.023570e+05  1.320600e+04
+aligned 500000
+aligned 1000000
+aligned 1500000
+aligned 2000000
+aligned 2500000
+aligned 3000000
+aligned 3500000
+aligned 4000000
+aligned 4062980
+seconds 15.35 peak_KiB 752032 cumulative_reserved 96809042
