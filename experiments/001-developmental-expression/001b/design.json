@@ -1,0 +1,10 @@
+{
+  "source": "../config.json",
+  "source_revision": "33c5e6bd82b35490a54da6f1c836eca982427a674cbd067da5eb2c40be93fbf4",
+  "seed": 1002, "alternate": 1003, "thinning": 1004,
+  "min_donors": 3, "min_nuclei": 30, "sensitivity_min": 50,
+  "cap": 200, "total": 200000,
+  "breadth": [0.05, 0.1, 0.2],
+  "depth": 250,
+  "filters": {"assay":"sci-RNA-seq3","suspension_type":"nucleus","disease":"normal","is_primary_data":true}
+}
