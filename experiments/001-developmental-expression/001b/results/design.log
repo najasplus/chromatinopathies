@@ -1,0 +1,18 @@
+inventory 1180 4062980 28
+assay 4062980
+suspension_type 3798185
+disease 3781285
+is_primary_data 3781285
+complete 3780926 17
+strata 889 105 158371 10
+sensitivity strata 87
+populations 525 donors_ge30
+1    256
+2    138
+0     99
+3     23
+4      9
+Name: count, dtype: int64
+1002 16511 d5992716ef3c2a72481b8d5271a917fb5f821dd0539cb9148dedaabd4038a18b
+1003 16511 c1608b6d4d46a5fc3d0c810684b734bef74f7716129ca06e5deaaf2e5c34bb60
+seconds 5.54 peak_KiB 768636 cumulative_reserved 320672835
