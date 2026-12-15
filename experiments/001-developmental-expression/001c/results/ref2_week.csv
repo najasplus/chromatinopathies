@@ -1,0 +1,818 @@
+dataset,tissue,region,assay,suspension_type,stage,cell_type,observations,labels,supported,min_n,max_n,pass
+Braun,Brain,Brain,v3,cell,6,Erythrocyte,21,1,0,21,21,False
+Braun,Brain,Brain,v3,cell,6,Fibroblast,1,1,0,1,1,False
+Braun,Brain,Brain,v3,cell,6,Glioblast,3,1,0,3,3,False
+Braun,Brain,Brain,v3,cell,6,Immune,145,1,1,145,145,False
+Braun,Brain,Brain,v3,cell,6,Neuroblast,16236,1,1,16236,16236,False
+Braun,Brain,Brain,v3,cell,6,Neuron,25054,1,1,25054,25054,False
+Braun,Brain,Brain,v3,cell,6,Neuronal IPC,1818,1,1,1818,1818,False
+Braun,Brain,Brain,v3,cell,6,Oligo,6,1,0,6,6,False
+Braun,Brain,Brain,v3,cell,6,Radial glia,42562,1,1,42562,42562,False
+Braun,Brain,Brain,v3,cell,6,Vascular,153,1,1,153,153,False
+Braun,Caudate-Putamen,Telencephalon,v3,cell,14,Erythrocyte,20,1,0,20,20,False
+Braun,Caudate-Putamen,Telencephalon,v3,cell,14,Glioblast,2608,1,1,2608,2608,False
+Braun,Caudate-Putamen,Telencephalon,v3,cell,14,Immune,8,1,0,8,8,False
+Braun,Caudate-Putamen,Telencephalon,v3,cell,14,Neuroblast,9,1,0,9,9,False
+Braun,Caudate-Putamen,Telencephalon,v3,cell,14,Neuron,7175,1,1,7175,7175,False
+Braun,Caudate-Putamen,Telencephalon,v3,cell,14,Neuronal IPC,2971,1,1,2971,2971,False
+Braun,Caudate-Putamen,Telencephalon,v3,cell,14,Oligo,4,1,0,4,4,False
+Braun,Caudate-Putamen,Telencephalon,v3,cell,14,Radial glia,369,1,1,369,369,False
+Braun,Caudate-Putamen,Telencephalon,v3,cell,14,Vascular,20,1,0,20,20,False
+Braun,Cerebellum,Cerebellum,v2,cell,6,Erythrocyte,110,4,1,11,65,False
+Braun,Cerebellum,Cerebellum,v2,cell,6,Fibroblast,16,2,0,4,12,False
+Braun,Cerebellum,Cerebellum,v2,cell,6,Glioblast,154,4,2,7,69,False
+Braun,Cerebellum,Cerebellum,v2,cell,6,Immune,55,4,0,7,20,False
+Braun,Cerebellum,Cerebellum,v2,cell,6,Neural crest,74,2,1,13,61,False
+Braun,Cerebellum,Cerebellum,v2,cell,6,Neuroblast,13636,4,4,1191,4278,True
+Braun,Cerebellum,Cerebellum,v2,cell,6,Neuron,7046,4,4,318,2697,True
+Braun,Cerebellum,Cerebellum,v2,cell,6,Neuronal IPC,4402,4,4,421,1424,True
+Braun,Cerebellum,Cerebellum,v2,cell,6,Placodes,191,2,2,72,119,False
+Braun,Cerebellum,Cerebellum,v2,cell,6,Radial glia,15164,4,4,2022,7407,True
+Braun,Cerebellum,Cerebellum,v2,cell,6,Vascular,69,4,0,10,29,False
+Braun,Cerebellum,Cerebellum,v2,cell,8,Erythrocyte,11,2,0,4,7,False
+Braun,Cerebellum,Cerebellum,v2,cell,8,Glioblast,951,2,2,266,685,False
+Braun,Cerebellum,Cerebellum,v2,cell,8,Immune,57,1,1,57,57,False
+Braun,Cerebellum,Cerebellum,v2,cell,8,Neuroblast,1709,2,2,774,935,False
+Braun,Cerebellum,Cerebellum,v2,cell,8,Neuron,10182,2,2,2775,7407,False
+Braun,Cerebellum,Cerebellum,v2,cell,8,Neuronal IPC,412,2,2,206,206,False
+Braun,Cerebellum,Cerebellum,v2,cell,8,Radial glia,146,2,1,26,120,False
+Braun,Cerebellum,Cerebellum,v2,cell,8,Vascular,25,2,0,12,13,False
+Braun,Cerebellum,Cerebellum,v3,cell,11,Erythrocyte,64,1,1,64,64,False
+Braun,Cerebellum,Cerebellum,v3,cell,11,Glioblast,2245,1,1,2245,2245,False
+Braun,Cerebellum,Cerebellum,v3,cell,11,Immune,99,1,1,99,99,False
+Braun,Cerebellum,Cerebellum,v3,cell,11,Neuroblast,3612,1,1,3612,3612,False
+Braun,Cerebellum,Cerebellum,v3,cell,11,Neuron,5970,1,1,5970,5970,False
+Braun,Cerebellum,Cerebellum,v3,cell,11,Neuronal IPC,396,1,1,396,396,False
+Braun,Cerebellum,Cerebellum,v3,cell,11,Oligo,78,1,1,78,78,False
+Braun,Cerebellum,Cerebellum,v3,cell,11,Radial glia,6,1,0,6,6,False
+Braun,Cerebellum,Cerebellum,v3,cell,11,Vascular,37,1,1,37,37,False
+Braun,Cerebellum,Cerebellum,v3,cell,12,Erythrocyte,137,1,1,137,137,False
+Braun,Cerebellum,Cerebellum,v3,cell,12,Glioblast,2362,1,1,2362,2362,False
+Braun,Cerebellum,Cerebellum,v3,cell,12,Immune,169,1,1,169,169,False
+Braun,Cerebellum,Cerebellum,v3,cell,12,Neuroblast,5270,1,1,5270,5270,False
+Braun,Cerebellum,Cerebellum,v3,cell,12,Neuron,2122,1,1,2122,2122,False
+Braun,Cerebellum,Cerebellum,v3,cell,12,Neuronal IPC,334,1,1,334,334,False
+Braun,Cerebellum,Cerebellum,v3,cell,12,Oligo,53,1,1,53,53,False
+Braun,Cerebellum,Cerebellum,v3,cell,12,Radial glia,10,1,0,10,10,False
+Braun,Cerebellum,Cerebellum,v3,cell,12,Vascular,91,1,1,91,91,False
+Braun,Cerebellum,Cerebellum,v3,cell,14,Erythrocyte,117,1,1,117,117,False
+Braun,Cerebellum,Cerebellum,v3,cell,14,Fibroblast,275,1,1,275,275,False
+Braun,Cerebellum,Cerebellum,v3,cell,14,Glioblast,1848,1,1,1848,1848,False
+Braun,Cerebellum,Cerebellum,v3,cell,14,Immune,196,1,1,196,196,False
+Braun,Cerebellum,Cerebellum,v3,cell,14,Neural crest,1,1,0,1,1,False
+Braun,Cerebellum,Cerebellum,v3,cell,14,Neuroblast,5074,1,1,5074,5074,False
+Braun,Cerebellum,Cerebellum,v3,cell,14,Neuron,1967,1,1,1967,1967,False
+Braun,Cerebellum,Cerebellum,v3,cell,14,Neuronal IPC,945,1,1,945,945,False
+Braun,Cerebellum,Cerebellum,v3,cell,14,Oligo,17,1,0,17,17,False
+Braun,Cerebellum,Cerebellum,v3,cell,14,Radial glia,365,1,1,365,365,False
+Braun,Cerebellum,Cerebellum,v3,cell,14,Vascular,216,1,1,216,216,False
+Braun,Cerebellum,Cerebellum,v3,cell,6,Erythrocyte,44,2,0,19,25,False
+Braun,Cerebellum,Cerebellum,v3,cell,6,Fibroblast,1,1,0,1,1,False
+Braun,Cerebellum,Cerebellum,v3,cell,6,Immune,25,2,0,11,14,False
+Braun,Cerebellum,Cerebellum,v3,cell,6,Neuroblast,12473,2,2,3707,8766,False
+Braun,Cerebellum,Cerebellum,v3,cell,6,Neuron,7750,2,2,1798,5952,False
+Braun,Cerebellum,Cerebellum,v3,cell,6,Neuronal IPC,3280,2,2,1244,2036,False
+Braun,Cerebellum,Cerebellum,v3,cell,6,Radial glia,7102,2,2,3035,4067,False
+Braun,Cerebellum,Cerebellum,v3,cell,6,Vascular,39,2,0,18,21,False
+Braun,Cerebellum,Cerebellum,v3,cell,8,Erythrocyte,83,1,1,83,83,False
+Braun,Cerebellum,Cerebellum,v3,cell,8,Glioblast,1371,1,1,1371,1371,False
+Braun,Cerebellum,Cerebellum,v3,cell,8,Immune,43,1,1,43,43,False
+Braun,Cerebellum,Cerebellum,v3,cell,8,Neuroblast,2356,1,1,2356,2356,False
+Braun,Cerebellum,Cerebellum,v3,cell,8,Neuron,18844,1,1,18844,18844,False
+Braun,Cerebellum,Cerebellum,v3,cell,8,Neuronal IPC,376,1,1,376,376,False
+Braun,Cerebellum,Cerebellum,v3,cell,8,Oligo,3,1,0,3,3,False
+Braun,Cerebellum,Cerebellum,v3,cell,8,Radial glia,43,1,1,43,43,False
+Braun,Cerebellum,Cerebellum,v3,cell,8,Vascular,43,1,1,43,43,False
+Braun,Cortex,Telencephalon,v2,cell,10,Erythrocyte,52,1,1,52,52,False
+Braun,Cortex,Telencephalon,v2,cell,10,Glioblast,3914,1,1,3914,3914,False
+Braun,Cortex,Telencephalon,v2,cell,10,Immune,114,1,1,114,114,False
+Braun,Cortex,Telencephalon,v2,cell,10,Neuroblast,9411,1,1,9411,9411,False
+Braun,Cortex,Telencephalon,v2,cell,10,Neuron,17469,1,1,17469,17469,False
+Braun,Cortex,Telencephalon,v2,cell,10,Neuronal IPC,4288,1,1,4288,4288,False
+Braun,Cortex,Telencephalon,v2,cell,10,Oligo,39,1,1,39,39,False
+Braun,Cortex,Telencephalon,v2,cell,10,Radial glia,16015,1,1,16015,16015,False
+Braun,Cortex,Telencephalon,v2,cell,10,Vascular,70,1,1,70,70,False
+Braun,Cortex,Telencephalon,v2,cell,6,Erythrocyte,4,1,0,4,4,False
+Braun,Cortex,Telencephalon,v2,cell,6,Glioblast,101,1,1,101,101,False
+Braun,Cortex,Telencephalon,v2,cell,6,Immune,15,1,0,15,15,False
+Braun,Cortex,Telencephalon,v2,cell,6,Neural crest,1,1,0,1,1,False
+Braun,Cortex,Telencephalon,v2,cell,6,Neuroblast,1541,1,1,1541,1541,False
+Braun,Cortex,Telencephalon,v2,cell,6,Neuron,347,1,1,347,347,False
+Braun,Cortex,Telencephalon,v2,cell,6,Neuronal IPC,582,1,1,582,582,False
+Braun,Cortex,Telencephalon,v2,cell,6,Radial glia,7706,1,1,7706,7706,False
+Braun,Cortex,Telencephalon,v2,cell,6,Vascular,6,1,0,6,6,False
+Braun,Cortex,Telencephalon,v2,cell,8,Erythrocyte,19,1,0,19,19,False
+Braun,Cortex,Telencephalon,v2,cell,8,Fibroblast,3,1,0,3,3,False
+Braun,Cortex,Telencephalon,v2,cell,8,Glioblast,321,1,1,321,321,False
+Braun,Cortex,Telencephalon,v2,cell,8,Immune,21,1,0,21,21,False
+Braun,Cortex,Telencephalon,v2,cell,8,Neural crest,2,1,0,2,2,False
+Braun,Cortex,Telencephalon,v2,cell,8,Neuroblast,3661,1,1,3661,3661,False
+Braun,Cortex,Telencephalon,v2,cell,8,Neuron,2536,1,1,2536,2536,False
+Braun,Cortex,Telencephalon,v2,cell,8,Neuronal IPC,1321,1,1,1321,1321,False
+Braun,Cortex,Telencephalon,v2,cell,8,Radial glia,10650,1,1,10650,10650,False
+Braun,Cortex,Telencephalon,v2,cell,8,Vascular,12,1,0,12,12,False
+Braun,Cortex,Telencephalon,v2,cell,9,Erythrocyte,17,1,0,17,17,False
+Braun,Cortex,Telencephalon,v2,cell,9,Fibroblast,14,1,0,14,14,False
+Braun,Cortex,Telencephalon,v2,cell,9,Glioblast,449,1,1,449,449,False
+Braun,Cortex,Telencephalon,v2,cell,9,Immune,35,1,1,35,35,False
+Braun,Cortex,Telencephalon,v2,cell,9,Neuroblast,4794,1,1,4794,4794,False
+Braun,Cortex,Telencephalon,v2,cell,9,Neuron,5959,1,1,5959,5959,False
+Braun,Cortex,Telencephalon,v2,cell,9,Neuronal IPC,1954,1,1,1954,1954,False
+Braun,Cortex,Telencephalon,v2,cell,9,Oligo,5,1,0,5,5,False
+Braun,Cortex,Telencephalon,v2,cell,9,Radial glia,9578,1,1,9578,9578,False
+Braun,Cortex,Telencephalon,v2,cell,9,Vascular,45,1,1,45,45,False
+Braun,Cortex,Telencephalon,v3,cell,12,Erythrocyte,83,1,1,83,83,False
+Braun,Cortex,Telencephalon,v3,cell,12,Glioblast,1902,1,1,1902,1902,False
+Braun,Cortex,Telencephalon,v3,cell,12,Immune,31,1,1,31,31,False
+Braun,Cortex,Telencephalon,v3,cell,12,Neuroblast,1947,1,1,1947,1947,False
+Braun,Cortex,Telencephalon,v3,cell,12,Neuron,1842,1,1,1842,1842,False
+Braun,Cortex,Telencephalon,v3,cell,12,Neuronal IPC,986,1,1,986,986,False
+Braun,Cortex,Telencephalon,v3,cell,12,Oligo,48,1,1,48,48,False
+Braun,Cortex,Telencephalon,v3,cell,12,Radial glia,929,1,1,929,929,False
+Braun,Cortex,Telencephalon,v3,cell,12,Vascular,61,1,1,61,61,False
+Braun,Cortex,Telencephalon,v3,cell,14,Erythrocyte,265,1,1,265,265,False
+Braun,Cortex,Telencephalon,v3,cell,14,Glioblast,2268,1,1,2268,2268,False
+Braun,Cortex,Telencephalon,v3,cell,14,Immune,247,1,1,247,247,False
+Braun,Cortex,Telencephalon,v3,cell,14,Neuroblast,5157,1,1,5157,5157,False
+Braun,Cortex,Telencephalon,v3,cell,14,Neuron,8577,1,1,8577,8577,False
+Braun,Cortex,Telencephalon,v3,cell,14,Neuronal IPC,2375,1,1,2375,2375,False
+Braun,Cortex,Telencephalon,v3,cell,14,Oligo,64,1,1,64,64,False
+Braun,Cortex,Telencephalon,v3,cell,14,Radial glia,1141,1,1,1141,1141,False
+Braun,Cortex,Telencephalon,v3,cell,14,Vascular,347,1,1,347,347,False
+Braun,Cortex,Telencephalon,v3,cell,6,Erythrocyte,9,2,0,3,6,False
+Braun,Cortex,Telencephalon,v3,cell,6,Glioblast,5,2,0,1,4,False
+Braun,Cortex,Telencephalon,v3,cell,6,Immune,21,2,0,9,12,False
+Braun,Cortex,Telencephalon,v3,cell,6,Neural crest,1,1,0,1,1,False
+Braun,Cortex,Telencephalon,v3,cell,6,Neuroblast,2895,2,2,1204,1691,False
+Braun,Cortex,Telencephalon,v3,cell,6,Neuron,1026,2,2,171,855,False
+Braun,Cortex,Telencephalon,v3,cell,6,Neuronal IPC,1396,2,2,609,787,False
+Braun,Cortex,Telencephalon,v3,cell,6,Radial glia,13050,2,2,6092,6958,False
+Braun,Cortex,Telencephalon,v3,cell,6,Vascular,22,2,0,5,17,False
+Braun,Cortical hem,Telencephalon,v3,cell,6,Erythrocyte,1,1,0,1,1,False
+Braun,Cortical hem,Telencephalon,v3,cell,6,Immune,15,1,0,15,15,False
+Braun,Cortical hem,Telencephalon,v3,cell,6,Neuroblast,737,1,1,737,737,False
+Braun,Cortical hem,Telencephalon,v3,cell,6,Neuron,6,1,0,6,6,False
+Braun,Cortical hem,Telencephalon,v3,cell,6,Neuronal IPC,186,1,1,186,186,False
+Braun,Cortical hem,Telencephalon,v3,cell,6,Radial glia,5956,1,1,5956,5956,False
+Braun,Diencephalon,Diencephalon,v2,cell,6,Erythrocyte,28,3,0,6,15,False
+Braun,Diencephalon,Diencephalon,v2,cell,6,Glioblast,203,3,2,1,148,False
+Braun,Diencephalon,Diencephalon,v2,cell,6,Immune,37,3,0,9,15,False
+Braun,Diencephalon,Diencephalon,v2,cell,6,Neuroblast,3830,3,3,636,1692,True
+Braun,Diencephalon,Diencephalon,v2,cell,6,Neuron,11235,3,3,2691,4565,True
+Braun,Diencephalon,Diencephalon,v2,cell,6,Neuronal IPC,3182,3,3,509,1571,True
+Braun,Diencephalon,Diencephalon,v2,cell,6,Radial glia,15976,3,3,5193,5549,True
+Braun,Diencephalon,Diencephalon,v2,cell,6,Vascular,88,3,2,18,40,False
+Braun,Dorsal midbrain,Midbrain,v2,cell,6,Erythrocyte,6,1,0,6,6,False
+Braun,Dorsal midbrain,Midbrain,v2,cell,6,Glioblast,3,1,0,3,3,False
+Braun,Dorsal midbrain,Midbrain,v2,cell,6,Immune,5,1,0,5,5,False
+Braun,Dorsal midbrain,Midbrain,v2,cell,6,Neuroblast,501,1,1,501,501,False
+Braun,Dorsal midbrain,Midbrain,v2,cell,6,Neuron,615,1,1,615,615,False
+Braun,Dorsal midbrain,Midbrain,v2,cell,6,Neuronal IPC,4,1,0,4,4,False
+Braun,Dorsal midbrain,Midbrain,v2,cell,6,Radial glia,2879,1,1,2879,2879,False
+Braun,Dorsal midbrain,Midbrain,v2,cell,6,Vascular,17,1,0,17,17,False
+Braun,Dorsal midbrain,Midbrain,v3,cell,14,Erythrocyte,29,1,0,29,29,False
+Braun,Dorsal midbrain,Midbrain,v3,cell,14,Fibroblast,8,1,0,8,8,False
+Braun,Dorsal midbrain,Midbrain,v3,cell,14,Glioblast,3489,1,1,3489,3489,False
+Braun,Dorsal midbrain,Midbrain,v3,cell,14,Immune,70,1,1,70,70,False
+Braun,Dorsal midbrain,Midbrain,v3,cell,14,Neuroblast,731,1,1,731,731,False
+Braun,Dorsal midbrain,Midbrain,v3,cell,14,Neuron,1267,1,1,1267,1267,False
+Braun,Dorsal midbrain,Midbrain,v3,cell,14,Neuronal IPC,11,1,0,11,11,False
+Braun,Dorsal midbrain,Midbrain,v3,cell,14,Oligo,287,1,1,287,287,False
+Braun,Dorsal midbrain,Midbrain,v3,cell,14,Radial glia,193,1,1,193,193,False
+Braun,Dorsal midbrain,Midbrain,v3,cell,14,Vascular,90,1,1,90,90,False
+Braun,Dorsal midbrain,Midbrain,v3,cell,6,Erythrocyte,46,1,1,46,46,False
+Braun,Dorsal midbrain,Midbrain,v3,cell,6,Immune,21,1,0,21,21,False
+Braun,Dorsal midbrain,Midbrain,v3,cell,6,Neuroblast,4130,1,1,4130,4130,False
+Braun,Dorsal midbrain,Midbrain,v3,cell,6,Neuron,8421,1,1,8421,8421,False
+Braun,Dorsal midbrain,Midbrain,v3,cell,6,Neuronal IPC,162,1,1,162,162,False
+Braun,Dorsal midbrain,Midbrain,v3,cell,6,Radial glia,19902,1,1,19902,19902,False
+Braun,Dorsal midbrain,Midbrain,v3,cell,6,Vascular,44,1,1,44,44,False
+Braun,Enthorinal cortex,Telencephalon,v3,cell,12,Erythrocyte,56,1,1,56,56,False
+Braun,Enthorinal cortex,Telencephalon,v3,cell,12,Glioblast,2235,1,1,2235,2235,False
+Braun,Enthorinal cortex,Telencephalon,v3,cell,12,Immune,54,1,1,54,54,False
+Braun,Enthorinal cortex,Telencephalon,v3,cell,12,Neuroblast,2697,1,1,2697,2697,False
+Braun,Enthorinal cortex,Telencephalon,v3,cell,12,Neuron,3084,1,1,3084,3084,False
+Braun,Enthorinal cortex,Telencephalon,v3,cell,12,Neuronal IPC,1248,1,1,1248,1248,False
+Braun,Enthorinal cortex,Telencephalon,v3,cell,12,Oligo,59,1,1,59,59,False
+Braun,Enthorinal cortex,Telencephalon,v3,cell,12,Radial glia,1310,1,1,1310,1310,False
+Braun,Enthorinal cortex,Telencephalon,v3,cell,12,Vascular,96,1,1,96,96,False
+Braun,Forebrain,Forebrain,v2,cell,10,Erythrocyte,26,1,0,26,26,False
+Braun,Forebrain,Forebrain,v2,cell,10,Glioblast,6524,1,1,6524,6524,False
+Braun,Forebrain,Forebrain,v2,cell,10,Immune,92,1,1,92,92,False
+Braun,Forebrain,Forebrain,v2,cell,10,Neuroblast,7066,1,1,7066,7066,False
+Braun,Forebrain,Forebrain,v2,cell,10,Neuron,15628,1,1,15628,15628,False
+Braun,Forebrain,Forebrain,v2,cell,10,Neuronal IPC,3170,1,1,3170,3170,False
+Braun,Forebrain,Forebrain,v2,cell,10,Oligo,140,1,1,140,140,False
+Braun,Forebrain,Forebrain,v2,cell,10,Radial glia,4722,1,1,4722,4722,False
+Braun,Forebrain,Forebrain,v2,cell,10,Vascular,119,1,1,119,119,False
+Braun,Forebrain,Forebrain,v2,cell,7,Erythrocyte,65,1,1,65,65,False
+Braun,Forebrain,Forebrain,v2,cell,7,Glioblast,3308,1,1,3308,3308,False
+Braun,Forebrain,Forebrain,v2,cell,7,Immune,40,1,1,40,40,False
+Braun,Forebrain,Forebrain,v2,cell,7,Neuroblast,5264,1,1,5264,5264,False
+Braun,Forebrain,Forebrain,v2,cell,7,Neuron,13584,1,1,13584,13584,False
+Braun,Forebrain,Forebrain,v2,cell,7,Neuronal IPC,6208,1,1,6208,6208,False
+Braun,Forebrain,Forebrain,v2,cell,7,Oligo,28,1,0,28,28,False
+Braun,Forebrain,Forebrain,v2,cell,7,Radial glia,10295,1,1,10295,10295,False
+Braun,Forebrain,Forebrain,v2,cell,7,Vascular,78,1,1,78,78,False
+Braun,Forebrain,Forebrain,v2,cell,8,Erythrocyte,446,1,1,446,446,False
+Braun,Forebrain,Forebrain,v2,cell,8,Fibroblast,1031,1,1,1031,1031,False
+Braun,Forebrain,Forebrain,v2,cell,8,Glioblast,4881,1,1,4881,4881,False
+Braun,Forebrain,Forebrain,v2,cell,8,Immune,201,1,1,201,201,False
+Braun,Forebrain,Forebrain,v2,cell,8,Neural crest,10,1,0,10,10,False
+Braun,Forebrain,Forebrain,v2,cell,8,Neuroblast,8771,1,1,8771,8771,False
+Braun,Forebrain,Forebrain,v2,cell,8,Neuron,14483,1,1,14483,14483,False
+Braun,Forebrain,Forebrain,v2,cell,8,Neuronal IPC,4544,1,1,4544,4544,False
+Braun,Forebrain,Forebrain,v2,cell,8,Oligo,19,1,0,19,19,False
+Braun,Forebrain,Forebrain,v2,cell,8,Radial glia,16230,1,1,16230,16230,False
+Braun,Forebrain,Forebrain,v2,cell,8,Vascular,191,1,1,191,191,False
+Braun,Forebrain,Forebrain,v2,cell,9,Erythrocyte,72,1,1,72,72,False
+Braun,Forebrain,Forebrain,v2,cell,9,Fibroblast,1,1,0,1,1,False
+Braun,Forebrain,Forebrain,v2,cell,9,Glioblast,2486,1,1,2486,2486,False
+Braun,Forebrain,Forebrain,v2,cell,9,Immune,49,1,1,49,49,False
+Braun,Forebrain,Forebrain,v2,cell,9,Neuroblast,2637,1,1,2637,2637,False
+Braun,Forebrain,Forebrain,v2,cell,9,Neuron,10660,1,1,10660,10660,False
+Braun,Forebrain,Forebrain,v2,cell,9,Neuronal IPC,3797,1,1,3797,3797,False
+Braun,Forebrain,Forebrain,v2,cell,9,Oligo,65,1,1,65,65,False
+Braun,Forebrain,Forebrain,v2,cell,9,Radial glia,4112,1,1,4112,4112,False
+Braun,Forebrain,Forebrain,v2,cell,9,Vascular,38,1,1,38,38,False
+Braun,Forebrain,Forebrain,v3,cell,5,Erythrocyte,196,2,2,70,126,False
+Braun,Forebrain,Forebrain,v3,cell,5,Fibroblast,5025,2,2,99,4926,False
+Braun,Forebrain,Forebrain,v3,cell,5,Immune,73,2,1,25,48,False
+Braun,Forebrain,Forebrain,v3,cell,5,Neural crest,49,1,1,49,49,False
+Braun,Forebrain,Forebrain,v3,cell,5,Neuroblast,4102,2,2,1074,3028,False
+Braun,Forebrain,Forebrain,v3,cell,5,Neuron,9067,2,2,2849,6218,False
+Braun,Forebrain,Forebrain,v3,cell,5,Neuronal IPC,669,2,2,315,354,False
+Braun,Forebrain,Forebrain,v3,cell,5,Placodes,1,1,0,1,1,False
+Braun,Forebrain,Forebrain,v3,cell,5,Radial glia,25077,2,2,8480,16597,False
+Braun,Forebrain,Forebrain,v3,cell,5,Vascular,58,2,1,14,44,False
+Braun,Forebrain cortex,Telencephalon,v2,cell,9,Erythrocyte,73,1,1,73,73,False
+Braun,Forebrain cortex,Telencephalon,v2,cell,9,Fibroblast,350,1,1,350,350,False
+Braun,Forebrain cortex,Telencephalon,v2,cell,9,Glioblast,1264,1,1,1264,1264,False
+Braun,Forebrain cortex,Telencephalon,v2,cell,9,Immune,62,1,1,62,62,False
+Braun,Forebrain cortex,Telencephalon,v2,cell,9,Neuroblast,2497,1,1,2497,2497,False
+Braun,Forebrain cortex,Telencephalon,v2,cell,9,Neuron,5311,1,1,5311,5311,False
+Braun,Forebrain cortex,Telencephalon,v2,cell,9,Neuronal IPC,1643,1,1,1643,1643,False
+Braun,Forebrain cortex,Telencephalon,v2,cell,9,Oligo,20,1,0,20,20,False
+Braun,Forebrain cortex,Telencephalon,v2,cell,9,Radial glia,4550,1,1,4550,4550,False
+Braun,Forebrain cortex,Telencephalon,v2,cell,9,Vascular,18,1,0,18,18,False
+Braun,Frontotemporal cortex,Telencephalon,v3,cell,11,Erythrocyte,37,1,1,37,37,False
+Braun,Frontotemporal cortex,Telencephalon,v3,cell,11,Glioblast,1423,1,1,1423,1423,False
+Braun,Frontotemporal cortex,Telencephalon,v3,cell,11,Immune,68,1,1,68,68,False
+Braun,Frontotemporal cortex,Telencephalon,v3,cell,11,Neuroblast,3696,1,1,3696,3696,False
+Braun,Frontotemporal cortex,Telencephalon,v3,cell,11,Neuron,6175,1,1,6175,6175,False
+Braun,Frontotemporal cortex,Telencephalon,v3,cell,11,Neuronal IPC,1249,1,1,1249,1249,False
+Braun,Frontotemporal cortex,Telencephalon,v3,cell,11,Oligo,81,1,1,81,81,False
+Braun,Frontotemporal cortex,Telencephalon,v3,cell,11,Radial glia,1205,1,1,1205,1205,False
+Braun,Frontotemporal cortex,Telencephalon,v3,cell,11,Vascular,46,1,1,46,46,False
+Braun,Frontotemporal cortex,Telencephalon,v3,cell,13,Erythrocyte,47,1,1,47,47,False
+Braun,Frontotemporal cortex,Telencephalon,v3,cell,13,Glioblast,1414,1,1,1414,1414,False
+Braun,Frontotemporal cortex,Telencephalon,v3,cell,13,Immune,37,1,1,37,37,False
+Braun,Frontotemporal cortex,Telencephalon,v3,cell,13,Neuroblast,2245,1,1,2245,2245,False
+Braun,Frontotemporal cortex,Telencephalon,v3,cell,13,Neuron,2958,1,1,2958,2958,False
+Braun,Frontotemporal cortex,Telencephalon,v3,cell,13,Neuronal IPC,854,1,1,854,854,False
+Braun,Frontotemporal cortex,Telencephalon,v3,cell,13,Oligo,64,1,1,64,64,False
+Braun,Frontotemporal cortex,Telencephalon,v3,cell,13,Radial glia,616,1,1,616,616,False
+Braun,Frontotemporal cortex,Telencephalon,v3,cell,13,Vascular,55,1,1,55,55,False
+Braun,Head,Head,v3,cell,5,Erythrocyte,48,1,1,48,48,False
+Braun,Head,Head,v3,cell,5,Fibroblast,5983,1,1,5983,5983,False
+Braun,Head,Head,v3,cell,5,Immune,31,1,1,31,31,False
+Braun,Head,Head,v3,cell,5,Neural crest,282,1,1,282,282,False
+Braun,Head,Head,v3,cell,5,Neuroblast,26,1,0,26,26,False
+Braun,Head,Head,v3,cell,5,Neuron,29,1,0,29,29,False
+Braun,Head,Head,v3,cell,5,Neuronal IPC,5,1,0,5,5,False
+Braun,Head,Head,v3,cell,5,Placodes,274,1,1,274,274,False
+Braun,Head,Head,v3,cell,5,Radial glia,95,1,1,95,95,False
+Braun,Head,Head,v3,cell,5,Vascular,28,1,0,28,28,False
+Braun,Hindbrain,Hindbrain,v3,cell,5,Erythrocyte,100,2,1,23,77,False
+Braun,Hindbrain,Hindbrain,v3,cell,5,Fibroblast,27,2,0,11,16,False
+Braun,Hindbrain,Hindbrain,v3,cell,5,Glioblast,8,2,0,4,4,False
+Braun,Hindbrain,Hindbrain,v3,cell,5,Immune,55,2,1,24,31,False
+Braun,Hindbrain,Hindbrain,v3,cell,5,Neural crest,17,2,0,1,16,False
+Braun,Hindbrain,Hindbrain,v3,cell,5,Neuroblast,9562,2,2,4152,5410,False
+Braun,Hindbrain,Hindbrain,v3,cell,5,Neuron,14425,2,2,5028,9397,False
+Braun,Hindbrain,Hindbrain,v3,cell,5,Neuronal IPC,866,2,2,402,464,False
+Braun,Hindbrain,Hindbrain,v3,cell,5,Oligo,2,1,0,2,2,False
+Braun,Hindbrain,Hindbrain,v3,cell,5,Placodes,87,1,1,87,87,False
+Braun,Hindbrain,Hindbrain,v3,cell,5,Radial glia,14876,2,2,6632,8244,False
+Braun,Hindbrain,Hindbrain,v3,cell,5,Vascular,76,2,2,36,40,False
+Braun,Hindbrain,Hindbrain,v3,cell,7,Erythrocyte,56,1,1,56,56,False
+Braun,Hindbrain,Hindbrain,v3,cell,7,Glioblast,51,1,1,51,51,False
+Braun,Hindbrain,Hindbrain,v3,cell,7,Immune,30,1,1,30,30,False
+Braun,Hindbrain,Hindbrain,v3,cell,7,Neuroblast,3553,1,1,3553,3553,False
+Braun,Hindbrain,Hindbrain,v3,cell,7,Neuron,3185,1,1,3185,3185,False
+Braun,Hindbrain,Hindbrain,v3,cell,7,Neuronal IPC,710,1,1,710,710,False
+Braun,Hindbrain,Hindbrain,v3,cell,7,Oligo,3,1,0,3,3,False
+Braun,Hindbrain,Hindbrain,v3,cell,7,Radial glia,1674,1,1,1674,1674,False
+Braun,Hindbrain,Hindbrain,v3,cell,7,Vascular,93,1,1,93,93,False
+Braun,Hippocampus,Forebrain,v3,cell,11,Erythrocyte,63,1,1,63,63,False
+Braun,Hippocampus,Forebrain,v3,cell,11,Fibroblast,22,1,0,22,22,False
+Braun,Hippocampus,Forebrain,v3,cell,11,Glioblast,1733,1,1,1733,1733,False
+Braun,Hippocampus,Forebrain,v3,cell,11,Immune,23,1,0,23,23,False
+Braun,Hippocampus,Forebrain,v3,cell,11,Neuroblast,897,1,1,897,897,False
+Braun,Hippocampus,Forebrain,v3,cell,11,Neuron,5793,1,1,5793,5793,False
+Braun,Hippocampus,Forebrain,v3,cell,11,Neuronal IPC,1751,1,1,1751,1751,False
+Braun,Hippocampus,Forebrain,v3,cell,11,Oligo,27,1,0,27,27,False
+Braun,Hippocampus,Forebrain,v3,cell,11,Radial glia,440,1,1,440,440,False
+Braun,Hippocampus,Forebrain,v3,cell,11,Vascular,42,1,1,42,42,False
+Braun,Hippocampus,Forebrain,v3,cell,13,Erythrocyte,96,1,1,96,96,False
+Braun,Hippocampus,Forebrain,v3,cell,13,Glioblast,1359,1,1,1359,1359,False
+Braun,Hippocampus,Forebrain,v3,cell,13,Immune,8,1,0,8,8,False
+Braun,Hippocampus,Forebrain,v3,cell,13,Neuroblast,55,1,1,55,55,False
+Braun,Hippocampus,Forebrain,v3,cell,13,Neuron,4913,1,1,4913,4913,False
+Braun,Hippocampus,Forebrain,v3,cell,13,Neuronal IPC,2013,1,1,2013,2013,False
+Braun,Hippocampus,Forebrain,v3,cell,13,Oligo,5,1,0,5,5,False
+Braun,Hippocampus,Forebrain,v3,cell,13,Radial glia,272,1,1,272,272,False
+Braun,Hippocampus,Forebrain,v3,cell,13,Vascular,40,1,1,40,40,False
+Braun,Hippocampus,Telencephalon,v3,cell,12,Erythrocyte,73,1,1,73,73,False
+Braun,Hippocampus,Telencephalon,v3,cell,12,Glioblast,2667,1,1,2667,2667,False
+Braun,Hippocampus,Telencephalon,v3,cell,12,Immune,57,1,1,57,57,False
+Braun,Hippocampus,Telencephalon,v3,cell,12,Neuroblast,3456,1,1,3456,3456,False
+Braun,Hippocampus,Telencephalon,v3,cell,12,Neuron,1724,1,1,1724,1724,False
+Braun,Hippocampus,Telencephalon,v3,cell,12,Neuronal IPC,922,1,1,922,922,False
+Braun,Hippocampus,Telencephalon,v3,cell,12,Oligo,128,1,1,128,128,False
+Braun,Hippocampus,Telencephalon,v3,cell,12,Radial glia,1179,1,1,1179,1179,False
+Braun,Hippocampus,Telencephalon,v3,cell,12,Vascular,70,1,1,70,70,False
+Braun,Hippocampus,Telencephalon,v3,cell,14,Erythrocyte,30,1,1,30,30,False
+Braun,Hippocampus,Telencephalon,v3,cell,14,Fibroblast,17,1,0,17,17,False
+Braun,Hippocampus,Telencephalon,v3,cell,14,Glioblast,1556,1,1,1556,1556,False
+Braun,Hippocampus,Telencephalon,v3,cell,14,Immune,118,1,1,118,118,False
+Braun,Hippocampus,Telencephalon,v3,cell,14,Neuroblast,2562,1,1,2562,2562,False
+Braun,Hippocampus,Telencephalon,v3,cell,14,Neuron,546,1,1,546,546,False
+Braun,Hippocampus,Telencephalon,v3,cell,14,Neuronal IPC,147,1,1,147,147,False
+Braun,Hippocampus,Telencephalon,v3,cell,14,Oligo,202,1,1,202,202,False
+Braun,Hippocampus,Telencephalon,v3,cell,14,Radial glia,50,1,1,50,50,False
+Braun,Hippocampus,Telencephalon,v3,cell,14,Vascular,101,1,1,101,101,False
+Braun,Hypothalamus,Diencephalon,v2,cell,8,Erythrocyte,29,2,0,13,16,False
+Braun,Hypothalamus,Diencephalon,v2,cell,8,Glioblast,833,2,2,130,703,False
+Braun,Hypothalamus,Diencephalon,v2,cell,8,Immune,18,2,0,5,13,False
+Braun,Hypothalamus,Diencephalon,v2,cell,8,Neuroblast,3003,2,2,840,2163,False
+Braun,Hypothalamus,Diencephalon,v2,cell,8,Neuron,9243,2,2,2470,6773,False
+Braun,Hypothalamus,Diencephalon,v2,cell,8,Neuronal IPC,336,2,1,11,325,False
+Braun,Hypothalamus,Diencephalon,v2,cell,8,Oligo,4,1,0,4,4,False
+Braun,Hypothalamus,Diencephalon,v2,cell,8,Radial glia,5384,2,2,2024,3360,False
+Braun,Hypothalamus,Diencephalon,v2,cell,8,Vascular,61,2,1,8,53,False
+Braun,Hypothalamus,Diencephalon,v3,cell,14,Erythrocyte,576,1,1,576,576,False
+Braun,Hypothalamus,Diencephalon,v3,cell,14,Fibroblast,235,1,1,235,235,False
+Braun,Hypothalamus,Diencephalon,v3,cell,14,Glioblast,5460,1,1,5460,5460,False
+Braun,Hypothalamus,Diencephalon,v3,cell,14,Immune,1078,1,1,1078,1078,False
+Braun,Hypothalamus,Diencephalon,v3,cell,14,Neural crest,6,1,0,6,6,False
+Braun,Hypothalamus,Diencephalon,v3,cell,14,Neuroblast,80,1,1,80,80,False
+Braun,Hypothalamus,Diencephalon,v3,cell,14,Neuron,940,1,1,940,940,False
+Braun,Hypothalamus,Diencephalon,v3,cell,14,Neuronal IPC,10,1,0,10,10,False
+Braun,Hypothalamus,Diencephalon,v3,cell,14,Oligo,261,1,1,261,261,False
+Braun,Hypothalamus,Diencephalon,v3,cell,14,Radial glia,571,1,1,571,571,False
+Braun,Hypothalamus,Diencephalon,v3,cell,14,Vascular,1410,1,1,1410,1410,False
+Braun,Hypothalamus,Diencephalon,v3,cell,6,Erythrocyte,76,1,1,76,76,False
+Braun,Hypothalamus,Diencephalon,v3,cell,6,Glioblast,2,1,0,2,2,False
+Braun,Hypothalamus,Diencephalon,v3,cell,6,Immune,39,1,1,39,39,False
+Braun,Hypothalamus,Diencephalon,v3,cell,6,Neuroblast,1721,1,1,1721,1721,False
+Braun,Hypothalamus,Diencephalon,v3,cell,6,Neuron,7753,1,1,7753,7753,False
+Braun,Hypothalamus,Diencephalon,v3,cell,6,Neuronal IPC,216,1,1,216,216,False
+Braun,Hypothalamus,Diencephalon,v3,cell,6,Radial glia,7246,1,1,7246,7246,False
+Braun,Hypothalamus,Diencephalon,v3,cell,6,Vascular,76,1,1,76,76,False
+Braun,Lower cortex,Telencephalon,v3,cell,11,Erythrocyte,77,1,1,77,77,False
+Braun,Lower cortex,Telencephalon,v3,cell,11,Fibroblast,116,1,1,116,116,False
+Braun,Lower cortex,Telencephalon,v3,cell,11,Glioblast,1423,1,1,1423,1423,False
+Braun,Lower cortex,Telencephalon,v3,cell,11,Immune,72,1,1,72,72,False
+Braun,Lower cortex,Telencephalon,v3,cell,11,Neural crest,11,1,0,11,11,False
+Braun,Lower cortex,Telencephalon,v3,cell,11,Neuroblast,2777,1,1,2777,2777,False
+Braun,Lower cortex,Telencephalon,v3,cell,11,Neuron,4331,1,1,4331,4331,False
+Braun,Lower cortex,Telencephalon,v3,cell,11,Neuronal IPC,764,1,1,764,764,False
+Braun,Lower cortex,Telencephalon,v3,cell,11,Oligo,40,1,1,40,40,False
+Braun,Lower cortex,Telencephalon,v3,cell,11,Radial glia,946,1,1,946,946,False
+Braun,Lower cortex,Telencephalon,v3,cell,11,Vascular,68,1,1,68,68,False
+Braun,Lower cortex,Telencephalon,v3,cell,13,Erythrocyte,51,1,1,51,51,False
+Braun,Lower cortex,Telencephalon,v3,cell,13,Fibroblast,11,1,0,11,11,False
+Braun,Lower cortex,Telencephalon,v3,cell,13,Glioblast,1396,1,1,1396,1396,False
+Braun,Lower cortex,Telencephalon,v3,cell,13,Immune,60,1,1,60,60,False
+Braun,Lower cortex,Telencephalon,v3,cell,13,Neural crest,5,1,0,5,5,False
+Braun,Lower cortex,Telencephalon,v3,cell,13,Neuroblast,2099,1,1,2099,2099,False
+Braun,Lower cortex,Telencephalon,v3,cell,13,Neuron,2658,1,1,2658,2658,False
+Braun,Lower cortex,Telencephalon,v3,cell,13,Neuronal IPC,803,1,1,803,803,False
+Braun,Lower cortex,Telencephalon,v3,cell,13,Oligo,61,1,1,61,61,False
+Braun,Lower cortex,Telencephalon,v3,cell,13,Radial glia,473,1,1,473,473,False
+Braun,Lower cortex,Telencephalon,v3,cell,13,Vascular,62,1,1,62,62,False
+Braun,Medulla,Medulla,v2,cell,6,Erythrocyte,421,6,3,1,193,True
+Braun,Medulla,Medulla,v2,cell,6,Fibroblast,18,2,0,1,17,False
+Braun,Medulla,Medulla,v2,cell,6,Glioblast,1549,6,3,11,932,True
+Braun,Medulla,Medulla,v2,cell,6,Immune,196,5,4,2,70,True
+Braun,Medulla,Medulla,v2,cell,6,Neural crest,68,2,1,1,67,False
+Braun,Medulla,Medulla,v2,cell,6,Neuroblast,23559,6,6,627,9070,True
+Braun,Medulla,Medulla,v2,cell,6,Neuron,27429,6,6,806,10108,True
+Braun,Medulla,Medulla,v2,cell,6,Neuronal IPC,1535,6,6,52,664,True
+Braun,Medulla,Medulla,v2,cell,6,Oligo,28,5,0,1,14,False
+Braun,Medulla,Medulla,v2,cell,6,Placodes,309,1,1,309,309,False
+Braun,Medulla,Medulla,v2,cell,6,Radial glia,26938,6,6,770,10255,True
+Braun,Medulla,Medulla,v2,cell,6,Vascular,319,6,4,9,90,True
+Braun,Medulla,Medulla,v2,cell,8,Erythrocyte,4,1,0,4,4,False
+Braun,Medulla,Medulla,v2,cell,8,Fibroblast,46,1,1,46,46,False
+Braun,Medulla,Medulla,v2,cell,8,Glioblast,1759,1,1,1759,1759,False
+Braun,Medulla,Medulla,v2,cell,8,Immune,77,1,1,77,77,False
+Braun,Medulla,Medulla,v2,cell,8,Neuroblast,1361,1,1,1361,1361,False
+Braun,Medulla,Medulla,v2,cell,8,Neuron,4337,1,1,4337,4337,False
+Braun,Medulla,Medulla,v2,cell,8,Neuronal IPC,118,1,1,118,118,False
+Braun,Medulla,Medulla,v2,cell,8,Oligo,96,1,1,96,96,False
+Braun,Medulla,Medulla,v2,cell,8,Radial glia,480,1,1,480,480,False
+Braun,Medulla,Medulla,v2,cell,8,Vascular,76,1,1,76,76,False
+Braun,Medulla,Medulla,v2,cell,9,Erythrocyte,21,1,0,21,21,False
+Braun,Medulla,Medulla,v2,cell,9,Fibroblast,850,1,1,850,850,False
+Braun,Medulla,Medulla,v2,cell,9,Glioblast,7342,1,1,7342,7342,False
+Braun,Medulla,Medulla,v2,cell,9,Immune,166,1,1,166,166,False
+Braun,Medulla,Medulla,v2,cell,9,Neural crest,62,1,1,62,62,False
+Braun,Medulla,Medulla,v2,cell,9,Neuroblast,2520,1,1,2520,2520,False
+Braun,Medulla,Medulla,v2,cell,9,Neuron,2379,1,1,2379,2379,False
+Braun,Medulla,Medulla,v2,cell,9,Neuronal IPC,90,1,1,90,90,False
+Braun,Medulla,Medulla,v2,cell,9,Oligo,470,1,1,470,470,False
+Braun,Medulla,Medulla,v2,cell,9,Placodes,3,1,0,3,3,False
+Braun,Medulla,Medulla,v2,cell,9,Radial glia,1182,1,1,1182,1182,False
+Braun,Medulla,Medulla,v2,cell,9,Vascular,296,1,1,296,296,False
+Braun,Medulla,Medulla,v3,cell,13,Erythrocyte,15,1,0,15,15,False
+Braun,Medulla,Medulla,v3,cell,13,Fibroblast,57,1,1,57,57,False
+Braun,Medulla,Medulla,v3,cell,13,Glioblast,1990,1,1,1990,1990,False
+Braun,Medulla,Medulla,v3,cell,13,Immune,171,1,1,171,171,False
+Braun,Medulla,Medulla,v3,cell,13,Neural crest,13,1,0,13,13,False
+Braun,Medulla,Medulla,v3,cell,13,Neuroblast,488,1,1,488,488,False
+Braun,Medulla,Medulla,v3,cell,13,Neuron,102,1,1,102,102,False
+Braun,Medulla,Medulla,v3,cell,13,Neuronal IPC,4,1,0,4,4,False
+Braun,Medulla,Medulla,v3,cell,13,Oligo,348,1,1,348,348,False
+Braun,Medulla,Medulla,v3,cell,13,Radial glia,503,1,1,503,503,False
+Braun,Medulla,Medulla,v3,cell,13,Vascular,200,1,1,200,200,False
+Braun,Medulla,Medulla,v3,cell,6,Erythrocyte,54,2,1,12,42,False
+Braun,Medulla,Medulla,v3,cell,6,Fibroblast,1,1,0,1,1,False
+Braun,Medulla,Medulla,v3,cell,6,Glioblast,12,2,0,5,7,False
+Braun,Medulla,Medulla,v3,cell,6,Immune,41,2,0,17,24,False
+Braun,Medulla,Medulla,v3,cell,6,Neuroblast,3431,2,2,1634,1797,False
+Braun,Medulla,Medulla,v3,cell,6,Neuron,3097,2,2,1270,1827,False
+Braun,Medulla,Medulla,v3,cell,6,Neuronal IPC,136,2,2,55,81,False
+Braun,Medulla,Medulla,v3,cell,6,Oligo,3,2,0,1,2,False
+Braun,Medulla,Medulla,v3,cell,6,Radial glia,3726,2,2,1342,2384,False
+Braun,Medulla,Medulla,v3,cell,6,Vascular,56,2,1,24,32,False
+Braun,Medulla,Medulla,v3,cell,8,Erythrocyte,111,1,1,111,111,False
+Braun,Medulla,Medulla,v3,cell,8,Fibroblast,480,1,1,480,480,False
+Braun,Medulla,Medulla,v3,cell,8,Glioblast,2151,1,1,2151,2151,False
+Braun,Medulla,Medulla,v3,cell,8,Immune,107,1,1,107,107,False
+Braun,Medulla,Medulla,v3,cell,8,Neural crest,64,1,1,64,64,False
+Braun,Medulla,Medulla,v3,cell,8,Neuroblast,1893,1,1,1893,1893,False
+Braun,Medulla,Medulla,v3,cell,8,Neuron,990,1,1,990,990,False
+Braun,Medulla,Medulla,v3,cell,8,Neuronal IPC,65,1,1,65,65,False
+Braun,Medulla,Medulla,v3,cell,8,Oligo,204,1,1,204,204,False
+Braun,Medulla,Medulla,v3,cell,8,Placodes,6,1,0,6,6,False
+Braun,Medulla,Medulla,v3,cell,8,Radial glia,846,1,1,846,846,False
+Braun,Medulla,Medulla,v3,cell,8,Vascular,214,1,1,214,214,False
+Braun,Mesencephalon,Midbrain,v2,cell,6,Erythrocyte,87,4,1,5,31,False
+Braun,Mesencephalon,Midbrain,v2,cell,6,Fibroblast,380,1,1,380,380,False
+Braun,Mesencephalon,Midbrain,v2,cell,6,Glioblast,279,4,2,6,225,False
+Braun,Mesencephalon,Midbrain,v2,cell,6,Immune,125,4,3,15,50,True
+Braun,Mesencephalon,Midbrain,v2,cell,6,Neural crest,1,1,0,1,1,False
+Braun,Mesencephalon,Midbrain,v2,cell,6,Neuroblast,11611,4,4,1775,4197,True
+Braun,Mesencephalon,Midbrain,v2,cell,6,Neuron,16616,4,4,2303,6066,True
+Braun,Mesencephalon,Midbrain,v2,cell,6,Neuronal IPC,477,4,4,38,214,True
+Braun,Mesencephalon,Midbrain,v2,cell,6,Oligo,11,2,0,1,10,False
+Braun,Mesencephalon,Midbrain,v2,cell,6,Placodes,2,1,0,2,2,False
+Braun,Mesencephalon,Midbrain,v2,cell,6,Radial glia,32362,4,4,1676,11233,True
+Braun,Mesencephalon,Midbrain,v2,cell,6,Vascular,254,4,4,48,70,True
+Braun,Mesencephalon,Midbrain,v2,cell,8,Erythrocyte,23,1,0,23,23,False
+Braun,Mesencephalon,Midbrain,v2,cell,8,Fibroblast,2,1,0,2,2,False
+Braun,Mesencephalon,Midbrain,v2,cell,8,Glioblast,1207,1,1,1207,1207,False
+Braun,Mesencephalon,Midbrain,v2,cell,8,Immune,48,1,1,48,48,False
+Braun,Mesencephalon,Midbrain,v2,cell,8,Neuroblast,2648,1,1,2648,2648,False
+Braun,Mesencephalon,Midbrain,v2,cell,8,Neuron,15206,1,1,15206,15206,False
+Braun,Mesencephalon,Midbrain,v2,cell,8,Neuronal IPC,58,1,1,58,58,False
+Braun,Mesencephalon,Midbrain,v2,cell,8,Oligo,14,1,0,14,14,False
+Braun,Mesencephalon,Midbrain,v2,cell,8,Radial glia,7492,1,1,7492,7492,False
+Braun,Mesencephalon,Midbrain,v2,cell,8,Vascular,65,1,1,65,65,False
+Braun,Mesencephalon,Midbrain,v2,cell,9,Erythrocyte,24,1,0,24,24,False
+Braun,Mesencephalon,Midbrain,v2,cell,9,Fibroblast,5,1,0,5,5,False
+Braun,Mesencephalon,Midbrain,v2,cell,9,Glioblast,710,1,1,710,710,False
+Braun,Mesencephalon,Midbrain,v2,cell,9,Immune,14,1,0,14,14,False
+Braun,Mesencephalon,Midbrain,v2,cell,9,Neuroblast,494,1,1,494,494,False
+Braun,Mesencephalon,Midbrain,v2,cell,9,Neuron,6083,1,1,6083,6083,False
+Braun,Mesencephalon,Midbrain,v2,cell,9,Neuronal IPC,8,1,0,8,8,False
+Braun,Mesencephalon,Midbrain,v2,cell,9,Oligo,19,1,0,19,19,False
+Braun,Mesencephalon,Midbrain,v2,cell,9,Radial glia,1499,1,1,1499,1499,False
+Braun,Mesencephalon,Midbrain,v2,cell,9,Vascular,30,1,1,30,30,False
+Braun,Mesencephalon,Midbrain,v3,cell,11,Erythrocyte,708,1,1,708,708,False
+Braun,Mesencephalon,Midbrain,v3,cell,11,Fibroblast,1007,1,1,1007,1007,False
+Braun,Mesencephalon,Midbrain,v3,cell,11,Glioblast,2947,1,1,2947,2947,False
+Braun,Mesencephalon,Midbrain,v3,cell,11,Immune,323,1,1,323,323,False
+Braun,Mesencephalon,Midbrain,v3,cell,11,Neural crest,5,1,0,5,5,False
+Braun,Mesencephalon,Midbrain,v3,cell,11,Neuroblast,690,1,1,690,690,False
+Braun,Mesencephalon,Midbrain,v3,cell,11,Neuron,4301,1,1,4301,4301,False
+Braun,Mesencephalon,Midbrain,v3,cell,11,Neuronal IPC,7,1,0,7,7,False
+Braun,Mesencephalon,Midbrain,v3,cell,11,Oligo,130,1,1,130,130,False
+Braun,Mesencephalon,Midbrain,v3,cell,11,Radial glia,492,1,1,492,492,False
+Braun,Mesencephalon,Midbrain,v3,cell,11,Vascular,523,1,1,523,523,False
+Braun,Mesencephalon,Midbrain,v3,cell,12,Erythrocyte,284,1,1,284,284,False
+Braun,Mesencephalon,Midbrain,v3,cell,12,Fibroblast,17,1,0,17,17,False
+Braun,Mesencephalon,Midbrain,v3,cell,12,Glioblast,1705,1,1,1705,1705,False
+Braun,Mesencephalon,Midbrain,v3,cell,12,Immune,128,1,1,128,128,False
+Braun,Mesencephalon,Midbrain,v3,cell,12,Neural crest,2,1,0,2,2,False
+Braun,Mesencephalon,Midbrain,v3,cell,12,Neuroblast,669,1,1,669,669,False
+Braun,Mesencephalon,Midbrain,v3,cell,12,Neuron,1117,1,1,1117,1117,False
+Braun,Mesencephalon,Midbrain,v3,cell,12,Neuronal IPC,4,1,0,4,4,False
+Braun,Mesencephalon,Midbrain,v3,cell,12,Oligo,116,1,1,116,116,False
+Braun,Mesencephalon,Midbrain,v3,cell,12,Radial glia,243,1,1,243,243,False
+Braun,Mesencephalon,Midbrain,v3,cell,12,Vascular,178,1,1,178,178,False
+Braun,Mesencephalon,Midbrain,v3,cell,5,Erythrocyte,24,1,0,24,24,False
+Braun,Mesencephalon,Midbrain,v3,cell,5,Immune,22,1,0,22,22,False
+Braun,Mesencephalon,Midbrain,v3,cell,5,Neuroblast,1422,1,1,1422,1422,False
+Braun,Mesencephalon,Midbrain,v3,cell,5,Neuron,1398,1,1,1398,1398,False
+Braun,Mesencephalon,Midbrain,v3,cell,5,Neuronal IPC,266,1,1,266,266,False
+Braun,Mesencephalon,Midbrain,v3,cell,5,Radial glia,2765,1,1,2765,2765,False
+Braun,Mesencephalon,Midbrain,v3,cell,5,Vascular,8,1,0,8,8,False
+Braun,Mesencephalon,Midbrain,v3,cell,6,Erythrocyte,8,1,0,8,8,False
+Braun,Mesencephalon,Midbrain,v3,cell,6,Immune,18,1,0,18,18,False
+Braun,Mesencephalon,Midbrain,v3,cell,6,Neuroblast,3442,1,1,3442,3442,False
+Braun,Mesencephalon,Midbrain,v3,cell,6,Neuron,8157,1,1,8157,8157,False
+Braun,Mesencephalon,Midbrain,v3,cell,6,Neuronal IPC,116,1,1,116,116,False
+Braun,Mesencephalon,Midbrain,v3,cell,6,Radial glia,11080,1,1,11080,11080,False
+Braun,Mesencephalon,Midbrain,v3,cell,6,Vascular,26,1,0,26,26,False
+Braun,Mesencephalon,Midbrain,v3,cell,8,Erythrocyte,63,1,1,63,63,False
+Braun,Mesencephalon,Midbrain,v3,cell,8,Glioblast,162,1,1,162,162,False
+Braun,Mesencephalon,Midbrain,v3,cell,8,Immune,28,1,0,28,28,False
+Braun,Mesencephalon,Midbrain,v3,cell,8,Neuroblast,1744,1,1,1744,1744,False
+Braun,Mesencephalon,Midbrain,v3,cell,8,Neuron,12850,1,1,12850,12850,False
+Braun,Mesencephalon,Midbrain,v3,cell,8,Neuronal IPC,3,1,0,3,3,False
+Braun,Mesencephalon,Midbrain,v3,cell,8,Oligo,28,1,0,28,28,False
+Braun,Mesencephalon,Midbrain,v3,cell,8,Radial glia,5935,1,1,5935,5935,False
+Braun,Mesencephalon,Midbrain,v3,cell,8,Vascular,49,1,1,49,49,False
+Braun,Midbrain,Midbrain,v3,cell,5,Erythrocyte,315,1,1,315,315,False
+Braun,Midbrain,Midbrain,v3,cell,5,Fibroblast,2223,1,1,2223,2223,False
+Braun,Midbrain,Midbrain,v3,cell,5,Immune,111,1,1,111,111,False
+Braun,Midbrain,Midbrain,v3,cell,5,Neural crest,19,1,0,19,19,False
+Braun,Midbrain,Midbrain,v3,cell,5,Neuroblast,2774,1,1,2774,2774,False
+Braun,Midbrain,Midbrain,v3,cell,5,Neuron,4174,1,1,4174,4174,False
+Braun,Midbrain,Midbrain,v3,cell,5,Neuronal IPC,450,1,1,450,450,False
+Braun,Midbrain,Midbrain,v3,cell,5,Radial glia,15084,1,1,15084,15084,False
+Braun,Midbrain,Midbrain,v3,cell,5,Vascular,179,1,1,179,179,False
+Braun,Midbrain,Midbrain,v3,cell,7,Erythrocyte,17,1,0,17,17,False
+Braun,Midbrain,Midbrain,v3,cell,7,Glioblast,8,1,0,8,8,False
+Braun,Midbrain,Midbrain,v3,cell,7,Immune,10,1,0,10,10,False
+Braun,Midbrain,Midbrain,v3,cell,7,Neuroblast,1030,1,1,1030,1030,False
+Braun,Midbrain,Midbrain,v3,cell,7,Neuron,2743,1,1,2743,2743,False
+Braun,Midbrain,Midbrain,v3,cell,7,Neuronal IPC,51,1,1,51,51,False
+Braun,Midbrain,Midbrain,v3,cell,7,Radial glia,4408,1,1,4408,4408,False
+Braun,Midbrain,Midbrain,v3,cell,7,Vascular,43,1,1,43,43,False
+Braun,Occipital cortex,Telencephalon,v3,cell,11,Erythrocyte,42,1,1,42,42,False
+Braun,Occipital cortex,Telencephalon,v3,cell,11,Fibroblast,2,1,0,2,2,False
+Braun,Occipital cortex,Telencephalon,v3,cell,11,Glioblast,1092,1,1,1092,1092,False
+Braun,Occipital cortex,Telencephalon,v3,cell,11,Immune,36,1,1,36,36,False
+Braun,Occipital cortex,Telencephalon,v3,cell,11,Neuroblast,1967,1,1,1967,1967,False
+Braun,Occipital cortex,Telencephalon,v3,cell,11,Neuron,3772,1,1,3772,3772,False
+Braun,Occipital cortex,Telencephalon,v3,cell,11,Neuronal IPC,734,1,1,734,734,False
+Braun,Occipital cortex,Telencephalon,v3,cell,11,Oligo,55,1,1,55,55,False
+Braun,Occipital cortex,Telencephalon,v3,cell,11,Radial glia,582,1,1,582,582,False
+Braun,Occipital cortex,Telencephalon,v3,cell,11,Vascular,28,1,0,28,28,False
+Braun,Occipital cortex,Telencephalon,v3,cell,13,Erythrocyte,18,1,0,18,18,False
+Braun,Occipital cortex,Telencephalon,v3,cell,13,Fibroblast,1,1,0,1,1,False
+Braun,Occipital cortex,Telencephalon,v3,cell,13,Glioblast,809,1,1,809,809,False
+Braun,Occipital cortex,Telencephalon,v3,cell,13,Immune,35,1,1,35,35,False
+Braun,Occipital cortex,Telencephalon,v3,cell,13,Neuroblast,1283,1,1,1283,1283,False
+Braun,Occipital cortex,Telencephalon,v3,cell,13,Neuron,1807,1,1,1807,1807,False
+Braun,Occipital cortex,Telencephalon,v3,cell,13,Neuronal IPC,540,1,1,540,540,False
+Braun,Occipital cortex,Telencephalon,v3,cell,13,Oligo,31,1,1,31,31,False
+Braun,Occipital cortex,Telencephalon,v3,cell,13,Radial glia,487,1,1,487,487,False
+Braun,Occipital cortex,Telencephalon,v3,cell,13,Vascular,32,1,1,32,32,False
+Braun,Pons,Pons,v2,cell,6,Erythrocyte,26,1,0,26,26,False
+Braun,Pons,Pons,v2,cell,6,Glioblast,120,1,1,120,120,False
+Braun,Pons,Pons,v2,cell,6,Immune,34,1,1,34,34,False
+Braun,Pons,Pons,v2,cell,6,Neuroblast,2236,1,1,2236,2236,False
+Braun,Pons,Pons,v2,cell,6,Neuron,6134,1,1,6134,6134,False
+Braun,Pons,Pons,v2,cell,6,Neuronal IPC,370,1,1,370,370,False
+Braun,Pons,Pons,v2,cell,6,Oligo,1,1,0,1,1,False
+Braun,Pons,Pons,v2,cell,6,Radial glia,3192,1,1,3192,3192,False
+Braun,Pons,Pons,v2,cell,6,Vascular,94,1,1,94,94,False
+Braun,Pons,Pons,v2,cell,8,Erythrocyte,4,1,0,4,4,False
+Braun,Pons,Pons,v2,cell,8,Fibroblast,1,1,0,1,1,False
+Braun,Pons,Pons,v2,cell,8,Glioblast,2599,1,1,2599,2599,False
+Braun,Pons,Pons,v2,cell,8,Immune,49,1,1,49,49,False
+Braun,Pons,Pons,v2,cell,8,Neuroblast,1887,1,1,1887,1887,False
+Braun,Pons,Pons,v2,cell,8,Neuron,3967,1,1,3967,3967,False
+Braun,Pons,Pons,v2,cell,8,Neuronal IPC,157,1,1,157,157,False
+Braun,Pons,Pons,v2,cell,8,Oligo,164,1,1,164,164,False
+Braun,Pons,Pons,v2,cell,8,Radial glia,414,1,1,414,414,False
+Braun,Pons,Pons,v2,cell,8,Vascular,84,1,1,84,84,False
+Braun,Pons,Pons,v3,cell,11,Erythrocyte,80,1,1,80,80,False
+Braun,Pons,Pons,v3,cell,11,Fibroblast,141,1,1,141,141,False
+Braun,Pons,Pons,v3,cell,11,Glioblast,2576,1,1,2576,2576,False
+Braun,Pons,Pons,v3,cell,11,Immune,106,1,1,106,106,False
+Braun,Pons,Pons,v3,cell,11,Neural crest,59,1,1,59,59,False
+Braun,Pons,Pons,v3,cell,11,Neuroblast,2626,1,1,2626,2626,False
+Braun,Pons,Pons,v3,cell,11,Neuron,275,1,1,275,275,False
+Braun,Pons,Pons,v3,cell,11,Neuronal IPC,50,1,1,50,50,False
+Braun,Pons,Pons,v3,cell,11,Oligo,173,1,1,173,173,False
+Braun,Pons,Pons,v3,cell,11,Radial glia,670,1,1,670,670,False
+Braun,Pons,Pons,v3,cell,11,Vascular,212,1,1,212,212,False
+Braun,Pons,Pons,v3,cell,13,Erythrocyte,19,1,0,19,19,False
+Braun,Pons,Pons,v3,cell,13,Fibroblast,47,1,1,47,47,False
+Braun,Pons,Pons,v3,cell,13,Glioblast,3279,1,1,3279,3279,False
+Braun,Pons,Pons,v3,cell,13,Immune,292,1,1,292,292,False
+Braun,Pons,Pons,v3,cell,13,Neural crest,2,1,0,2,2,False
+Braun,Pons,Pons,v3,cell,13,Neuroblast,190,1,1,190,190,False
+Braun,Pons,Pons,v3,cell,13,Neuron,181,1,1,181,181,False
+Braun,Pons,Pons,v3,cell,13,Neuronal IPC,16,1,0,16,16,False
+Braun,Pons,Pons,v3,cell,13,Oligo,552,1,1,552,552,False
+Braun,Pons,Pons,v3,cell,13,Radial glia,285,1,1,285,285,False
+Braun,Pons,Pons,v3,cell,13,Vascular,440,1,1,440,440,False
+Braun,Pons,Pons,v3,cell,6,Erythrocyte,143,2,2,45,98,False
+Braun,Pons,Pons,v3,cell,6,Fibroblast,16,1,0,16,16,False
+Braun,Pons,Pons,v3,cell,6,Glioblast,2,1,0,2,2,False
+Braun,Pons,Pons,v3,cell,6,Immune,103,2,2,51,52,False
+Braun,Pons,Pons,v3,cell,6,Neuroblast,5184,2,2,1705,3479,False
+Braun,Pons,Pons,v3,cell,6,Neuron,13742,2,2,4327,9415,False
+Braun,Pons,Pons,v3,cell,6,Neuronal IPC,965,2,2,314,651,False
+Braun,Pons,Pons,v3,cell,6,Oligo,1,1,0,1,1,False
+Braun,Pons,Pons,v3,cell,6,Radial glia,5381,2,2,1237,4144,False
+Braun,Pons,Pons,v3,cell,6,Vascular,138,2,2,64,74,False
+Braun,Pons,Pons,v3,cell,8,Erythrocyte,27,1,0,27,27,False
+Braun,Pons,Pons,v3,cell,8,Fibroblast,7,1,0,7,7,False
+Braun,Pons,Pons,v3,cell,8,Glioblast,395,1,1,395,395,False
+Braun,Pons,Pons,v3,cell,8,Immune,37,1,1,37,37,False
+Braun,Pons,Pons,v3,cell,8,Neural crest,2,1,0,2,2,False
+Braun,Pons,Pons,v3,cell,8,Neuroblast,549,1,1,549,549,False
+Braun,Pons,Pons,v3,cell,8,Neuron,1722,1,1,1722,1722,False
+Braun,Pons,Pons,v3,cell,8,Neuronal IPC,43,1,1,43,43,False
+Braun,Pons,Pons,v3,cell,8,Oligo,32,1,1,32,32,False
+Braun,Pons,Pons,v3,cell,8,Radial glia,245,1,1,245,245,False
+Braun,Pons,Pons,v3,cell,8,Vascular,26,1,0,26,26,False
+Braun,Pons/Cereb,Pons,v2,cell,6,Erythrocyte,43,1,1,43,43,False
+Braun,Pons/Cereb,Pons,v2,cell,6,Fibroblast,9,1,0,9,9,False
+Braun,Pons/Cereb,Pons,v2,cell,6,Glioblast,10,1,0,10,10,False
+Braun,Pons/Cereb,Pons,v2,cell,6,Immune,36,1,1,36,36,False
+Braun,Pons/Cereb,Pons,v2,cell,6,Neural crest,16,1,0,16,16,False
+Braun,Pons/Cereb,Pons,v2,cell,6,Neuroblast,3558,1,1,3558,3558,False
+Braun,Pons/Cereb,Pons,v2,cell,6,Neuron,2858,1,1,2858,2858,False
+Braun,Pons/Cereb,Pons,v2,cell,6,Neuronal IPC,920,1,1,920,920,False
+Braun,Pons/Cereb,Pons,v2,cell,6,Radial glia,10119,1,1,10119,10119,False
+Braun,Pons/Cereb,Pons,v2,cell,6,Vascular,63,1,1,63,63,False
+Braun,Pons/Cereb,Pons,v2,cell,9,Erythrocyte,135,1,1,135,135,False
+Braun,Pons/Cereb,Pons,v2,cell,9,Fibroblast,441,1,1,441,441,False
+Braun,Pons/Cereb,Pons,v2,cell,9,Glioblast,3677,1,1,3677,3677,False
+Braun,Pons/Cereb,Pons,v2,cell,9,Immune,131,1,1,131,131,False
+Braun,Pons/Cereb,Pons,v2,cell,9,Neural crest,23,1,0,23,23,False
+Braun,Pons/Cereb,Pons,v2,cell,9,Neuroblast,2405,1,1,2405,2405,False
+Braun,Pons/Cereb,Pons,v2,cell,9,Neuron,7670,1,1,7670,7670,False
+Braun,Pons/Cereb,Pons,v2,cell,9,Neuronal IPC,285,1,1,285,285,False
+Braun,Pons/Cereb,Pons,v2,cell,9,Oligo,92,1,1,92,92,False
+Braun,Pons/Cereb,Pons,v2,cell,9,Radial glia,820,1,1,820,820,False
+Braun,Pons/Cereb,Pons,v2,cell,9,Vascular,177,1,1,177,177,False
+Braun,Pons/Medulla,Hindbrain,v3,cell,12,Erythrocyte,270,1,1,270,270,False
+Braun,Pons/Medulla,Hindbrain,v3,cell,12,Fibroblast,5,1,0,5,5,False
+Braun,Pons/Medulla,Hindbrain,v3,cell,12,Glioblast,5821,1,1,5821,5821,False
+Braun,Pons/Medulla,Hindbrain,v3,cell,12,Immune,413,1,1,413,413,False
+Braun,Pons/Medulla,Hindbrain,v3,cell,12,Neural crest,22,1,0,22,22,False
+Braun,Pons/Medulla,Hindbrain,v3,cell,12,Neuroblast,4051,1,1,4051,4051,False
+Braun,Pons/Medulla,Hindbrain,v3,cell,12,Neuron,907,1,1,907,907,False
+Braun,Pons/Medulla,Hindbrain,v3,cell,12,Neuronal IPC,236,1,1,236,236,False
+Braun,Pons/Medulla,Hindbrain,v3,cell,12,Oligo,867,1,1,867,867,False
+Braun,Pons/Medulla,Hindbrain,v3,cell,12,Radial glia,576,1,1,576,576,False
+Braun,Pons/Medulla,Hindbrain,v3,cell,12,Vascular,614,1,1,614,614,False
+Braun,Striatum,Telencephalon,v2,cell,6,Erythrocyte,41,2,0,18,23,False
+Braun,Striatum,Telencephalon,v2,cell,6,Glioblast,797,2,2,218,579,False
+Braun,Striatum,Telencephalon,v2,cell,6,Immune,29,2,0,13,16,False
+Braun,Striatum,Telencephalon,v2,cell,6,Neuroblast,932,2,2,267,665,False
+Braun,Striatum,Telencephalon,v2,cell,6,Neuron,10614,2,2,5179,5435,False
+Braun,Striatum,Telencephalon,v2,cell,6,Neuronal IPC,1641,2,2,730,911,False
+Braun,Striatum,Telencephalon,v2,cell,6,Oligo,6,2,0,2,4,False
+Braun,Striatum,Telencephalon,v2,cell,6,Radial glia,9303,2,2,4007,5296,False
+Braun,Striatum,Telencephalon,v2,cell,6,Vascular,102,2,2,38,64,False
+Braun,Striatum,Telencephalon,v3,cell,6,Erythrocyte,222,2,1,18,204,False
+Braun,Striatum,Telencephalon,v3,cell,6,Glioblast,69,2,1,1,68,False
+Braun,Striatum,Telencephalon,v3,cell,6,Immune,93,2,1,21,72,False
+Braun,Striatum,Telencephalon,v3,cell,6,Neural crest,5,1,0,5,5,False
+Braun,Striatum,Telencephalon,v3,cell,6,Neuroblast,3436,2,2,1233,2203,False
+Braun,Striatum,Telencephalon,v3,cell,6,Neuron,32035,2,2,15160,16875,False
+Braun,Striatum,Telencephalon,v3,cell,6,Neuronal IPC,4372,2,2,1962,2410,False
+Braun,Striatum,Telencephalon,v3,cell,6,Oligo,8,2,0,4,4,False
+Braun,Striatum,Telencephalon,v3,cell,6,Radial glia,31336,2,2,9763,21573,False
+Braun,Striatum,Telencephalon,v3,cell,6,Vascular,187,2,2,60,127,False
+Braun,Subcortex,Forebrain,v3,cell,12,Erythrocyte,1121,1,1,1121,1121,False
+Braun,Subcortex,Forebrain,v3,cell,12,Fibroblast,17,1,0,17,17,False
+Braun,Subcortex,Forebrain,v3,cell,12,Glioblast,8315,1,1,8315,8315,False
+Braun,Subcortex,Forebrain,v3,cell,12,Immune,220,1,1,220,220,False
+Braun,Subcortex,Forebrain,v3,cell,12,Neural crest,26,1,0,26,26,False
+Braun,Subcortex,Forebrain,v3,cell,12,Neuroblast,1329,1,1,1329,1329,False
+Braun,Subcortex,Forebrain,v3,cell,12,Neuron,11179,1,1,11179,11179,False
+Braun,Subcortex,Forebrain,v3,cell,12,Neuronal IPC,4440,1,1,4440,4440,False
+Braun,Subcortex,Forebrain,v3,cell,12,Oligo,210,1,1,210,210,False
+Braun,Subcortex,Forebrain,v3,cell,12,Radial glia,1304,1,1,1304,1304,False
+Braun,Subcortex,Forebrain,v3,cell,12,Vascular,653,1,1,653,653,False
+Braun,Subcortical forebrain,Forebrain,v2,cell,8,Erythrocyte,16,1,0,16,16,False
+Braun,Subcortical forebrain,Forebrain,v2,cell,8,Glioblast,465,1,1,465,465,False
+Braun,Subcortical forebrain,Forebrain,v2,cell,8,Immune,22,1,0,22,22,False
+Braun,Subcortical forebrain,Forebrain,v2,cell,8,Neuroblast,1975,1,1,1975,1975,False
+Braun,Subcortical forebrain,Forebrain,v2,cell,8,Neuron,5529,1,1,5529,5529,False
+Braun,Subcortical forebrain,Forebrain,v2,cell,8,Neuronal IPC,1661,1,1,1661,1661,False
+Braun,Subcortical forebrain,Forebrain,v2,cell,8,Oligo,11,1,0,11,11,False
+Braun,Subcortical forebrain,Forebrain,v2,cell,8,Radial glia,2088,1,1,2088,2088,False
+Braun,Subcortical forebrain,Forebrain,v2,cell,8,Vascular,37,1,1,37,37,False
+Braun,Subcortical forebrain,Forebrain,v2,cell,9,Erythrocyte,81,1,1,81,81,False
+Braun,Subcortical forebrain,Forebrain,v2,cell,9,Glioblast,1972,1,1,1972,1972,False
+Braun,Subcortical forebrain,Forebrain,v2,cell,9,Immune,36,1,1,36,36,False
+Braun,Subcortical forebrain,Forebrain,v2,cell,9,Neuroblast,877,1,1,877,877,False
+Braun,Subcortical forebrain,Forebrain,v2,cell,9,Neuron,6649,1,1,6649,6649,False
+Braun,Subcortical forebrain,Forebrain,v2,cell,9,Neuronal IPC,2150,1,1,2150,2150,False
+Braun,Subcortical forebrain,Forebrain,v2,cell,9,Oligo,32,1,1,32,32,False
+Braun,Subcortical forebrain,Forebrain,v2,cell,9,Radial glia,1037,1,1,1037,1037,False
+Braun,Subcortical forebrain,Forebrain,v2,cell,9,Vascular,25,1,0,25,25,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,11,Erythrocyte,407,1,1,407,407,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,11,Fibroblast,23,1,0,23,23,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,11,Glioblast,4601,1,1,4601,4601,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,11,Immune,321,1,1,321,321,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,11,Neural crest,21,1,0,21,21,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,11,Neuroblast,679,1,1,679,679,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,11,Neuron,4574,1,1,4574,4574,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,11,Neuronal IPC,2745,1,1,2745,2745,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,11,Oligo,108,1,1,108,108,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,11,Radial glia,909,1,1,909,909,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,11,Vascular,772,1,1,772,772,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,8,Erythrocyte,46,1,1,46,46,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,8,Glioblast,1232,1,1,1232,1232,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,8,Immune,38,1,1,38,38,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,8,Neural crest,1,1,0,1,1,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,8,Neuroblast,2132,1,1,2132,2132,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,8,Neuron,6511,1,1,6511,6511,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,8,Neuronal IPC,1796,1,1,1796,1796,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,8,Oligo,5,1,0,5,5,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,8,Radial glia,2378,1,1,2378,2378,False
+Braun,Subcortical forebrain,Forebrain,v3,cell,8,Vascular,40,1,1,40,40,False
+Braun,Tel/diencephalon,Forebrain,v2,cell,6,Erythrocyte,13,1,0,13,13,False
+Braun,Tel/diencephalon,Forebrain,v2,cell,6,Glioblast,17,1,0,17,17,False
+Braun,Tel/diencephalon,Forebrain,v2,cell,6,Immune,14,1,0,14,14,False
+Braun,Tel/diencephalon,Forebrain,v2,cell,6,Neuroblast,1346,1,1,1346,1346,False
+Braun,Tel/diencephalon,Forebrain,v2,cell,6,Neuron,4798,1,1,4798,4798,False
+Braun,Tel/diencephalon,Forebrain,v2,cell,6,Neuronal IPC,280,1,1,280,280,False
+Braun,Tel/diencephalon,Forebrain,v2,cell,6,Radial glia,10299,1,1,10299,10299,False
+Braun,Tel/diencephalon,Forebrain,v2,cell,6,Vascular,30,1,1,30,30,False
+Braun,Telencephalon,Telencephalon,v2,cell,6,Erythrocyte,15,1,0,15,15,False
+Braun,Telencephalon,Telencephalon,v2,cell,6,Glioblast,94,1,1,94,94,False
+Braun,Telencephalon,Telencephalon,v2,cell,6,Immune,16,1,0,16,16,False
+Braun,Telencephalon,Telencephalon,v2,cell,6,Neuroblast,404,1,1,404,404,False
+Braun,Telencephalon,Telencephalon,v2,cell,6,Neuron,1429,1,1,1429,1429,False
+Braun,Telencephalon,Telencephalon,v2,cell,6,Neuronal IPC,332,1,1,332,332,False
+Braun,Telencephalon,Telencephalon,v2,cell,6,Radial glia,4750,1,1,4750,4750,False
+Braun,Telencephalon,Telencephalon,v2,cell,6,Vascular,12,1,0,12,12,False
+Braun,Thalamus,Diencephalon,v2,cell,6,Erythrocyte,30,1,1,30,30,False
+Braun,Thalamus,Diencephalon,v2,cell,6,Fibroblast,1,1,0,1,1,False
+Braun,Thalamus,Diencephalon,v2,cell,6,Glioblast,16,1,0,16,16,False
+Braun,Thalamus,Diencephalon,v2,cell,6,Immune,10,1,0,10,10,False
+Braun,Thalamus,Diencephalon,v2,cell,6,Neuroblast,1267,1,1,1267,1267,False
+Braun,Thalamus,Diencephalon,v2,cell,6,Neuron,4300,1,1,4300,4300,False
+Braun,Thalamus,Diencephalon,v2,cell,6,Neuronal IPC,605,1,1,605,605,False
+Braun,Thalamus,Diencephalon,v2,cell,6,Radial glia,8177,1,1,8177,8177,False
+Braun,Thalamus,Diencephalon,v2,cell,6,Vascular,31,1,1,31,31,False
+Braun,Thalamus,Diencephalon,v2,cell,8,Erythrocyte,52,3,0,10,23,False
+Braun,Thalamus,Diencephalon,v2,cell,8,Glioblast,734,3,3,150,296,True
+Braun,Thalamus,Diencephalon,v2,cell,8,Immune,55,3,0,15,20,False
+Braun,Thalamus,Diencephalon,v2,cell,8,Neuroblast,6830,3,3,1535,3236,True
+Braun,Thalamus,Diencephalon,v2,cell,8,Neuron,10510,3,3,2490,4432,True
+Braun,Thalamus,Diencephalon,v2,cell,8,Neuronal IPC,8377,3,3,1569,3866,True
+Braun,Thalamus,Diencephalon,v2,cell,8,Oligo,1,1,0,1,1,False
+Braun,Thalamus,Diencephalon,v2,cell,8,Radial glia,11694,3,3,2960,4948,True
+Braun,Thalamus,Diencephalon,v2,cell,8,Vascular,94,3,2,16,42,False
+Braun,Thalamus,Diencephalon,v3,cell,14,Erythrocyte,123,1,1,123,123,False
+Braun,Thalamus,Diencephalon,v3,cell,14,Fibroblast,4,1,0,4,4,False
+Braun,Thalamus,Diencephalon,v3,cell,14,Glioblast,2341,1,1,2341,2341,False
+Braun,Thalamus,Diencephalon,v3,cell,14,Immune,139,1,1,139,139,False
+Braun,Thalamus,Diencephalon,v3,cell,14,Neuron,1425,1,1,1425,1425,False
+Braun,Thalamus,Diencephalon,v3,cell,14,Neuronal IPC,2174,1,1,2174,2174,False
+Braun,Thalamus,Diencephalon,v3,cell,14,Oligo,30,1,1,30,30,False
+Braun,Thalamus,Diencephalon,v3,cell,14,Radial glia,168,1,1,168,168,False
+Braun,Thalamus,Diencephalon,v3,cell,14,Vascular,288,1,1,288,288,False
+Braun,Thalamus,Diencephalon,v3,cell,6,Erythrocyte,70,2,1,19,51,False
+Braun,Thalamus,Diencephalon,v3,cell,6,Glioblast,1,1,0,1,1,False
+Braun,Thalamus,Diencephalon,v3,cell,6,Immune,38,2,0,12,26,False
+Braun,Thalamus,Diencephalon,v3,cell,6,Neuroblast,6016,2,2,2381,3635,False
+Braun,Thalamus,Diencephalon,v3,cell,6,Neuron,13987,2,2,2849,11138,False
+Braun,Thalamus,Diencephalon,v3,cell,6,Neuronal IPC,7323,2,2,1768,5555,False
+Braun,Thalamus,Diencephalon,v3,cell,6,Radial glia,22806,2,2,8949,13857,False
+Braun,Thalamus,Diencephalon,v3,cell,6,Vascular,66,2,1,26,40,False
+Braun,Upper cortex,Telencephalon,v3,cell,11,Erythrocyte,64,1,1,64,64,False
+Braun,Upper cortex,Telencephalon,v3,cell,11,Fibroblast,104,1,1,104,104,False
+Braun,Upper cortex,Telencephalon,v3,cell,11,Glioblast,1980,1,1,1980,1980,False
+Braun,Upper cortex,Telencephalon,v3,cell,11,Immune,51,1,1,51,51,False
+Braun,Upper cortex,Telencephalon,v3,cell,11,Neuroblast,3039,1,1,3039,3039,False
+Braun,Upper cortex,Telencephalon,v3,cell,11,Neuron,5336,1,1,5336,5336,False
+Braun,Upper cortex,Telencephalon,v3,cell,11,Neuronal IPC,1124,1,1,1124,1124,False
+Braun,Upper cortex,Telencephalon,v3,cell,11,Oligo,56,1,1,56,56,False
+Braun,Upper cortex,Telencephalon,v3,cell,11,Radial glia,1692,1,1,1692,1692,False
+Braun,Upper cortex,Telencephalon,v3,cell,11,Vascular,40,1,1,40,40,False
+Braun,Ventral midbrain,Midbrain,v2,cell,8,Erythrocyte,60,1,1,60,60,False
+Braun,Ventral midbrain,Midbrain,v2,cell,8,Glioblast,988,1,1,988,988,False
+Braun,Ventral midbrain,Midbrain,v2,cell,8,Immune,73,1,1,73,73,False
+Braun,Ventral midbrain,Midbrain,v2,cell,8,Neuroblast,1236,1,1,1236,1236,False
+Braun,Ventral midbrain,Midbrain,v2,cell,8,Neuron,6911,1,1,6911,6911,False
+Braun,Ventral midbrain,Midbrain,v2,cell,8,Neuronal IPC,230,1,1,230,230,False
+Braun,Ventral midbrain,Midbrain,v2,cell,8,Oligo,3,1,0,3,3,False
+Braun,Ventral midbrain,Midbrain,v2,cell,8,Radial glia,2898,1,1,2898,2898,False
+Braun,Ventral midbrain,Midbrain,v2,cell,8,Vascular,90,1,1,90,90,False
+Braun,Ventral midbrain,Midbrain,v3,cell,14,Erythrocyte,152,1,1,152,152,False
+Braun,Ventral midbrain,Midbrain,v3,cell,14,Fibroblast,120,1,1,120,120,False
+Braun,Ventral midbrain,Midbrain,v3,cell,14,Glioblast,2377,1,1,2377,2377,False
+Braun,Ventral midbrain,Midbrain,v3,cell,14,Immune,396,1,1,396,396,False
+Braun,Ventral midbrain,Midbrain,v3,cell,14,Neural crest,1,1,0,1,1,False
+Braun,Ventral midbrain,Midbrain,v3,cell,14,Neuroblast,13,1,0,13,13,False
+Braun,Ventral midbrain,Midbrain,v3,cell,14,Neuron,53,1,1,53,53,False
+Braun,Ventral midbrain,Midbrain,v3,cell,14,Oligo,472,1,1,472,472,False
+Braun,Ventral midbrain,Midbrain,v3,cell,14,Radial glia,198,1,1,198,198,False
+Braun,Ventral midbrain,Midbrain,v3,cell,14,Vascular,529,1,1,529,529,False

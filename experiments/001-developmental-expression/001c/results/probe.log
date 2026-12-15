@@ -1,0 +1,8 @@
+['X', 'layers', 'obs', 'obsm', 'obsp', 'raw', 'uns', 'var', 'varm', 'varp']
+obs ['PMI', '_index', 'assay', 'assay_ontology_term_id', 'cell_type', 'cell_type_ontology_term_id', 'dataset', 'development_stage', 'development_stage_ontology_term_id', 'disease', 'disease_ontology_term_id', 'donor_id', 'is_primary_data', 'observation_joinid', 'region', 'sample', 'self_reported_ethnicity', 'self_reported_ethnicity_ontology_term_id', 'sex', 'sex_ontology_term_id', 'suspension_type', 'tissue', 'tissue_ontology_term_id', 'tissue_type']
+raw ['X', 'var', 'varm']
+X ['data', 'indices', 'indptr']
+layers []
+seconds 9.33 peak_KiB 45552 cumulative_reserved 16558431
+['shoji']
+seconds 1.34 peak_KiB 45508 cumulative_reserved 17607007

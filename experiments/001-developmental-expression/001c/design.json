@@ -1,0 +1,14 @@
+{
+  "panel": "../config.json",
+  "min_labels": 3,
+  "min_rows": 30,
+  "cohort": "Ramos",
+  "seeds": [1, 2],
+  "cap": 200,
+  "total": 200000,
+  "thin_seed": 3,
+  "depth": 250,
+  "breadth": [0.05, 0.1, 0.2],
+  "post_fertilization_edges": [14,19,24,29,34,37],
+  "pcw_edges_left_inclusive": [5,10,15]
+}
