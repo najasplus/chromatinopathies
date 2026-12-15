@@ -1,0 +1,1489 @@
+resolution,stage,mode,gene,cell_type,n,depth,detection,cpm
+band,15-19,alternate,ARID1B,astrocyte,150,1848.0,0.7533333333333333,741.2392927984155
+band,15-19,alternate,ARID1B,astrocyte,200,3272.0,0.76,627.8635207208581
+band,15-19,alternate,ARID1B,astrocyte,157,1868.0,0.7643312101910829,958.9301006620208
+band,15-19,alternate,ARID1B,astrocyte,69,4586.0,0.8840579710144928,1039.4183968222653
+band,15-19,alternate,ARID1B,astrocyte,54,8393.0,0.9259259259259259,887.4246935393488
+band,15-19,alternate,ARID1B,microglial cell,49,1625.0,0.5510204081632653,793.5177423861414
+band,15-19,alternate,ARID1B,microglial cell,120,2357.5,0.6416666666666667,566.7436856803616
+band,15-19,alternate,ARID1B,microglial cell,48,6235.5,0.9166666666666666,869.4319292593998
+band,15-19,alternate,ARID1B,microglial cell,64,2505.5,0.921875,850.7694321347768
+band,15-19,alternate,ARID1B,microglial cell,44,4658.5,0.9318181818181818,861.4012358329021
+band,15-19,alternate,ARID1B,neural cell,200,3285.5,0.685,684.6001056504488
+band,15-19,alternate,ARID1B,neural cell,200,1841.5,0.695,680.5312138759116
+band,15-19,alternate,ARID1B,neural cell,200,2035.0,0.755,683.083568978084
+band,15-19,alternate,ARID1B,neural cell,200,2581.5,0.825,928.8974080966302
+band,15-19,alternate,ARID1B,neural cell,200,6871.0,0.865,785.6175446158923
+band,15-19,alternate,ARID1B,oligodendrocyte precursor cell,99,2302.0,0.6666666666666666,633.7281651841269
+band,15-19,alternate,ARID1B,oligodendrocyte precursor cell,200,2980.0,0.73,622.608417285997
+band,15-19,alternate,ARID1B,oligodendrocyte precursor cell,128,2768.0,0.8515625,810.0636160050734
+band,15-19,alternate,ARID1B,oligodendrocyte precursor cell,95,5356.0,0.9263157894736842,840.7063173961061
+band,15-19,alternate,ARID1B,oligodendrocyte precursor cell,50,8967.5,0.96,753.1227408834895
+band,15-19,alternate,CHD8,astrocyte,157,1868.0,0.20382165605095542,115.37929018660677
+band,15-19,alternate,CHD8,astrocyte,150,1848.0,0.22666666666666666,124.52820119013381
+band,15-19,alternate,CHD8,astrocyte,69,4586.0,0.3333333333333333,91.28036912603463
+band,15-19,alternate,CHD8,astrocyte,200,3272.0,0.35,130.74815182039563
+band,15-19,alternate,CHD8,astrocyte,54,8393.0,0.5185185185185185,117.65855487375636
+band,15-19,alternate,CHD8,microglial cell,120,2357.5,0.20833333333333334,79.49798305923626
+band,15-19,alternate,CHD8,microglial cell,64,2505.5,0.265625,93.49114638843702
+band,15-19,alternate,CHD8,microglial cell,49,1625.0,0.32653061224489793,189.9972059234423
+band,15-19,alternate,CHD8,microglial cell,44,4658.5,0.36363636363636365,83.3614099193131
+band,15-19,alternate,CHD8,microglial cell,48,6235.5,0.4791666666666667,108.0507888963994
+band,15-19,alternate,CHD8,neural cell,200,2035.0,0.195,101.12689708334764
+band,15-19,alternate,CHD8,neural cell,200,1841.5,0.25,86.56463581591831
+band,15-19,alternate,CHD8,neural cell,200,2581.5,0.285,114.94717090158969
+band,15-19,alternate,CHD8,neural cell,200,3285.5,0.29,93.4386630685072
+band,15-19,alternate,CHD8,neural cell,200,6871.0,0.49,111.75592505966968
+band,15-19,alternate,CHD8,oligodendrocyte precursor cell,128,2768.0,0.2265625,89.18131552349432
+band,15-19,alternate,CHD8,oligodendrocyte precursor cell,99,2302.0,0.2727272727272727,130.58640979551706
+band,15-19,alternate,CHD8,oligodendrocyte precursor cell,200,2980.0,0.32,112.58496434583388
+band,15-19,alternate,CHD8,oligodendrocyte precursor cell,95,5356.0,0.3368421052631579,65.14698400486431
+band,15-19,alternate,CHD8,oligodendrocyte precursor cell,50,8967.5,0.62,100.68485840688362
+band,15-19,alternate,CREBBP,astrocyte,157,1868.0,0.5477707006369427,399.9815393135701
+band,15-19,alternate,CREBBP,astrocyte,150,1848.0,0.56,456.603404363824
+band,15-19,alternate,CREBBP,astrocyte,200,3272.0,0.58,333.680179124968
+band,15-19,alternate,CREBBP,astrocyte,69,4586.0,0.5942028985507246,238.50677094221953
+band,15-19,alternate,CREBBP,astrocyte,54,8393.0,0.8333333333333334,279.18979122586256
+band,15-19,alternate,CREBBP,microglial cell,120,2357.5,0.4083333333333333,235.9294981112818
+band,15-19,alternate,CREBBP,microglial cell,49,1625.0,0.4489795918367347,402.3470243084661
+band,15-19,alternate,CREBBP,microglial cell,64,2505.5,0.5,289.8225538041547
+band,15-19,alternate,CREBBP,microglial cell,44,4658.5,0.6363636363636364,232.7172693580824
+band,15-19,alternate,CREBBP,microglial cell,48,6235.5,0.7916666666666666,248.76809536612885
+band,15-19,alternate,CREBBP,neural cell,200,1841.5,0.415,210.41865321407835
+band,15-19,alternate,CREBBP,neural cell,200,3285.5,0.495,212.78111391838272
+band,15-19,alternate,CREBBP,neural cell,200,2035.0,0.495,311.01290989784275
+band,15-19,alternate,CREBBP,neural cell,200,2581.5,0.525,271.8345257807864
+band,15-19,alternate,CREBBP,neural cell,200,6871.0,0.725,246.12912066712965
+band,15-19,alternate,CREBBP,oligodendrocyte precursor cell,99,2302.0,0.5252525252525253,303.42136393664254
+band,15-19,alternate,CREBBP,oligodendrocyte precursor cell,200,2980.0,0.56,274.0019614199812
+band,15-19,alternate,CREBBP,oligodendrocyte precursor cell,128,2768.0,0.59375,336.9071919776452
+band,15-19,alternate,CREBBP,oligodendrocyte precursor cell,95,5356.0,0.631578947368421,204.74766401528782
+band,15-19,alternate,CREBBP,oligodendrocyte precursor cell,50,8967.5,0.78,247.68475168093372
+band,15-19,alternate,EHMT1,astrocyte,150,1848.0,0.6,480.32306173337327
+band,15-19,alternate,EHMT1,astrocyte,200,3272.0,0.61,344.5758584433343
+band,15-19,alternate,EHMT1,astrocyte,157,1868.0,0.6242038216560509,502.5409083683317
+band,15-19,alternate,EHMT1,astrocyte,69,4586.0,0.7681159420289855,415.1784531216414
+band,15-19,alternate,EHMT1,astrocyte,54,8393.0,0.8148148148148148,317.079834320801
+band,15-19,alternate,EHMT1,microglial cell,120,2357.5,0.55,425.698877026878
+band,15-19,alternate,EHMT1,microglial cell,49,1625.0,0.6122448979591837,491.75747415479185
+band,15-19,alternate,EHMT1,microglial cell,64,2505.5,0.71875,560.9468783306221
+band,15-19,alternate,EHMT1,microglial cell,44,4658.5,0.7272727272727273,361.2327763170234
+band,15-19,alternate,EHMT1,microglial cell,48,6235.5,0.8125,344.25483904201667
+band,15-19,alternate,EHMT1,neural cell,200,1841.5,0.45,275.6750709830014
+band,15-19,alternate,EHMT1,neural cell,200,3285.5,0.53,296.9684242078298
+band,15-19,alternate,EHMT1,neural cell,200,2035.0,0.61,494.1861574450385
+band,15-19,alternate,EHMT1,neural cell,200,2581.5,0.66,520.3689493517911
+band,15-19,alternate,EHMT1,neural cell,200,6871.0,0.74,367.1980394817718
+band,15-19,alternate,EHMT1,oligodendrocyte precursor cell,200,2980.0,0.52,288.92286030918814
+band,15-19,alternate,EHMT1,oligodendrocyte precursor cell,99,2302.0,0.6262626262626263,510.82330890599314
+band,15-19,alternate,EHMT1,oligodendrocyte precursor cell,128,2768.0,0.703125,463.24738896926215
+band,15-19,alternate,EHMT1,oligodendrocyte precursor cell,95,5356.0,0.7368421052631579,271.44576668693463
+band,15-19,alternate,EHMT1,oligodendrocyte precursor cell,50,8967.5,0.86,233.58887150397
+band,15-19,alternate,KDM6A,astrocyte,150,1848.0,0.41333333333333333,287.60084560578525
+band,15-19,alternate,KDM6A,astrocyte,157,1868.0,0.5031847133757962,420.4934131245225
+band,15-19,alternate,KDM6A,astrocyte,200,3272.0,0.53,336.4040989545596
+band,15-19,alternate,KDM6A,astrocyte,54,8393.0,0.7592592592592593,327.0508982931533
+band,15-19,alternate,KDM6A,astrocyte,69,4586.0,0.8260869565217391,591.8501353010632
+band,15-19,alternate,KDM6A,microglial cell,120,2357.5,0.475,287.2185194398213
+band,15-19,alternate,KDM6A,microglial cell,49,1625.0,0.5102040816326531,368.8181056160939
+band,15-19,alternate,KDM6A,microglial cell,64,2505.5,0.59375,350.5917989566388
+band,15-19,alternate,KDM6A,microglial cell,48,6235.5,0.8333333333333334,324.1523666891982
+band,15-19,alternate,KDM6A,microglial cell,44,4658.5,0.8409090909090909,566.1629090353348
+band,15-19,alternate,KDM6A,neural cell,200,2035.0,0.265,125.93160768869707
+band,15-19,alternate,KDM6A,neural cell,200,1841.5,0.37,181.11985339945983
+band,15-19,alternate,KDM6A,neural cell,200,2581.5,0.435,208.14757974071645
+band,15-19,alternate,KDM6A,neural cell,200,3285.5,0.53,307.1449122647959
+band,15-19,alternate,KDM6A,neural cell,200,6871.0,0.63,200.89457957154906
+band,15-19,alternate,KDM6A,oligodendrocyte precursor cell,99,2302.0,0.30303030303030304,192.03883793458388
+band,15-19,alternate,KDM6A,oligodendrocyte precursor cell,200,2980.0,0.48,248.22949970226026
+band,15-19,alternate,KDM6A,oligodendrocyte precursor cell,128,2768.0,0.5390625,287.362016686815
+band,15-19,alternate,KDM6A,oligodendrocyte precursor cell,95,5356.0,0.7789473684210526,356.7572933599712
+band,15-19,alternate,KDM6A,oligodendrocyte precursor cell,50,8967.5,0.78,181.23274513239053
+band,15-19,alternate,KMT2D,astrocyte,157,1868.0,0.08280254777070063,38.45976339553559
+band,15-19,alternate,KMT2D,astrocyte,150,1848.0,0.08666666666666667,44.47435756790493
+band,15-19,alternate,KMT2D,astrocyte,200,3272.0,0.12,34.04899786989469
+band,15-19,alternate,KMT2D,astrocyte,69,4586.0,0.17391304347826086,44.16792054485547
+band,15-19,alternate,KMT2D,astrocyte,54,8393.0,0.2962962962962963,35.89583030046804
+band,15-19,alternate,KMT2D,microglial cell,49,1625.0,0.12244897959183673,67.05783738474435
+band,15-19,alternate,KMT2D,microglial cell,64,2505.5,0.171875,65.44380247190591
+band,15-19,alternate,KMT2D,microglial cell,120,2357.5,0.175,66.67572772710137
+band,15-19,alternate,KMT2D,microglial cell,44,4658.5,0.29545454545454547,48.62748911959931
+band,15-19,alternate,KMT2D,microglial cell,48,6235.5,0.4583333333333333,72.87146227896703
+band,15-19,alternate,KMT2D,neural cell,200,1841.5,0.085,26.635272558744095
+band,15-19,alternate,KMT2D,neural cell,200,2581.5,0.085,31.066802946375592
+band,15-19,alternate,KMT2D,neural cell,200,2035.0,0.11,41.97720256289902
+band,15-19,alternate,KMT2D,neural cell,200,3285.5,0.125,36.08027583833446
+band,15-19,alternate,KMT2D,neural cell,200,6871.0,0.205,31.930264302762765
+band,15-19,alternate,KMT2D,oligodendrocyte precursor cell,128,2768.0,0.109375,34.68162270358113
+band,15-19,alternate,KMT2D,oligodendrocyte precursor cell,200,2980.0,0.13,39.33691525336364
+band,15-19,alternate,KMT2D,oligodendrocyte precursor cell,99,2302.0,0.18181818181818182,76.81553517383355
+band,15-19,alternate,KMT2D,oligodendrocyte precursor cell,95,5356.0,0.23157894736842105,38.77796666956209
+band,15-19,alternate,KMT2D,oligodendrocyte precursor cell,50,8967.5,0.32,40.27394336275345
+band,15-19,alternate,NSD1,astrocyte,200,3272.0,0.525,250.60062432242495
+band,15-19,alternate,NSD1,astrocyte,150,1848.0,0.5466666666666666,415.0940039671127
+band,15-19,alternate,NSD1,astrocyte,69,4586.0,0.6376811594202898,285.61921952339867
+band,15-19,alternate,NSD1,astrocyte,157,1868.0,0.643312101910828,505.10489259470074
+band,15-19,alternate,NSD1,astrocyte,54,8393.0,0.8703703703703703,259.24766328115805
+band,15-19,alternate,NSD1,microglial cell,44,4658.5,0.45454545454545453,152.82925151874068
+band,15-19,alternate,NSD1,microglial cell,120,2357.5,0.49166666666666664,287.2185194398213
+band,15-19,alternate,NSD1,microglial cell,49,1625.0,0.5306122448979592,491.75747415479185
+band,15-19,alternate,NSD1,microglial cell,64,2505.5,0.578125,350.5917989566388
+band,15-19,alternate,NSD1,microglial cell,48,6235.5,0.8541666666666666,321.63955764509586
+band,15-19,alternate,NSD1,neural cell,200,1841.5,0.445,278.33859823887576
+band,15-19,alternate,NSD1,neural cell,200,3285.5,0.495,204.4548964172286
+band,15-19,alternate,NSD1,neural cell,200,2035.0,0.505,316.73707388369263
+band,15-19,alternate,NSD1,neural cell,200,2581.5,0.525,368.14161491455076
+band,15-19,alternate,NSD1,neural cell,200,6871.0,0.675,287.3723787248649
+band,15-19,alternate,NSD1,oligodendrocyte precursor cell,99,2302.0,0.494949494949495,349.5106850409427
+band,15-19,alternate,NSD1,oligodendrocyte precursor cell,200,2980.0,0.515,268.5761800057242
+band,15-19,alternate,NSD1,oligodendrocyte precursor cell,128,2768.0,0.5625,279.9302403931905
+band,15-19,alternate,NSD1,oligodendrocyte precursor cell,95,5356.0,0.6526315789473685,229.56556268380757
+band,15-19,alternate,NSD1,oligodendrocyte precursor cell,50,8967.5,0.88,318.16415256575226
+band,15-19,alternate,SETD5,astrocyte,157,1868.0,0.4968152866242038,351.2658390125584
+band,15-19,alternate,SETD5,astrocyte,150,1848.0,0.5333333333333333,435.84870416546835
+band,15-19,alternate,SETD5,astrocyte,200,3272.0,0.785,524.3545671963783
+band,15-19,alternate,SETD5,astrocyte,69,4586.0,0.8260869565217391,686.0750324634216
+band,15-19,alternate,SETD5,astrocyte,54,8393.0,0.8333333333333334,460.6631555226732
+band,15-19,alternate,SETD5,microglial cell,49,1625.0,0.3469387755102041,234.7024308466052
+band,15-19,alternate,SETD5,microglial cell,64,2505.5,0.40625,191.65685009629587
+band,15-19,alternate,SETD5,microglial cell,120,2357.5,0.5416666666666666,294.9118726391022
+band,15-19,alternate,SETD5,microglial cell,48,6235.5,0.8125,306.562703380482
+band,15-19,alternate,SETD5,microglial cell,44,4658.5,0.8409090909090909,309.13189511745276
+band,15-19,alternate,SETD5,neural cell,200,2035.0,0.375,209.8860128144951
+band,15-19,alternate,SETD5,neural cell,200,2581.5,0.44,240.76772283441085
+band,15-19,alternate,SETD5,neural cell,200,1841.5,0.475,265.0209619595037
+band,15-19,alternate,SETD5,neural cell,200,3285.5,0.545,283.0913950392396
+band,15-19,alternate,SETD5,neural cell,200,6871.0,0.695,248.12476218605232
+band,15-19,alternate,SETD5,oligodendrocyte precursor cell,99,2302.0,0.6161616161616161,441.68932724954294
+band,15-19,alternate,SETD5,oligodendrocyte precursor cell,128,2768.0,0.71875,517.7470817891754
+band,15-19,alternate,SETD5,oligodendrocyte precursor cell,200,2980.0,0.77,678.2226767821318
+band,15-19,alternate,SETD5,oligodendrocyte precursor cell,95,5356.0,0.8631578947368421,469.9889560350925
+band,15-19,alternate,SETD5,oligodendrocyte precursor cell,50,8967.5,0.94,499.39689769814277
+band,15-19,main,ARID1B,astrocyte,200,3390.0,0.735,624.2156064459169
+band,15-19,main,ARID1B,astrocyte,150,1848.0,0.7533333333333333,741.2392927984155
+band,15-19,main,ARID1B,astrocyte,157,1868.0,0.7643312101910829,958.9301006620208
+band,15-19,main,ARID1B,astrocyte,69,4586.0,0.8840579710144928,1039.4183968222653
+band,15-19,main,ARID1B,astrocyte,54,8393.0,0.9259259259259259,887.4246935393488
+band,15-19,main,ARID1B,microglial cell,49,1625.0,0.5510204081632653,793.5177423861414
+band,15-19,main,ARID1B,microglial cell,120,2357.5,0.6416666666666667,566.7436856803616
+band,15-19,main,ARID1B,microglial cell,48,6235.5,0.9166666666666666,869.4319292593998
+band,15-19,main,ARID1B,microglial cell,64,2505.5,0.921875,850.7694321347768
+band,15-19,main,ARID1B,microglial cell,44,4658.5,0.9318181818181818,861.4012358329021
+band,15-19,main,ARID1B,neural cell,200,3167.5,0.685,743.4966955136595
+band,15-19,main,ARID1B,neural cell,200,2249.0,0.705,670.1676722284378
+band,15-19,main,ARID1B,neural cell,200,2447.5,0.765,667.3211692371727
+band,15-19,main,ARID1B,neural cell,200,6490.5,0.855,795.3382727516818
+band,15-19,main,ARID1B,neural cell,200,2566.0,0.885,844.8694333403988
+band,15-19,main,ARID1B,oligodendrocyte precursor cell,99,2302.0,0.6666666666666666,633.7281651841269
+band,15-19,main,ARID1B,oligodendrocyte precursor cell,200,3161.5,0.775,692.9658162672757
+band,15-19,main,ARID1B,oligodendrocyte precursor cell,128,2768.0,0.8515625,810.0636160050734
+band,15-19,main,ARID1B,oligodendrocyte precursor cell,95,5356.0,0.9263157894736842,840.7063173961061
+band,15-19,main,ARID1B,oligodendrocyte precursor cell,50,8967.5,0.96,753.1227408834895
+band,15-19,main,CHD8,astrocyte,157,1868.0,0.20382165605095542,115.37929018660677
+band,15-19,main,CHD8,astrocyte,150,1848.0,0.22666666666666666,124.52820119013381
+band,15-19,main,CHD8,astrocyte,200,3390.0,0.305,114.81344135474582
+band,15-19,main,CHD8,astrocyte,69,4586.0,0.3333333333333333,91.28036912603463
+band,15-19,main,CHD8,astrocyte,54,8393.0,0.5185185185185185,117.65855487375636
+band,15-19,main,CHD8,microglial cell,120,2357.5,0.20833333333333334,79.49798305923626
+band,15-19,main,CHD8,microglial cell,64,2505.5,0.265625,93.49114638843702
+band,15-19,main,CHD8,microglial cell,49,1625.0,0.32653061224489793,189.9972059234423
+band,15-19,main,CHD8,microglial cell,44,4658.5,0.36363636363636365,83.3614099193131
+band,15-19,main,CHD8,microglial cell,48,6235.5,0.4791666666666667,108.0507888963994
+band,15-19,main,CHD8,neural cell,200,2249.0,0.22,107.97145830347054
+band,15-19,main,CHD8,neural cell,200,2566.0,0.28,119.41617432373128
+band,15-19,main,CHD8,neural cell,200,3167.5,0.285,91.6639761592183
+band,15-19,main,CHD8,neural cell,200,2447.5,0.305,97.27054331253704
+band,15-19,main,CHD8,neural cell,200,6490.5,0.405,95.06324245480867
+band,15-19,main,CHD8,oligodendrocyte precursor cell,128,2768.0,0.2265625,89.18131552349432
+band,15-19,main,CHD8,oligodendrocyte precursor cell,99,2302.0,0.2727272727272727,130.58640979551706
+band,15-19,main,CHD8,oligodendrocyte precursor cell,200,3161.5,0.325,113.55864400655543
+band,15-19,main,CHD8,oligodendrocyte precursor cell,95,5356.0,0.3368421052631579,65.14698400486431
+band,15-19,main,CHD8,oligodendrocyte precursor cell,50,8967.5,0.62,100.68485840688362
+band,15-19,main,CREBBP,astrocyte,157,1868.0,0.5477707006369427,399.9815393135701
+band,15-19,main,CREBBP,astrocyte,200,3390.0,0.555,328.6039873256518
+band,15-19,main,CREBBP,astrocyte,150,1848.0,0.56,456.603404363824
+band,15-19,main,CREBBP,astrocyte,69,4586.0,0.5942028985507246,238.50677094221953
+band,15-19,main,CREBBP,astrocyte,54,8393.0,0.8333333333333334,279.18979122586256
+band,15-19,main,CREBBP,microglial cell,120,2357.5,0.4083333333333333,235.9294981112818
+band,15-19,main,CREBBP,microglial cell,49,1625.0,0.4489795918367347,402.3470243084661
+band,15-19,main,CREBBP,microglial cell,64,2505.5,0.5,289.8225538041547
+band,15-19,main,CREBBP,microglial cell,44,4658.5,0.6363636363636364,232.7172693580824
+band,15-19,main,CREBBP,microglial cell,48,6235.5,0.7916666666666666,248.76809536612885
+band,15-19,main,CREBBP,neural cell,200,3167.5,0.455,221.0120314061152
+band,15-19,main,CREBBP,neural cell,200,2249.0,0.465,310.8833368393031
+band,15-19,main,CREBBP,neural cell,200,2447.5,0.49,202.45845642958292
+band,15-19,main,CREBBP,neural cell,200,2566.0,0.58,279.13530748172184
+band,15-19,main,CREBBP,neural cell,200,6490.5,0.68,259.0654775295168
+band,15-19,main,CREBBP,oligodendrocyte precursor cell,99,2302.0,0.5252525252525253,303.42136393664254
+band,15-19,main,CREBBP,oligodendrocyte precursor cell,200,3161.5,0.53,240.02167937749215
+band,15-19,main,CREBBP,oligodendrocyte precursor cell,128,2768.0,0.59375,336.9071919776452
+band,15-19,main,CREBBP,oligodendrocyte precursor cell,95,5356.0,0.631578947368421,204.74766401528782
+band,15-19,main,CREBBP,oligodendrocyte precursor cell,50,8967.5,0.78,247.68475168093372
+band,15-19,main,EHMT1,astrocyte,150,1848.0,0.6,480.32306173337327
+band,15-19,main,EHMT1,astrocyte,157,1868.0,0.6242038216560509,502.5409083683317
+band,15-19,main,EHMT1,astrocyte,200,3390.0,0.64,327.2842925974364
+band,15-19,main,EHMT1,astrocyte,69,4586.0,0.7681159420289855,415.1784531216414
+band,15-19,main,EHMT1,astrocyte,54,8393.0,0.8148148148148148,317.079834320801
+band,15-19,main,EHMT1,microglial cell,120,2357.5,0.55,425.698877026878
+band,15-19,main,EHMT1,microglial cell,49,1625.0,0.6122448979591837,491.75747415479185
+band,15-19,main,EHMT1,microglial cell,64,2505.5,0.71875,560.9468783306221
+band,15-19,main,EHMT1,microglial cell,44,4658.5,0.7272727272727273,361.2327763170234
+band,15-19,main,EHMT1,microglial cell,48,6235.5,0.8125,344.25483904201667
+band,15-19,main,EHMT1,neural cell,200,2447.5,0.455,270.32162618251573
+band,15-19,main,EHMT1,neural cell,200,3167.5,0.52,305.5465871973943
+band,15-19,main,EHMT1,neural cell,200,2249.0,0.645,489.59471610021984
+band,15-19,main,EHMT1,neural cell,200,2566.0,0.705,494.08442126443816
+band,15-19,main,EHMT1,neural cell,200,6490.5,0.725,407.1028932606692
+band,15-19,main,EHMT1,oligodendrocyte precursor cell,200,3161.5,0.545,301.9627579265224
+band,15-19,main,EHMT1,oligodendrocyte precursor cell,99,2302.0,0.6262626262626263,510.82330890599314
+band,15-19,main,EHMT1,oligodendrocyte precursor cell,128,2768.0,0.703125,463.24738896926215
+band,15-19,main,EHMT1,oligodendrocyte precursor cell,95,5356.0,0.7368421052631579,271.44576668693463
+band,15-19,main,EHMT1,oligodendrocyte precursor cell,50,8967.5,0.86,233.58887150397
+band,15-19,main,KDM6A,astrocyte,150,1848.0,0.41333333333333333,287.60084560578525
+band,15-19,main,KDM6A,astrocyte,157,1868.0,0.5031847133757962,420.4934131245225
+band,15-19,main,KDM6A,astrocyte,200,3390.0,0.545,312.7676505870662
+band,15-19,main,KDM6A,astrocyte,54,8393.0,0.7592592592592593,327.0508982931533
+band,15-19,main,KDM6A,astrocyte,69,4586.0,0.8260869565217391,591.8501353010632
+band,15-19,main,KDM6A,microglial cell,120,2357.5,0.475,287.2185194398213
+band,15-19,main,KDM6A,microglial cell,49,1625.0,0.5102040816326531,368.8181056160939
+band,15-19,main,KDM6A,microglial cell,64,2505.5,0.59375,350.5917989566388
+band,15-19,main,KDM6A,microglial cell,48,6235.5,0.8333333333333334,324.1523666891982
+band,15-19,main,KDM6A,microglial cell,44,4658.5,0.8409090909090909,566.1629090353348
+band,15-19,main,KDM6A,neural cell,200,2249.0,0.255,130.31038071108514
+band,15-19,main,KDM6A,neural cell,200,2447.5,0.385,152.69213194409883
+band,15-19,main,KDM6A,neural cell,200,2566.0,0.465,250.77396607983567
+band,15-19,main,KDM6A,neural cell,200,3167.5,0.535,311.6575189413422
+band,15-19,main,KDM6A,neural cell,200,6490.5,0.58,185.04676966394055
+band,15-19,main,KDM6A,oligodendrocyte precursor cell,99,2302.0,0.30303030303030304,192.03883793458388
+band,15-19,main,KDM6A,oligodendrocyte precursor cell,200,3161.5,0.47,223.24597060379648
+band,15-19,main,KDM6A,oligodendrocyte precursor cell,128,2768.0,0.5390625,287.362016686815
+band,15-19,main,KDM6A,oligodendrocyte precursor cell,95,5356.0,0.7789473684210526,356.7572933599712
+band,15-19,main,KDM6A,oligodendrocyte precursor cell,50,8967.5,0.78,181.23274513239053
+band,15-19,main,KMT2D,astrocyte,157,1868.0,0.08280254777070063,38.45976339553559
+band,15-19,main,KMT2D,astrocyte,150,1848.0,0.08666666666666667,44.47435756790493
+band,15-19,main,KMT2D,astrocyte,200,3390.0,0.1,29.03328402074032
+band,15-19,main,KMT2D,astrocyte,69,4586.0,0.17391304347826086,44.16792054485547
+band,15-19,main,KMT2D,astrocyte,54,8393.0,0.2962962962962963,35.89583030046804
+band,15-19,main,KMT2D,microglial cell,49,1625.0,0.12244897959183673,67.05783738474435
+band,15-19,main,KMT2D,microglial cell,64,2505.5,0.171875,65.44380247190591
+band,15-19,main,KMT2D,microglial cell,120,2357.5,0.175,66.67572772710137
+band,15-19,main,KMT2D,microglial cell,44,4658.5,0.29545454545454547,48.62748911959931
+band,15-19,main,KMT2D,microglial cell,48,6235.5,0.4583333333333333,72.87146227896703
+band,15-19,main,KMT2D,neural cell,200,2447.5,0.095,23.752109413526487
+band,15-19,main,KMT2D,neural cell,200,2249.0,0.105,40.95469108062676
+band,15-19,main,KMT2D,neural cell,200,2566.0,0.11,37.31755447616602
+band,15-19,main,KMT2D,neural cell,200,6490.5,0.135,23.221555408808225
+band,15-19,main,KMT2D,neural cell,200,3167.5,0.145,33.61012459171337
+band,15-19,main,KMT2D,oligodendrocyte precursor cell,128,2768.0,0.109375,34.68162270358113
+band,15-19,main,KMT2D,oligodendrocyte precursor cell,200,3161.5,0.125,36.132295820267636
+band,15-19,main,KMT2D,oligodendrocyte precursor cell,99,2302.0,0.18181818181818182,76.81553517383355
+band,15-19,main,KMT2D,oligodendrocyte precursor cell,95,5356.0,0.23157894736842105,38.77796666956209
+band,15-19,main,KMT2D,oligodendrocyte precursor cell,50,8967.5,0.32,40.27394336275345
+band,15-19,main,NSD1,astrocyte,200,3390.0,0.51,270.53741928417116
+band,15-19,main,NSD1,astrocyte,150,1848.0,0.5466666666666666,415.0940039671127
+band,15-19,main,NSD1,astrocyte,69,4586.0,0.6376811594202898,285.61921952339867
+band,15-19,main,NSD1,astrocyte,157,1868.0,0.643312101910828,505.10489259470074
+band,15-19,main,NSD1,astrocyte,54,8393.0,0.8703703703703703,259.24766328115805
+band,15-19,main,NSD1,microglial cell,44,4658.5,0.45454545454545453,152.82925151874068
+band,15-19,main,NSD1,microglial cell,120,2357.5,0.49166666666666664,287.2185194398213
+band,15-19,main,NSD1,microglial cell,49,1625.0,0.5306122448979592,491.75747415479185
+band,15-19,main,NSD1,microglial cell,64,2505.5,0.578125,350.5917989566388
+band,15-19,main,NSD1,microglial cell,48,6235.5,0.8541666666666666,321.63955764509586
+band,15-19,main,NSD1,neural cell,200,2447.5,0.41,185.4926639913497
+band,15-19,main,NSD1,neural cell,200,2249.0,0.45,312.74491370660434
+band,15-19,main,NSD1,neural cell,200,3167.5,0.505,251.56669012585465
+band,15-19,main,NSD1,neural cell,200,2566.0,0.525,306.0039467045614
+band,15-19,main,NSD1,neural cell,200,6490.5,0.65,254.71143589036524
+band,15-19,main,NSD1,oligodendrocyte precursor cell,99,2302.0,0.494949494949495,349.5106850409427
+band,15-19,main,NSD1,oligodendrocyte precursor cell,200,3161.5,0.555,264.5400229698166
+band,15-19,main,NSD1,oligodendrocyte precursor cell,128,2768.0,0.5625,279.9302403931905
+band,15-19,main,NSD1,oligodendrocyte precursor cell,95,5356.0,0.6526315789473685,229.56556268380757
+band,15-19,main,NSD1,oligodendrocyte precursor cell,50,8967.5,0.88,318.16415256575226
+band,15-19,main,SETD5,astrocyte,157,1868.0,0.4968152866242038,351.2658390125584
+band,15-19,main,SETD5,astrocyte,150,1848.0,0.5333333333333333,435.84870416546835
+band,15-19,main,SETD5,astrocyte,200,3390.0,0.715,455.29468123433685
+band,15-19,main,SETD5,astrocyte,69,4586.0,0.8260869565217391,686.0750324634216
+band,15-19,main,SETD5,astrocyte,54,8393.0,0.8333333333333334,460.6631555226732
+band,15-19,main,SETD5,microglial cell,49,1625.0,0.3469387755102041,234.7024308466052
+band,15-19,main,SETD5,microglial cell,64,2505.5,0.40625,191.65685009629587
+band,15-19,main,SETD5,microglial cell,120,2357.5,0.5416666666666666,294.9118726391022
+band,15-19,main,SETD5,microglial cell,48,6235.5,0.8125,306.562703380482
+band,15-19,main,SETD5,microglial cell,44,4658.5,0.8409090909090909,309.13189511745276
+band,15-19,main,SETD5,neural cell,200,2249.0,0.34,184.2961098628204
+band,15-19,main,SETD5,neural cell,200,3167.5,0.49,273.97343985366354
+band,15-19,main,SETD5,neural cell,200,2566.0,0.51,234.35424211032264
+band,15-19,main,SETD5,neural cell,200,2447.5,0.565,245.4384639397737
+band,15-19,main,SETD5,neural cell,200,6490.5,0.725,290.26944261010283
+band,15-19,main,SETD5,oligodendrocyte precursor cell,99,2302.0,0.6161616161616161,441.68932724954294
+band,15-19,main,SETD5,oligodendrocyte precursor cell,128,2768.0,0.71875,517.7470817891754
+band,15-19,main,SETD5,oligodendrocyte precursor cell,200,3161.5,0.8,649.0908856283793
+band,15-19,main,SETD5,oligodendrocyte precursor cell,95,5356.0,0.8631578947368421,469.9889560350925
+band,15-19,main,SETD5,oligodendrocyte precursor cell,50,8967.5,0.94,499.39689769814277
+band,15-19,thin,ARID1B,astrocyte,200,250.0,0.12,560.0
+band,15-19,thin,ARID1B,astrocyte,150,250.0,0.12666666666666668,533.3333333333334
+band,15-19,thin,ARID1B,astrocyte,54,250.0,0.16666666666666666,666.6666666666666
+band,15-19,thin,ARID1B,astrocyte,69,250.0,0.17391304347826086,811.5942028985507
+band,15-19,thin,ARID1B,astrocyte,157,250.0,0.1910828025477707,840.7643312101911
+band,15-19,thin,ARID1B,microglial cell,120,250.0,0.125,500.0
+band,15-19,thin,ARID1B,microglial cell,44,250.0,0.13636363636363635,909.0909090909091
+band,15-19,thin,ARID1B,microglial cell,64,250.0,0.140625,687.5
+band,15-19,thin,ARID1B,microglial cell,49,250.0,0.14285714285714285,734.6938775510204
+band,15-19,thin,ARID1B,microglial cell,48,250.0,0.1875,833.3333333333334
+band,15-19,thin,ARID1B,neural cell,200,250.0,0.135,580.0
+band,15-19,thin,ARID1B,neural cell,200,250.0,0.14,600.0
+band,15-19,thin,ARID1B,neural cell,200,250.0,0.145,660.0
+band,15-19,thin,ARID1B,neural cell,200,250.0,0.175,760.0
+band,15-19,thin,ARID1B,neural cell,200,250.0,0.185,820.0
+band,15-19,thin,ARID1B,oligodendrocyte precursor cell,99,250.0,0.1111111111111111,444.44444444444446
+band,15-19,thin,ARID1B,oligodendrocyte precursor cell,200,250.0,0.145,680.0
+band,15-19,thin,ARID1B,oligodendrocyte precursor cell,95,250.0,0.16842105263157894,884.2105263157895
+band,15-19,thin,ARID1B,oligodendrocyte precursor cell,50,250.0,0.18,720.0
+band,15-19,thin,ARID1B,oligodendrocyte precursor cell,128,250.0,0.2109375,906.25
+band,15-19,thin,CHD8,astrocyte,54,250.0,0.0,0.0
+band,15-19,thin,CHD8,astrocyte,157,250.0,0.025477707006369428,101.91082802547771
+band,15-19,thin,CHD8,astrocyte,69,250.0,0.028985507246376812,115.94202898550725
+band,15-19,thin,CHD8,astrocyte,200,250.0,0.035,140.0
+band,15-19,thin,CHD8,astrocyte,150,250.0,0.05333333333333334,213.33333333333334
+band,15-19,thin,CHD8,microglial cell,64,250.0,0.0,0.0
+band,15-19,thin,CHD8,microglial cell,120,250.0,0.016666666666666666,66.66666666666667
+band,15-19,thin,CHD8,microglial cell,48,250.0,0.020833333333333332,83.33333333333333
+band,15-19,thin,CHD8,microglial cell,49,250.0,0.04081632653061224,163.26530612244898
+band,15-19,thin,CHD8,microglial cell,44,250.0,0.06818181818181818,272.72727272727275
+band,15-19,thin,CHD8,neural cell,200,250.0,0.0,0.0
+band,15-19,thin,CHD8,neural cell,200,250.0,0.03,140.0
+band,15-19,thin,CHD8,neural cell,200,250.0,0.035,140.0
+band,15-19,thin,CHD8,neural cell,200,250.0,0.04,160.0
+band,15-19,thin,CHD8,neural cell,200,250.0,0.045,180.0
+band,15-19,thin,CHD8,oligodendrocyte precursor cell,95,250.0,0.0,0.0
+band,15-19,thin,CHD8,oligodendrocyte precursor cell,128,250.0,0.0234375,93.75
+band,15-19,thin,CHD8,oligodendrocyte precursor cell,200,250.0,0.055,220.0
+band,15-19,thin,CHD8,oligodendrocyte precursor cell,50,250.0,0.08,320.0
+band,15-19,thin,CHD8,oligodendrocyte precursor cell,99,250.0,0.08080808080808081,323.2323232323232
+band,15-19,thin,CREBBP,astrocyte,69,250.0,0.0,0.0
+band,15-19,thin,CREBBP,astrocyte,54,250.0,0.037037037037037035,148.14814814814815
+band,15-19,thin,CREBBP,astrocyte,200,250.0,0.045,180.0
+band,15-19,thin,CREBBP,astrocyte,150,250.0,0.1,400.0
+band,15-19,thin,CREBBP,astrocyte,157,250.0,0.10828025477707007,458.5987261146497
+band,15-19,thin,CREBBP,microglial cell,44,250.0,0.0,0.0
+band,15-19,thin,CREBBP,microglial cell,120,250.0,0.03333333333333333,200.0
+band,15-19,thin,CREBBP,microglial cell,48,250.0,0.041666666666666664,166.66666666666666
+band,15-19,thin,CREBBP,microglial cell,64,250.0,0.0625,250.0
+band,15-19,thin,CREBBP,microglial cell,49,250.0,0.12244897959183673,571.4285714285714
+band,15-19,thin,CREBBP,neural cell,200,250.0,0.05,220.0
+band,15-19,thin,CREBBP,neural cell,200,250.0,0.055,220.0
+band,15-19,thin,CREBBP,neural cell,200,250.0,0.06,240.0
+band,15-19,thin,CREBBP,neural cell,200,250.0,0.06,240.0
+band,15-19,thin,CREBBP,neural cell,200,250.0,0.085,380.0
+band,15-19,thin,CREBBP,oligodendrocyte precursor cell,50,250.0,0.06,240.0
+band,15-19,thin,CREBBP,oligodendrocyte precursor cell,95,250.0,0.06315789473684211,252.6315789473684
+band,15-19,thin,CREBBP,oligodendrocyte precursor cell,200,250.0,0.08,340.0
+band,15-19,thin,CREBBP,oligodendrocyte precursor cell,128,250.0,0.0859375,375.0
+band,15-19,thin,CREBBP,oligodendrocyte precursor cell,99,250.0,0.1111111111111111,484.8484848484849
+band,15-19,thin,EHMT1,astrocyte,54,250.0,0.07407407407407407,296.2962962962963
+band,15-19,thin,EHMT1,astrocyte,200,250.0,0.09,420.0
+band,15-19,thin,EHMT1,astrocyte,150,250.0,0.09333333333333334,373.3333333333333
+band,15-19,thin,EHMT1,astrocyte,157,250.0,0.10828025477707007,458.5987261146497
+band,15-19,thin,EHMT1,astrocyte,69,250.0,0.14492753623188406,579.7101449275362
+band,15-19,thin,EHMT1,microglial cell,44,250.0,0.045454545454545456,181.8181818181818
+band,15-19,thin,EHMT1,microglial cell,48,250.0,0.0625,250.0
+band,15-19,thin,EHMT1,microglial cell,49,250.0,0.08163265306122448,326.53061224489795
+band,15-19,thin,EHMT1,microglial cell,120,250.0,0.09166666666666666,433.3333333333333
+band,15-19,thin,EHMT1,microglial cell,64,250.0,0.140625,625.0
+band,15-19,thin,EHMT1,neural cell,200,250.0,0.03,140.0
+band,15-19,thin,EHMT1,neural cell,200,250.0,0.04,160.0
+band,15-19,thin,EHMT1,neural cell,200,250.0,0.09,360.0
+band,15-19,thin,EHMT1,neural cell,200,250.0,0.125,540.0
+band,15-19,thin,EHMT1,neural cell,200,250.0,0.14,600.0
+band,15-19,thin,EHMT1,oligodendrocyte precursor cell,95,250.0,0.06315789473684211,294.7368421052632
+band,15-19,thin,EHMT1,oligodendrocyte precursor cell,128,250.0,0.0703125,312.5
+band,15-19,thin,EHMT1,oligodendrocyte precursor cell,200,250.0,0.075,300.0
+band,15-19,thin,EHMT1,oligodendrocyte precursor cell,50,250.0,0.1,400.0
+band,15-19,thin,EHMT1,oligodendrocyte precursor cell,99,250.0,0.15151515151515152,686.8686868686868
+band,15-19,thin,KDM6A,astrocyte,200,250.0,0.06,280.0
+band,15-19,thin,KDM6A,astrocyte,157,250.0,0.08280254777070063,356.687898089172
+band,15-19,thin,KDM6A,astrocyte,54,250.0,0.09259259259259259,518.5185185185185
+band,15-19,thin,KDM6A,astrocyte,150,250.0,0.09333333333333334,373.3333333333333
+band,15-19,thin,KDM6A,astrocyte,69,250.0,0.17391304347826086,869.5652173913044
+band,15-19,thin,KDM6A,microglial cell,120,250.0,0.05,233.33333333333334
+band,15-19,thin,KDM6A,microglial cell,44,250.0,0.09090909090909091,363.6363636363636
+band,15-19,thin,KDM6A,microglial cell,64,250.0,0.09375,437.5
+band,15-19,thin,KDM6A,microglial cell,49,250.0,0.12244897959183673,489.7959183673469
+band,15-19,thin,KDM6A,microglial cell,48,250.0,0.125,500.0
+band,15-19,thin,KDM6A,neural cell,200,250.0,0.025,100.0
+band,15-19,thin,KDM6A,neural cell,200,250.0,0.025,100.0
+band,15-19,thin,KDM6A,neural cell,200,250.0,0.045,180.0
+band,15-19,thin,KDM6A,neural cell,200,250.0,0.06,240.0
+band,15-19,thin,KDM6A,neural cell,200,250.0,0.09,360.0
+band,15-19,thin,KDM6A,oligodendrocyte precursor cell,50,250.0,0.0,0.0
+band,15-19,thin,KDM6A,oligodendrocyte precursor cell,200,250.0,0.045,180.0
+band,15-19,thin,KDM6A,oligodendrocyte precursor cell,128,250.0,0.0859375,343.75
+band,15-19,thin,KDM6A,oligodendrocyte precursor cell,99,250.0,0.09090909090909091,404.04040404040404
+band,15-19,thin,KDM6A,oligodendrocyte precursor cell,95,250.0,0.10526315789473684,463.1578947368421
+band,15-19,thin,KMT2D,astrocyte,69,250.0,0.0,0.0
+band,15-19,thin,KMT2D,astrocyte,157,250.0,0.012738853503184714,76.43312101910828
+band,15-19,thin,KMT2D,astrocyte,150,250.0,0.013333333333333334,53.333333333333336
+band,15-19,thin,KMT2D,astrocyte,200,250.0,0.015,60.0
+band,15-19,thin,KMT2D,astrocyte,54,250.0,0.018518518518518517,74.07407407407408
+band,15-19,thin,KMT2D,microglial cell,64,250.0,0.0,0.0
+band,15-19,thin,KMT2D,microglial cell,49,250.0,0.0,0.0
+band,15-19,thin,KMT2D,microglial cell,120,250.0,0.016666666666666666,66.66666666666667
+band,15-19,thin,KMT2D,microglial cell,48,250.0,0.020833333333333332,83.33333333333333
+band,15-19,thin,KMT2D,microglial cell,44,250.0,0.045454545454545456,181.8181818181818
+band,15-19,thin,KMT2D,neural cell,200,250.0,0.0,0.0
+band,15-19,thin,KMT2D,neural cell,200,250.0,0.0,0.0
+band,15-19,thin,KMT2D,neural cell,200,250.0,0.01,40.0
+band,15-19,thin,KMT2D,neural cell,200,250.0,0.01,40.0
+band,15-19,thin,KMT2D,neural cell,200,250.0,0.015,60.0
+band,15-19,thin,KMT2D,oligodendrocyte precursor cell,95,250.0,0.0,0.0
+band,15-19,thin,KMT2D,oligodendrocyte precursor cell,200,250.0,0.01,40.0
+band,15-19,thin,KMT2D,oligodendrocyte precursor cell,128,250.0,0.015625,62.5
+band,15-19,thin,KMT2D,oligodendrocyte precursor cell,50,250.0,0.04,160.0
+band,15-19,thin,KMT2D,oligodendrocyte precursor cell,99,250.0,0.04040404040404041,161.6161616161616
+band,15-19,thin,NSD1,astrocyte,69,250.0,0.028985507246376812,115.94202898550725
+band,15-19,thin,NSD1,astrocyte,200,250.0,0.06,240.0
+band,15-19,thin,NSD1,astrocyte,54,250.0,0.07407407407407407,296.2962962962963
+band,15-19,thin,NSD1,astrocyte,150,250.0,0.10666666666666667,426.6666666666667
+band,15-19,thin,NSD1,astrocyte,157,250.0,0.14012738853503184,662.4203821656051
+band,15-19,thin,NSD1,microglial cell,48,250.0,0.020833333333333332,83.33333333333333
+band,15-19,thin,NSD1,microglial cell,44,250.0,0.022727272727272728,90.9090909090909
+band,15-19,thin,NSD1,microglial cell,120,250.0,0.058333333333333334,266.6666666666667
+band,15-19,thin,NSD1,microglial cell,49,250.0,0.12244897959183673,489.7959183673469
+band,15-19,thin,NSD1,microglial cell,64,250.0,0.140625,625.0
+band,15-19,thin,NSD1,neural cell,200,250.0,0.025,100.0
+band,15-19,thin,NSD1,neural cell,200,250.0,0.06,240.0
+band,15-19,thin,NSD1,neural cell,200,250.0,0.07,280.0
+band,15-19,thin,NSD1,neural cell,200,250.0,0.07,280.0
+band,15-19,thin,NSD1,neural cell,200,250.0,0.075,300.0
+band,15-19,thin,NSD1,oligodendrocyte precursor cell,200,250.0,0.035,160.0
+band,15-19,thin,NSD1,oligodendrocyte precursor cell,95,250.0,0.05263157894736842,210.52631578947367
+band,15-19,thin,NSD1,oligodendrocyte precursor cell,99,250.0,0.0707070707070707,282.82828282828285
+band,15-19,thin,NSD1,oligodendrocyte precursor cell,50,250.0,0.08,320.0
+band,15-19,thin,NSD1,oligodendrocyte precursor cell,128,250.0,0.0859375,343.75
+band,15-19,thin,SETD5,astrocyte,157,250.0,0.06369426751592357,254.77707006369425
+band,15-19,thin,SETD5,astrocyte,69,250.0,0.08695652173913043,405.7971014492754
+band,15-19,thin,SETD5,astrocyte,150,250.0,0.1,400.0
+band,15-19,thin,SETD5,astrocyte,200,250.0,0.125,520.0
+band,15-19,thin,SETD5,astrocyte,54,250.0,0.12962962962962962,518.5185185185185
+band,15-19,thin,SETD5,microglial cell,49,250.0,0.0,0.0
+band,15-19,thin,SETD5,microglial cell,120,250.0,0.075,333.3333333333333
+band,15-19,thin,SETD5,microglial cell,64,250.0,0.078125,312.5
+band,15-19,thin,SETD5,microglial cell,48,250.0,0.08333333333333333,333.3333333333333
+band,15-19,thin,SETD5,microglial cell,44,250.0,0.09090909090909091,363.6363636363636
+band,15-19,thin,SETD5,neural cell,200,250.0,0.06,240.0
+band,15-19,thin,SETD5,neural cell,200,250.0,0.06,260.0
+band,15-19,thin,SETD5,neural cell,200,250.0,0.06,300.0
+band,15-19,thin,SETD5,neural cell,200,250.0,0.065,260.0
+band,15-19,thin,SETD5,neural cell,200,250.0,0.08,320.0
+band,15-19,thin,SETD5,oligodendrocyte precursor cell,95,250.0,0.07368421052631578,294.7368421052632
+band,15-19,thin,SETD5,oligodendrocyte precursor cell,99,250.0,0.08080808080808081,323.2323232323232
+band,15-19,thin,SETD5,oligodendrocyte precursor cell,128,250.0,0.09375,375.0
+band,15-19,thin,SETD5,oligodendrocyte precursor cell,200,250.0,0.13,540.0
+band,15-19,thin,SETD5,oligodendrocyte precursor cell,50,250.0,0.16,640.0
+band,20-24,alternate,ARID1B,astrocyte,200,1452.5,0.625,657.8480994711696
+band,20-24,alternate,ARID1B,astrocyte,200,2248.0,0.735,829.8311279197695
+band,20-24,alternate,ARID1B,astrocyte,200,2658.0,0.815,886.5553875478371
+band,20-24,alternate,ARID1B,astrocyte,200,2933.0,0.865,925.2775832749825
+band,20-24,alternate,ARID1B,astrocyte,200,3639.0,0.885,855.9323082391077
+band,20-24,alternate,ARID1B,astrocyte,200,5564.0,0.935,952.8596582656721
+band,20-24,alternate,ARID1B,astrocyte,200,6441.5,0.975,834.1139701823623
+band,20-24,alternate,ARID1B,microglial cell,107,2224.0,0.8037383177570093,972.703507812025
+band,20-24,alternate,ARID1B,microglial cell,194,2780.5,0.8144329896907216,976.2495621781544
+band,20-24,alternate,ARID1B,microglial cell,80,3161.5,0.85,1015.9905455597897
+band,20-24,alternate,ARID1B,microglial cell,55,5088.0,0.9454545454545454,1010.5041750611371
+band,20-24,alternate,ARID1B,microglial cell,64,4215.5,0.953125,1003.315302739487
+band,20-24,alternate,ARID1B,neural cell,200,1754.5,0.62,577.4078357852115
+band,20-24,alternate,ARID1B,neural cell,200,3248.5,0.795,840.5628102918511
+band,20-24,alternate,ARID1B,neural cell,200,3724.0,0.82,814.9794435085776
+band,20-24,alternate,ARID1B,neural cell,200,2482.0,0.88,888.2256393434292
+band,20-24,alternate,ARID1B,neural cell,200,2566.0,0.88,1036.7611532145156
+band,20-24,alternate,ARID1B,neural cell,200,7979.0,0.935,673.783372348749
+band,20-24,alternate,ARID1B,neural cell,200,4021.0,0.95,1088.9897326010184
+band,20-24,alternate,ARID1B,oligodendrocyte precursor cell,58,1252.5,0.5344827586206896,644.9568897236869
+band,20-24,alternate,ARID1B,oligodendrocyte precursor cell,194,2687.0,0.7680412371134021,771.6914632837642
+band,20-24,alternate,ARID1B,oligodendrocyte precursor cell,124,3471.5,0.8709677419354839,820.7391154847478
+band,20-24,alternate,ARID1B,oligodendrocyte precursor cell,141,3730.0,0.8936170212765957,818.3251389482685
+band,20-24,alternate,ARID1B,oligodendrocyte precursor cell,200,8221.5,0.94,732.3078195733525
+band,20-24,alternate,ARID1B,oligodendrocyte precursor cell,200,5529.0,0.96,795.4024306351754
+band,20-24,alternate,ARID1B,oligodendrocyte precursor cell,169,7140.0,0.9704142011834319,794.9024352783845
+band,20-24,alternate,CHD8,astrocyte,200,1452.5,0.225,150.28426410332753
+band,20-24,alternate,CHD8,astrocyte,200,2933.0,0.295,105.91412717933026
+band,20-24,alternate,CHD8,astrocyte,200,2248.0,0.31,108.42741218463887
+band,20-24,alternate,CHD8,astrocyte,200,2658.0,0.32,147.75923125797283
+band,20-24,alternate,CHD8,astrocyte,200,3639.0,0.34,100.10246443269459
+band,20-24,alternate,CHD8,astrocyte,200,5564.0,0.4,100.99078902330344
+band,20-24,alternate,CHD8,astrocyte,200,6441.5,0.43,91.67506483428441
+band,20-24,alternate,CHD8,microglial cell,107,2224.0,0.18691588785046728,89.40289593860524
+band,20-24,alternate,CHD8,microglial cell,194,2780.5,0.25257731958762886,89.42744081021262
+band,20-24,alternate,CHD8,microglial cell,80,3161.5,0.325,114.56273214027303
+band,20-24,alternate,CHD8,microglial cell,64,4215.5,0.375,116.32641191182458
+band,20-24,alternate,CHD8,microglial cell,55,5088.0,0.38181818181818183,129.87671215519316
+band,20-24,alternate,CHD8,neural cell,200,2566.0,0.265,87.73544919932135
+band,20-24,alternate,CHD8,neural cell,200,1754.5,0.27,119.09036613069988
+band,20-24,alternate,CHD8,neural cell,200,3248.5,0.315,87.87702107596624
+band,20-24,alternate,CHD8,neural cell,200,2482.0,0.32,101.64350619274612
+band,20-24,alternate,CHD8,neural cell,200,3724.0,0.325,87.96924514298541
+band,20-24,alternate,CHD8,neural cell,200,4021.0,0.355,98.65145751792933
+band,20-24,alternate,CHD8,neural cell,200,7979.0,0.475,82.91103803045354
+band,20-24,alternate,CHD8,oligodendrocyte precursor cell,58,1252.5,0.1896551724137931,158.41046414265995
+band,20-24,alternate,CHD8,oligodendrocyte precursor cell,194,2687.0,0.24742268041237114,88.02105753080436
+band,20-24,alternate,CHD8,oligodendrocyte precursor cell,124,3471.5,0.3064516129032258,112.57020287197288
+band,20-24,alternate,CHD8,oligodendrocyte precursor cell,141,3730.0,0.3333333333333333,118.57364258230012
+band,20-24,alternate,CHD8,oligodendrocyte precursor cell,200,5529.0,0.41,109.07921220922826
+band,20-24,alternate,CHD8,oligodendrocyte precursor cell,169,7140.0,0.4319526627218935,87.65653621825729
+band,20-24,alternate,CHD8,oligodendrocyte precursor cell,200,8221.5,0.5,82.72267911183417
+band,20-24,alternate,CREBBP,astrocyte,200,1452.5,0.37,334.59515404137073
+band,20-24,alternate,CREBBP,astrocyte,200,2248.0,0.475,276.128476363547
+band,20-24,alternate,CREBBP,astrocyte,200,2658.0,0.665,400.5916936327264
+band,20-24,alternate,CREBBP,astrocyte,200,3639.0,0.67,394.7861237738854
+band,20-24,alternate,CREBBP,astrocyte,200,2933.0,0.69,433.9537155264226
+band,20-24,alternate,CREBBP,astrocyte,200,6441.5,0.825,284.06358117665593
+band,20-24,alternate,CREBBP,astrocyte,200,5564.0,0.86,401.6503899323747
+band,20-24,alternate,CREBBP,microglial cell,107,2224.0,0.5327102803738317,346.8832362417883
+band,20-24,alternate,CREBBP,microglial cell,194,2780.5,0.5567010309278351,305.5437561015598
+band,20-24,alternate,CREBBP,microglial cell,80,3161.5,0.7125,431.1176498962906
+band,20-24,alternate,CREBBP,microglial cell,64,4215.5,0.78125,456.5811667539115
+band,20-24,alternate,CREBBP,microglial cell,55,5088.0,0.8,335.77881679147504
+band,20-24,alternate,CREBBP,neural cell,200,1754.5,0.395,232.76753380091338
+band,20-24,alternate,CREBBP,neural cell,200,3248.5,0.5,231.53684683493717
+band,20-24,alternate,CREBBP,neural cell,200,3724.0,0.545,248.74062419740704
+band,20-24,alternate,CREBBP,neural cell,200,2566.0,0.58,276.7991636710983
+band,20-24,alternate,CREBBP,neural cell,200,2482.0,0.6,267.96924359905796
+band,20-24,alternate,CREBBP,neural cell,200,7979.0,0.645,161.09929541360276
+band,20-24,alternate,CREBBP,neural cell,200,4021.0,0.75,318.1318319958031
+band,20-24,alternate,CREBBP,oligodendrocyte precursor cell,58,1252.5,0.2413793103448276,181.04053044875423
+band,20-24,alternate,CREBBP,oligodendrocyte precursor cell,194,2687.0,0.5463917525773195,219.44975987132045
+band,20-24,alternate,CREBBP,oligodendrocyte precursor cell,124,3471.5,0.5967741935483871,298.8227203510553
+band,20-24,alternate,CREBBP,oligodendrocyte precursor cell,141,3730.0,0.6170212765957447,320.6498503634032
+band,20-24,alternate,CREBBP,oligodendrocyte precursor cell,200,8221.5,0.765,212.63970720413784
+band,20-24,alternate,CREBBP,oligodendrocyte precursor cell,200,5529.0,0.8,318.47945170577594
+band,20-24,alternate,CREBBP,oligodendrocyte precursor cell,169,7140.0,0.8461538461538461,315.4136901528745
+band,20-24,alternate,EHMT1,astrocyte,200,1452.5,0.445,368.62177987608635
+band,20-24,alternate,EHMT1,astrocyte,200,2248.0,0.525,312.27094709176
+band,20-24,alternate,EHMT1,astrocyte,200,2658.0,0.66,428.50177064812124
+band,20-24,alternate,EHMT1,astrocyte,200,2933.0,0.72,461.9032768654126
+band,20-24,alternate,EHMT1,astrocyte,200,3639.0,0.795,484.76586708417267
+band,20-24,alternate,EHMT1,astrocyte,200,6441.5,0.815,336.3571040750858
+band,20-24,alternate,EHMT1,astrocyte,200,5564.0,0.83,485.6808937761921
+band,20-24,alternate,EHMT1,microglial cell,194,2780.5,0.5979381443298969,385.03481459952656
+band,20-24,alternate,EHMT1,microglial cell,107,2224.0,0.5981308411214953,486.3517539060125
+band,20-24,alternate,EHMT1,microglial cell,55,5088.0,0.7272727272727273,351.6174402250352
+band,20-24,alternate,EHMT1,microglial cell,80,3161.5,0.7375,385.8955187882881
+band,20-24,alternate,EHMT1,microglial cell,64,4215.5,0.78125,392.60164020240796
+band,20-24,alternate,EHMT1,neural cell,200,1754.5,0.53,306.7479127608936
+band,20-24,alternate,EHMT1,neural cell,200,3248.5,0.585,359.14956439742724
+band,20-24,alternate,EHMT1,neural cell,200,3724.0,0.585,385.2446252813499
+band,20-24,alternate,EHMT1,neural cell,200,2566.0,0.655,349.7060862451823
+band,20-24,alternate,EHMT1,neural cell,200,2482.0,0.665,385.7833075951955
+band,20-24,alternate,EHMT1,neural cell,200,7979.0,0.785,252.9311413334089
+band,20-24,alternate,EHMT1,neural cell,200,4021.0,0.81,379.31103045653447
+band,20-24,alternate,EHMT1,oligodendrocyte precursor cell,58,1252.5,0.27586206896551724,248.93072936703703
+band,20-24,alternate,EHMT1,oligodendrocyte precursor cell,194,2687.0,0.520618556701031,242.3593501875572
+band,20-24,alternate,EHMT1,oligodendrocyte precursor cell,124,3471.5,0.6290322580645161,311.1031061189069
+band,20-24,alternate,EHMT1,oligodendrocyte precursor cell,141,3730.0,0.6382978723404256,340.69046601111586
+band,20-24,alternate,EHMT1,oligodendrocyte precursor cell,200,8221.5,0.77,207.86724494768586
+band,20-24,alternate,EHMT1,oligodendrocyte precursor cell,169,7140.0,0.8106508875739645,336.39132275211557
+band,20-24,alternate,EHMT1,oligodendrocyte precursor cell,200,5529.0,0.815,368.63996534943567
+band,20-24,alternate,KDM6A,astrocyte,200,1452.5,0.42,396.9773014050161
+band,20-24,alternate,KDM6A,astrocyte,200,2658.0,0.495,275.8172316815493
+band,20-24,alternate,KDM6A,astrocyte,200,2248.0,0.505,403.3499733268566
+band,20-24,alternate,KDM6A,astrocyte,200,2933.0,0.525,276.5535543015846
+band,20-24,alternate,KDM6A,astrocyte,200,3639.0,0.615,292.4341657584336
+band,20-24,alternate,KDM6A,astrocyte,200,5564.0,0.79,393.1702473426317
+band,20-24,alternate,KDM6A,astrocyte,200,6441.5,0.865,443.5265460644605
+band,20-24,alternate,KDM6A,microglial cell,107,2224.0,0.37383177570093457,193.1102552273873
+band,20-24,alternate,KDM6A,microglial cell,80,3161.5,0.5875,247.21431672374703
+band,20-24,alternate,KDM6A,microglial cell,194,2780.5,0.6237113402061856,438.44286952784796
+band,20-24,alternate,KDM6A,microglial cell,64,4215.5,0.640625,311.1731518641308
+band,20-24,alternate,KDM6A,microglial cell,55,5088.0,0.6727272727272727,313.6047439844908
+band,20-24,alternate,KDM6A,neural cell,200,2482.0,0.395,149.00013975982102
+band,20-24,alternate,KDM6A,neural cell,200,1754.5,0.4,211.11473995896796
+band,20-24,alternate,KDM6A,neural cell,200,3248.5,0.435,142.13152974025846
+band,20-24,alternate,KDM6A,neural cell,200,2566.0,0.445,176.70660895074582
+band,20-24,alternate,KDM6A,neural cell,200,3724.0,0.475,224.4732462269283
+band,20-24,alternate,KDM6A,neural cell,200,4021.0,0.545,180.47863545915754
+band,20-24,alternate,KDM6A,neural cell,200,7979.0,0.66,197.30728037626918
+band,20-24,alternate,KDM6A,oligodendrocyte precursor cell,58,1252.5,0.1724137931034483,135.78039783656567
+band,20-24,alternate,KDM6A,oligodendrocyte precursor cell,141,3730.0,0.40425531914893614,160.3249251817016
+band,20-24,alternate,KDM6A,oligodendrocyte precursor cell,124,3471.5,0.4435483870967742,182.1590555564652
+band,20-24,alternate,KDM6A,oligodendrocyte precursor cell,194,2687.0,0.5,204.98054493474987
+band,20-24,alternate,KDM6A,oligodendrocyte precursor cell,200,5529.0,0.605,179.9408902137634
+band,20-24,alternate,KDM6A,oligodendrocyte precursor cell,169,7140.0,0.6982248520710059,218.7667399635139
+band,20-24,alternate,KDM6A,oligodendrocyte precursor cell,200,8221.5,0.82,256.1221410962558
+band,20-24,alternate,KMT2D,astrocyte,200,1452.5,0.095,53.87549090496647
+band,20-24,alternate,KMT2D,astrocyte,200,2248.0,0.1,33.25107306995592
+band,20-24,alternate,KMT2D,astrocyte,200,2933.0,0.125,41.18882723640622
+band,20-24,alternate,KMT2D,astrocyte,200,2658.0,0.14,55.82015403078974
+band,20-24,alternate,KMT2D,astrocyte,200,5564.0,0.215,40.858868841489176
+band,20-24,alternate,KMT2D,astrocyte,200,3639.0,0.215,53.98784598617236
+band,20-24,alternate,KMT2D,astrocyte,200,6441.5,0.275,43.90073527275592
+band,20-24,alternate,KMT2D,microglial cell,194,2780.5,0.13402061855670103,42.229624827044844
+band,20-24,alternate,KMT2D,microglial cell,107,2224.0,0.17757009345794392,78.67454842597262
+band,20-24,alternate,KMT2D,microglial cell,64,4215.5,0.234375,58.16320595591229
+band,20-24,alternate,KMT2D,microglial cell,80,3161.5,0.2375,69.34060103227051
+band,20-24,alternate,KMT2D,microglial cell,55,5088.0,0.2545454545454545,63.35449373424057
+band,20-24,alternate,KMT2D,neural cell,200,3724.0,0.115,25.27851871924868
+band,20-24,alternate,KMT2D,neural cell,200,2482.0,0.13,31.18607576368347
+band,20-24,alternate,KMT2D,neural cell,200,1754.5,0.135,52.32758511803479
+band,20-24,alternate,KMT2D,neural cell,200,3248.5,0.155,32.094216392961584
+band,20-24,alternate,KMT2D,neural cell,200,2566.0,0.155,48.19271153202158
+band,20-24,alternate,KMT2D,neural cell,200,4021.0,0.165,32.88381917264311
+band,20-24,alternate,KMT2D,neural cell,200,7979.0,0.23,29.386190694337962
+band,20-24,alternate,KMT2D,oligodendrocyte precursor cell,58,1252.5,0.06896551724137931,67.89019891828283
+band,20-24,alternate,KMT2D,oligodendrocyte precursor cell,194,2687.0,0.10824742268041238,28.938429873141157
+band,20-24,alternate,KMT2D,oligodendrocyte precursor cell,141,3730.0,0.1276595744680851,33.401026079521166
+band,20-24,alternate,KMT2D,oligodendrocyte precursor cell,124,3471.5,0.1774193548387097,55.26173595533214
+band,20-24,alternate,KMT2D,oligodendrocyte precursor cell,200,5529.0,0.225,46.97571912660195
+band,20-24,alternate,KMT2D,oligodendrocyte precursor cell,200,8221.5,0.285,40.30079238781665
+band,20-24,alternate,KMT2D,oligodendrocyte precursor cell,169,7140.0,0.3076923076923077,51.69488033384404
+band,20-24,alternate,NSD1,astrocyte,200,1452.5,0.49,371.45733202897935
+band,20-24,alternate,NSD1,astrocyte,200,2248.0,0.52,306.48815177524585
+band,20-24,alternate,NSD1,astrocyte,200,2658.0,0.595,387.4575397431288
+band,20-24,alternate,NSD1,astrocyte,200,2933.0,0.61,379.52562239260016
+band,20-24,alternate,NSD1,astrocyte,200,3639.0,0.67,424.0295403497288
+band,20-24,alternate,NSD1,astrocyte,200,6441.5,0.75,245.97323733705886
+band,20-24,alternate,NSD1,astrocyte,200,5564.0,0.76,329.1837168927524
+band,20-24,alternate,NSD1,microglial cell,107,2224.0,0.5046728971962616,329.0026570540673
+band,20-24,alternate,NSD1,microglial cell,194,2780.5,0.5515463917525774,321.69037735895927
+band,20-24,alternate,NSD1,microglial cell,80,3161.5,0.7125,400.9695624909556
+band,20-24,alternate,NSD1,microglial cell,64,4215.5,0.734375,386.7853196068167
+band,20-24,alternate,NSD1,microglial cell,55,5088.0,0.7454545454545455,316.77246867120283
+band,20-24,alternate,NSD1,neural cell,200,1754.5,0.44,276.07312148480423
+band,20-24,alternate,NSD1,neural cell,200,2566.0,0.505,211.3065044096331
+band,20-24,alternate,NSD1,neural cell,200,3248.5,0.535,294.1969836021479
+band,20-24,alternate,NSD1,neural cell,200,3724.0,0.54,281.09712815804534
+band,20-24,alternate,NSD1,neural cell,200,4021.0,0.565,252.36419365051688
+band,20-24,alternate,NSD1,neural cell,200,2482.0,0.57,261.03900454046163
+band,20-24,alternate,NSD1,neural cell,200,7979.0,0.66,177.8914043817959
+band,20-24,alternate,NSD1,oligodendrocyte precursor cell,58,1252.5,0.25862068965517243,226.30066306094278
+band,20-24,alternate,NSD1,oligodendrocyte precursor cell,194,2687.0,0.5567010309278351,286.9727629086498
+band,20-24,alternate,NSD1,oligodendrocyte precursor cell,124,3471.5,0.5967741935483871,264.02829400880916
+band,20-24,alternate,NSD1,oligodendrocyte precursor cell,141,3730.0,0.6382978723404256,282.23867037195384
+band,20-24,alternate,NSD1,oligodendrocyte precursor cell,200,8221.5,0.73,193.54985817832994
+band,20-24,alternate,NSD1,oligodendrocyte precursor cell,200,5529.0,0.785,343.1616092129736
+band,20-24,alternate,NSD1,oligodendrocyte precursor cell,169,7140.0,0.8698224852071006,312.41688549584006
+band,20-24,alternate,SETD5,astrocyte,200,1452.5,0.515,521.7415961323069
+band,20-24,alternate,SETD5,astrocyte,200,2248.0,0.545,390.33868386469993
+band,20-24,alternate,SETD5,astrocyte,200,2658.0,0.725,477.75484773411216
+band,20-24,alternate,SETD5,astrocyte,200,2933.0,0.73,460.4322473212552
+band,20-24,alternate,SETD5,astrocyte,200,3639.0,0.775,453.27295692557215
+band,20-24,alternate,SETD5,astrocyte,200,5564.0,0.815,447.1347910955419
+band,20-24,alternate,SETD5,astrocyte,200,6441.5,0.93,525.5176251768135
+band,20-24,alternate,SETD5,microglial cell,107,2224.0,0.4953271028037383,307.545962028802
+band,20-24,alternate,SETD5,microglial cell,194,2780.5,0.5154639175257731,309.26989946865194
+band,20-24,alternate,SETD5,microglial cell,80,3161.5,0.6625,382.8807100477546
+band,20-24,alternate,SETD5,microglial cell,64,4215.5,0.6875,311.1731518641308
+band,20-24,alternate,SETD5,microglial cell,55,5088.0,0.7454545454545455,272.42432305723446
+band,20-24,alternate,SETD5,neural cell,200,1754.5,0.45,281.48631994529063
+band,20-24,alternate,SETD5,neural cell,200,2566.0,0.485,227.37074158697362
+band,20-24,alternate,SETD5,neural cell,200,2482.0,0.525,252.95372563876592
+band,20-24,alternate,SETD5,neural cell,200,3248.5,0.54,233.82929086300584
+band,20-24,alternate,SETD5,neural cell,200,3724.0,0.545,309.40906912360384
+band,20-24,alternate,SETD5,neural cell,200,4021.0,0.675,252.36419365051688
+band,20-24,alternate,SETD5,neural cell,200,7979.0,0.695,205.70333486036574
+band,20-24,alternate,SETD5,oligodendrocyte precursor cell,58,1252.5,0.5689655172413793,588.3817239584512
+band,20-24,alternate,SETD5,oligodendrocyte precursor cell,194,2687.0,0.6855670103092784,470.24948543854384
+band,20-24,alternate,SETD5,oligodendrocyte precursor cell,141,3730.0,0.8156028368794326,455.92400598546385
+band,20-24,alternate,SETD5,oligodendrocyte precursor cell,124,3471.5,0.8306451612903226,489.1686997527549
+band,20-24,alternate,SETD5,oligodendrocyte precursor cell,200,5529.0,0.905,585.2059925093633
+band,20-24,alternate,SETD5,oligodendrocyte precursor cell,169,7140.0,0.9230769230769231,538.6756371019401
+band,20-24,alternate,SETD5,oligodendrocyte precursor cell,200,8221.5,0.975,581.17984811904
+band,20-24,main,ARID1B,astrocyte,200,1468.0,0.625,638.5660427867134
+band,20-24,main,ARID1B,astrocyte,200,2168.0,0.75,826.9547956575046
+band,20-24,main,ARID1B,astrocyte,200,2933.5,0.86,880.2615634359925
+band,20-24,main,ARID1B,astrocyte,200,3798.0,0.88,855.9783647101083
+band,20-24,main,ARID1B,astrocyte,200,2781.5,0.89,867.1977103529005
+band,20-24,main,ARID1B,astrocyte,200,5989.5,0.91,937.2780723794967
+band,20-24,main,ARID1B,astrocyte,200,6401.5,0.97,902.7330259089063
+band,20-24,main,ARID1B,microglial cell,107,2224.0,0.8037383177570093,972.703507812025
+band,20-24,main,ARID1B,microglial cell,194,2780.5,0.8144329896907216,976.2495621781544
+band,20-24,main,ARID1B,microglial cell,80,3161.5,0.85,1015.9905455597897
+band,20-24,main,ARID1B,microglial cell,55,5088.0,0.9454545454545454,1010.5041750611371
+band,20-24,main,ARID1B,microglial cell,64,4215.5,0.953125,1003.315302739487
+band,20-24,main,ARID1B,neural cell,200,1713.5,0.645,708.620165259777
+band,20-24,main,ARID1B,neural cell,200,2814.0,0.79,861.7271277536215
+band,20-24,main,ARID1B,neural cell,200,3928.0,0.845,883.7728703723143
+band,20-24,main,ARID1B,neural cell,200,2326.0,0.855,1009.7093545667844
+band,20-24,main,ARID1B,neural cell,200,2633.0,0.9,906.004949092433
+band,20-24,main,ARID1B,neural cell,200,8619.0,0.95,677.5989127984883
+band,20-24,main,ARID1B,neural cell,200,4245.0,0.955,944.0743573874971
+band,20-24,main,ARID1B,oligodendrocyte precursor cell,58,1252.5,0.5344827586206896,644.9568897236869
+band,20-24,main,ARID1B,oligodendrocyte precursor cell,194,2687.0,0.7680412371134021,771.6914632837642
+band,20-24,main,ARID1B,oligodendrocyte precursor cell,124,3471.5,0.8709677419354839,820.7391154847478
+band,20-24,main,ARID1B,oligodendrocyte precursor cell,141,3730.0,0.8936170212765957,818.3251389482685
+band,20-24,main,ARID1B,oligodendrocyte precursor cell,200,8315.0,0.945,753.5109986858222
+band,20-24,main,ARID1B,oligodendrocyte precursor cell,200,5536.0,0.95,792.1136579177495
+band,20-24,main,ARID1B,oligodendrocyte precursor cell,169,7140.0,0.9704142011834319,794.9024352783845
+band,20-24,main,CHD8,astrocyte,200,2168.0,0.22,83.14901967305805
+band,20-24,main,CHD8,astrocyte,200,1468.0,0.24,158.94438619581948
+band,20-24,main,CHD8,astrocyte,200,2781.5,0.285,116.44350881063681
+band,20-24,main,CHD8,astrocyte,200,2933.5,0.305,118.60667169673275
+band,20-24,main,CHD8,astrocyte,200,3798.0,0.33,104.81367731144184
+band,20-24,main,CHD8,astrocyte,200,5989.5,0.35,84.3550265141547
+band,20-24,main,CHD8,astrocyte,200,6401.5,0.43,93.01696857030242
+band,20-24,main,CHD8,microglial cell,107,2224.0,0.18691588785046728,89.40289593860524
+band,20-24,main,CHD8,microglial cell,194,2780.5,0.25257731958762886,89.42744081021262
+band,20-24,main,CHD8,microglial cell,80,3161.5,0.325,114.56273214027303
+band,20-24,main,CHD8,microglial cell,64,4215.5,0.375,116.32641191182458
+band,20-24,main,CHD8,microglial cell,55,5088.0,0.38181818181818183,129.87671215519316
+band,20-24,main,CHD8,neural cell,200,2326.0,0.29,101.89727431407916
+band,20-24,main,CHD8,neural cell,200,1713.5,0.295,148.09365251496462
+band,20-24,main,CHD8,neural cell,200,3928.0,0.335,95.97533433907486
+band,20-24,main,CHD8,neural cell,200,2814.0,0.345,96.12892261793388
+band,20-24,main,CHD8,neural cell,200,2633.0,0.345,117.42513608926896
+band,20-24,main,CHD8,neural cell,200,4245.0,0.44,103.7866760971597
+band,20-24,main,CHD8,neural cell,200,8619.0,0.47,67.99764528433953
+band,20-24,main,CHD8,oligodendrocyte precursor cell,58,1252.5,0.1896551724137931,158.41046414265995
+band,20-24,main,CHD8,oligodendrocyte precursor cell,194,2687.0,0.24742268041237114,88.02105753080436
+band,20-24,main,CHD8,oligodendrocyte precursor cell,124,3471.5,0.3064516129032258,112.57020287197288
+band,20-24,main,CHD8,oligodendrocyte precursor cell,141,3730.0,0.3333333333333333,118.57364258230012
+band,20-24,main,CHD8,oligodendrocyte precursor cell,200,5536.0,0.415,109.31014521313939
+band,20-24,main,CHD8,oligodendrocyte precursor cell,169,7140.0,0.4319526627218935,87.65653621825729
+band,20-24,main,CHD8,oligodendrocyte precursor cell,200,8315.0,0.51,81.97190780682584
+band,20-24,main,CREBBP,astrocyte,200,1468.0,0.355,329.0427644053807
+band,20-24,main,CREBBP,astrocyte,200,2168.0,0.465,263.0532622384018
+band,20-24,main,CREBBP,astrocyte,200,2781.5,0.67,399.8915236786343
+band,20-24,main,CREBBP,astrocyte,200,2933.5,0.715,395.8319043372888
+band,20-24,main,CREBBP,astrocyte,200,3798.0,0.74,426.8973732163933
+band,20-24,main,CREBBP,astrocyte,200,6401.5,0.855,322.54804928694796
+band,20-24,main,CREBBP,astrocyte,200,5989.5,0.865,375.6322120843983
+band,20-24,main,CREBBP,microglial cell,107,2224.0,0.5327102803738317,346.8832362417883
+band,20-24,main,CREBBP,microglial cell,194,2780.5,0.5567010309278351,305.5437561015598
+band,20-24,main,CREBBP,microglial cell,80,3161.5,0.7125,431.1176498962906
+band,20-24,main,CREBBP,microglial cell,64,4215.5,0.78125,456.5811667539115
+band,20-24,main,CREBBP,microglial cell,55,5088.0,0.8,335.77881679147504
+band,20-24,main,CREBBP,neural cell,200,1713.5,0.53,388.5467872435631
+band,20-24,main,CREBBP,neural cell,200,2814.0,0.575,260.06306743958896
+band,20-24,main,CREBBP,neural cell,200,2326.0,0.575,284.5183633445067
+band,20-24,main,CREBBP,neural cell,200,3928.0,0.585,270.9303708946801
+band,20-24,main,CREBBP,neural cell,200,2633.0,0.635,283.32853937135536
+band,20-24,main,CREBBP,neural cell,200,8619.0,0.695,158.34416699080464
+band,20-24,main,CREBBP,neural cell,200,4245.0,0.785,295.9842244252332
+band,20-24,main,CREBBP,oligodendrocyte precursor cell,58,1252.5,0.2413793103448276,181.04053044875423
+band,20-24,main,CREBBP,oligodendrocyte precursor cell,194,2687.0,0.5463917525773195,219.44975987132045
+band,20-24,main,CREBBP,oligodendrocyte precursor cell,124,3471.5,0.5967741935483871,298.8227203510553
+band,20-24,main,CREBBP,oligodendrocyte precursor cell,141,3730.0,0.6170212765957447,320.6498503634032
+band,20-24,main,CREBBP,oligodendrocyte precursor cell,200,5536.0,0.755,296.3690556835117
+band,20-24,main,CREBBP,oligodendrocyte precursor cell,200,8315.0,0.77,212.28622278177974
+band,20-24,main,CREBBP,oligodendrocyte precursor cell,169,7140.0,0.8461538461538461,315.4136901528745
+band,20-24,main,EHMT1,astrocyte,200,1468.0,0.44,362.50474044660587
+band,20-24,main,EHMT1,astrocyte,200,2168.0,0.54,346.2022819114599
+band,20-24,main,EHMT1,astrocyte,200,2781.5,0.7,430.5345523130124
+band,20-24,main,EHMT1,astrocyte,200,2933.5,0.73,533.0155246130279
+band,20-24,main,EHMT1,astrocyte,200,3798.0,0.765,462.92707479220144
+band,20-24,main,EHMT1,astrocyte,200,6401.5,0.785,322.54804928694796
+band,20-24,main,EHMT1,astrocyte,200,5989.5,0.895,487.3845976373383
+band,20-24,main,EHMT1,microglial cell,194,2780.5,0.5979381443298969,385.03481459952656
+band,20-24,main,EHMT1,microglial cell,107,2224.0,0.5981308411214953,486.3517539060125
+band,20-24,main,EHMT1,microglial cell,55,5088.0,0.7272727272727273,351.6174402250352
+band,20-24,main,EHMT1,microglial cell,80,3161.5,0.7375,385.8955187882881
+band,20-24,main,EHMT1,microglial cell,64,4215.5,0.78125,392.60164020240796
+band,20-24,main,EHMT1,neural cell,200,1713.5,0.465,335.9974266737369
+band,20-24,main,EHMT1,neural cell,200,3928.0,0.575,333.91418405469796
+band,20-24,main,EHMT1,neural cell,200,2814.0,0.58,381.08251466395217
+band,20-24,main,EHMT1,neural cell,200,2633.0,0.69,375.9758944509621
+band,20-24,main,EHMT1,neural cell,200,2326.0,0.69,426.115874404331
+band,20-24,main,EHMT1,neural cell,200,8619.0,0.755,251.5437367511581
+band,20-24,main,EHMT1,neural cell,200,4245.0,0.79,405.92122206889127
+band,20-24,main,EHMT1,oligodendrocyte precursor cell,58,1252.5,0.27586206896551724,248.93072936703703
+band,20-24,main,EHMT1,oligodendrocyte precursor cell,194,2687.0,0.520618556701031,242.3593501875572
+band,20-24,main,EHMT1,oligodendrocyte precursor cell,124,3471.5,0.6290322580645161,311.1031061189069
+band,20-24,main,EHMT1,oligodendrocyte precursor cell,141,3730.0,0.6382978723404256,340.69046601111586
+band,20-24,main,EHMT1,oligodendrocyte precursor cell,200,8315.0,0.755,199.14969909478842
+band,20-24,main,EHMT1,oligodendrocyte precursor cell,200,5536.0,0.78,364.88034388047936
+band,20-24,main,EHMT1,oligodendrocyte precursor cell,169,7140.0,0.8106508875739645,336.39132275211557
+band,20-24,main,KDM6A,astrocyte,200,1468.0,0.37,331.8312624088161
+band,20-24,main,KDM6A,astrocyte,200,2168.0,0.5,353.7612836999197
+band,20-24,main,KDM6A,astrocyte,200,2781.5,0.505,289.57662059487313
+band,20-24,main,KDM6A,astrocyte,200,3798.0,0.57,267.49323897190885
+band,20-24,main,KDM6A,astrocyte,200,2933.5,0.575,312.95013375402976
+band,20-24,main,KDM6A,astrocyte,200,5989.5,0.795,416.7282506425762
+band,20-24,main,KDM6A,astrocyte,200,6401.5,0.85,411.54989691176974
+band,20-24,main,KDM6A,microglial cell,107,2224.0,0.37383177570093457,193.1102552273873
+band,20-24,main,KDM6A,microglial cell,80,3161.5,0.5875,247.21431672374703
+band,20-24,main,KDM6A,microglial cell,194,2780.5,0.6237113402061856,438.44286952784796
+band,20-24,main,KDM6A,microglial cell,64,4215.5,0.640625,311.1731518641308
+band,20-24,main,KDM6A,microglial cell,55,5088.0,0.6727272727272727,313.6047439844908
+band,20-24,main,KDM6A,neural cell,200,2326.0,0.33,156.15426453326415
+band,20-24,main,KDM6A,neural cell,200,1713.5,0.35,208.6050374135523
+band,20-24,main,KDM6A,neural cell,200,2814.0,0.415,145.9099718307925
+band,20-24,main,KDM6A,neural cell,200,2633.0,0.425,151.89857053749472
+band,20-24,main,KDM6A,neural cell,200,4245.0,0.515,175.28416407520305
+band,20-24,main,KDM6A,neural cell,200,3928.0,0.52,202.94784240450204
+band,20-24,main,KDM6A,neural cell,200,8619.0,0.675,183.0705834578372
+band,20-24,main,KDM6A,oligodendrocyte precursor cell,58,1252.5,0.1724137931034483,135.78039783656567
+band,20-24,main,KDM6A,oligodendrocyte precursor cell,141,3730.0,0.40425531914893614,160.3249251817016
+band,20-24,main,KDM6A,oligodendrocyte precursor cell,124,3471.5,0.4435483870967742,182.1590555564652
+band,20-24,main,KDM6A,oligodendrocyte precursor cell,194,2687.0,0.5,204.98054493474987
+band,20-24,main,KDM6A,oligodendrocyte precursor cell,200,5536.0,0.59,177.82143341010703
+band,20-24,main,KDM6A,oligodendrocyte precursor cell,169,7140.0,0.6982248520710059,218.7667399635139
+band,20-24,main,KDM6A,oligodendrocyte precursor cell,200,8315.0,0.82,260.6286299499078
+band,20-24,main,KMT2D,astrocyte,200,1468.0,0.08,44.61596805496687
+band,20-24,main,KMT2D,astrocyte,200,2168.0,0.11,36.28320858460715
+band,20-24,main,KMT2D,astrocyte,200,2933.5,0.115,38.58289320255162
+band,20-24,main,KMT2D,astrocyte,200,2781.5,0.145,49.02884581500497
+band,20-24,main,KMT2D,astrocyte,200,3798.0,0.18,46.947792962416656
+band,20-24,main,KMT2D,astrocyte,200,5989.5,0.225,39.654072292978704
+band,20-24,main,KMT2D,astrocyte,200,6401.5,0.245,39.482022630560024
+band,20-24,main,KMT2D,microglial cell,194,2780.5,0.13402061855670103,42.229624827044844
+band,20-24,main,KMT2D,microglial cell,107,2224.0,0.17757009345794392,78.67454842597262
+band,20-24,main,KMT2D,microglial cell,64,4215.5,0.234375,58.16320595591229
+band,20-24,main,KMT2D,microglial cell,80,3161.5,0.2375,69.34060103227051
+band,20-24,main,KMT2D,microglial cell,55,5088.0,0.2545454545454545,63.35449373424057
+band,20-24,main,KMT2D,neural cell,200,3928.0,0.1,23.993833584768716
+band,20-24,main,KMT2D,neural cell,200,1713.5,0.12,58.918980032835385
+band,20-24,main,KMT2D,neural cell,200,4245.0,0.155,29.214027345867176
+band,20-24,main,KMT2D,neural cell,200,2814.0,0.16,34.33175807783353
+band,20-24,main,KMT2D,neural cell,200,2326.0,0.16,48.963625319752325
+band,20-24,main,KMT2D,neural cell,200,2633.0,0.165,44.16908788678924
+band,20-24,main,KMT2D,neural cell,200,8619.0,0.185,24.25090845805116
+band,20-24,main,KMT2D,oligodendrocyte precursor cell,58,1252.5,0.06896551724137931,67.89019891828283
+band,20-24,main,KMT2D,oligodendrocyte precursor cell,194,2687.0,0.10824742268041238,28.938429873141157
+band,20-24,main,KMT2D,oligodendrocyte precursor cell,141,3730.0,0.1276595744680851,33.401026079521166
+band,20-24,main,KMT2D,oligodendrocyte precursor cell,124,3471.5,0.1774193548387097,55.26173595533214
+band,20-24,main,KMT2D,oligodendrocyte precursor cell,200,5536.0,0.245,47.72696481137072
+band,20-24,main,KMT2D,oligodendrocyte precursor cell,200,8315.0,0.275,38.88411011349431
+band,20-24,main,KMT2D,oligodendrocyte precursor cell,169,7140.0,0.3076923076923077,51.69488033384404
+band,20-24,main,NSD1,astrocyte,200,1468.0,0.49,401.5437124947019
+band,20-24,main,NSD1,astrocyte,200,2168.0,0.56,325.0370769037724
+band,20-24,main,NSD1,astrocyte,200,2781.5,0.565,356.99128359050496
+band,20-24,main,NSD1,astrocyte,200,2933.5,0.615,375.8259597137435
+band,20-24,main,NSD1,astrocyte,200,3798.0,0.71,414.88747269112395
+band,20-24,main,NSD1,astrocyte,200,6401.5,0.735,252.28343274103608
+band,20-24,main,NSD1,astrocyte,200,5989.5,0.785,347.51386991301337
+band,20-24,main,NSD1,microglial cell,107,2224.0,0.5046728971962616,329.0026570540673
+band,20-24,main,NSD1,microglial cell,194,2780.5,0.5515463917525774,321.69037735895927
+band,20-24,main,NSD1,microglial cell,80,3161.5,0.7125,400.9695624909556
+band,20-24,main,NSD1,microglial cell,64,4215.5,0.734375,386.7853196068167
+band,20-24,main,NSD1,microglial cell,55,5088.0,0.7454545454545455,316.77246867120283
+band,20-24,main,NSD1,neural cell,200,2326.0,0.41,213.0579372021655
+band,20-24,main,NSD1,neural cell,200,1713.5,0.515,321.66578288196615
+band,20-24,main,NSD1,neural cell,200,2633.0,0.545,235.92756700504498
+band,20-24,main,NSD1,neural cell,200,2814.0,0.55,305.5526468927184
+band,20-24,main,NSD1,neural cell,200,3928.0,0.62,294.9242044794488
+band,20-24,main,NSD1,neural cell,200,4245.0,0.645,239.09375012012347
+band,20-24,main,NSD1,neural cell,200,8619.0,0.76,182.5950754488558
+band,20-24,main,NSD1,oligodendrocyte precursor cell,58,1252.5,0.25862068965517243,226.30066306094278
+band,20-24,main,NSD1,oligodendrocyte precursor cell,194,2687.0,0.5567010309278351,286.9727629086498
+band,20-24,main,NSD1,oligodendrocyte precursor cell,124,3471.5,0.5967741935483871,264.02829400880916
+band,20-24,main,NSD1,oligodendrocyte precursor cell,141,3730.0,0.6382978723404256,282.23867037195384
+band,20-24,main,NSD1,oligodendrocyte precursor cell,200,8315.0,0.755,202.30246477966634
+band,20-24,main,NSD1,oligodendrocyte precursor cell,200,5536.0,0.785,341.016861474794
+band,20-24,main,NSD1,oligodendrocyte precursor cell,169,7140.0,0.8698224852071006,312.41688549584006
+band,20-24,main,SETD5,astrocyte,200,2168.0,0.52,393.0680929999108
+band,20-24,main,SETD5,astrocyte,200,1468.0,0.565,571.6420907042631
+band,20-24,main,SETD5,astrocyte,200,3798.0,0.72,402.87757216585453
+band,20-24,main,SETD5,astrocyte,200,2933.5,0.72,461.56572238608044
+band,20-24,main,SETD5,astrocyte,200,2781.5,0.745,507.14212389895766
+band,20-24,main,SETD5,astrocyte,200,5989.5,0.875,472.2439518527464
+band,20-24,main,SETD5,astrocyte,200,6401.5,0.925,523.304096560982
+band,20-24,main,SETD5,microglial cell,107,2224.0,0.4953271028037383,307.545962028802
+band,20-24,main,SETD5,microglial cell,194,2780.5,0.5154639175257731,309.26989946865194
+band,20-24,main,SETD5,microglial cell,80,3161.5,0.6625,382.8807100477546
+band,20-24,main,SETD5,microglial cell,64,4215.5,0.6875,311.1731518641308
+band,20-24,main,SETD5,microglial cell,55,5088.0,0.7454545454545455,272.42432305723446
+band,20-24,main,SETD5,neural cell,200,1713.5,0.455,297.77970989568155
+band,20-24,main,SETD5,neural cell,200,2326.0,0.47,236.8780792496126
+band,20-24,main,SETD5,neural cell,200,2814.0,0.495,222.2981335539721
+band,20-24,main,SETD5,neural cell,200,2633.0,0.57,251.00969457614374
+band,20-24,main,SETD5,neural cell,200,3928.0,0.585,284.92677381912847
+band,20-24,main,SETD5,neural cell,200,4245.0,0.635,271.3829382392398
+band,20-24,main,SETD5,neural cell,200,8619.0,0.755,235.85197245477207
+band,20-24,main,SETD5,oligodendrocyte precursor cell,58,1252.5,0.5689655172413793,588.3817239584512
+band,20-24,main,SETD5,oligodendrocyte precursor cell,194,2687.0,0.6855670103092784,470.24948543854384
+band,20-24,main,SETD5,oligodendrocyte precursor cell,141,3730.0,0.8156028368794326,455.92400598546385
+band,20-24,main,SETD5,oligodendrocyte precursor cell,124,3471.5,0.8306451612903226,489.1686997527549
+band,20-24,main,SETD5,oligodendrocyte precursor cell,200,5536.0,0.915,561.9465211661391
+band,20-24,main,SETD5,oligodendrocyte precursor cell,169,7140.0,0.9230769230769231,538.6756371019401
+band,20-24,main,SETD5,oligodendrocyte precursor cell,200,8315.0,0.98,581.159807912496
+band,20-24,thin,ARID1B,astrocyte,200,250.0,0.125,580.0
+band,20-24,thin,ARID1B,astrocyte,200,250.0,0.165,760.0
+band,20-24,thin,ARID1B,astrocyte,200,250.0,0.17,740.0
+band,20-24,thin,ARID1B,astrocyte,200,250.0,0.17,740.0
+band,20-24,thin,ARID1B,astrocyte,200,250.0,0.175,860.0
+band,20-24,thin,ARID1B,astrocyte,200,250.0,0.195,820.0
+band,20-24,thin,ARID1B,astrocyte,200,250.0,0.21,1000.0
+band,20-24,thin,ARID1B,microglial cell,64,250.0,0.125,625.0
+band,20-24,thin,ARID1B,microglial cell,80,250.0,0.1375,550.0
+band,20-24,thin,ARID1B,microglial cell,194,250.0,0.16494845360824742,742.2680412371134
+band,20-24,thin,ARID1B,microglial cell,55,250.0,0.18181818181818182,727.2727272727273
+band,20-24,thin,ARID1B,microglial cell,107,250.0,0.2336448598130841,971.9626168224299
+band,20-24,thin,ARID1B,neural cell,200,250.0,0.14,640.0
+band,20-24,thin,ARID1B,neural cell,200,250.0,0.145,680.0
+band,20-24,thin,ARID1B,neural cell,200,250.0,0.225,1080.0
+band,20-24,thin,ARID1B,neural cell,200,250.0,0.23,1060.0
+band,20-24,thin,ARID1B,neural cell,200,250.0,0.24,1180.0
+band,20-24,thin,ARID1B,neural cell,200,250.0,0.245,1240.0
+band,20-24,thin,ARID1B,neural cell,200,250.0,0.255,1280.0
+band,20-24,thin,ARID1B,oligodendrocyte precursor cell,141,250.0,0.1347517730496454,680.8510638297872
+band,20-24,thin,ARID1B,oligodendrocyte precursor cell,194,250.0,0.16494845360824742,721.6494845360825
+band,20-24,thin,ARID1B,oligodendrocyte precursor cell,169,250.0,0.16568047337278108,781.0650887573964
+band,20-24,thin,ARID1B,oligodendrocyte precursor cell,58,250.0,0.1724137931034483,689.6551724137931
+band,20-24,thin,ARID1B,oligodendrocyte precursor cell,200,250.0,0.175,780.0
+band,20-24,thin,ARID1B,oligodendrocyte precursor cell,200,250.0,0.175,780.0
+band,20-24,thin,ARID1B,oligodendrocyte precursor cell,124,250.0,0.1935483870967742,838.7096774193549
+band,20-24,thin,CHD8,astrocyte,200,250.0,0.01,40.0
+band,20-24,thin,CHD8,astrocyte,200,250.0,0.015,60.0
+band,20-24,thin,CHD8,astrocyte,200,250.0,0.02,80.0
+band,20-24,thin,CHD8,astrocyte,200,250.0,0.03,120.0
+band,20-24,thin,CHD8,astrocyte,200,250.0,0.04,160.0
+band,20-24,thin,CHD8,astrocyte,200,250.0,0.04,160.0
+band,20-24,thin,CHD8,astrocyte,200,250.0,0.04,180.0
+band,20-24,thin,CHD8,microglial cell,107,250.0,0.0,0.0
+band,20-24,thin,CHD8,microglial cell,64,250.0,0.03125,125.0
+band,20-24,thin,CHD8,microglial cell,80,250.0,0.0375,150.0
+band,20-24,thin,CHD8,microglial cell,194,250.0,0.041237113402061855,185.56701030927834
+band,20-24,thin,CHD8,microglial cell,55,250.0,0.05454545454545454,218.1818181818182
+band,20-24,thin,CHD8,neural cell,200,250.0,0.005,20.0
+band,20-24,thin,CHD8,neural cell,200,250.0,0.01,40.0
+band,20-24,thin,CHD8,neural cell,200,250.0,0.03,120.0
+band,20-24,thin,CHD8,neural cell,200,250.0,0.03,120.0
+band,20-24,thin,CHD8,neural cell,200,250.0,0.03,120.0
+band,20-24,thin,CHD8,neural cell,200,250.0,0.04,160.0
+band,20-24,thin,CHD8,neural cell,200,250.0,0.05,240.0
+band,20-24,thin,CHD8,oligodendrocyte precursor cell,200,250.0,0.01,40.0
+band,20-24,thin,CHD8,oligodendrocyte precursor cell,141,250.0,0.014184397163120567,56.737588652482266
+band,20-24,thin,CHD8,oligodendrocyte precursor cell,169,250.0,0.023668639053254437,94.67455621301775
+band,20-24,thin,CHD8,oligodendrocyte precursor cell,124,250.0,0.024193548387096774,96.7741935483871
+band,20-24,thin,CHD8,oligodendrocyte precursor cell,200,250.0,0.025,100.0
+band,20-24,thin,CHD8,oligodendrocyte precursor cell,58,250.0,0.034482758620689655,137.93103448275863
+band,20-24,thin,CHD8,oligodendrocyte precursor cell,194,250.0,0.04639175257731959,185.56701030927834
+band,20-24,thin,CREBBP,astrocyte,200,250.0,0.055,240.0
+band,20-24,thin,CREBBP,astrocyte,200,250.0,0.06,280.0
+band,20-24,thin,CREBBP,astrocyte,200,250.0,0.07,280.0
+band,20-24,thin,CREBBP,astrocyte,200,250.0,0.08,340.0
+band,20-24,thin,CREBBP,astrocyte,200,250.0,0.085,340.0
+band,20-24,thin,CREBBP,astrocyte,200,250.0,0.105,440.0
+band,20-24,thin,CREBBP,astrocyte,200,250.0,0.125,500.0
+band,20-24,thin,CREBBP,microglial cell,194,250.0,0.05154639175257732,206.18556701030928
+band,20-24,thin,CREBBP,microglial cell,107,250.0,0.08411214953271028,336.4485981308411
+band,20-24,thin,CREBBP,microglial cell,64,250.0,0.09375,375.0
+band,20-24,thin,CREBBP,microglial cell,80,250.0,0.1375,600.0
+band,20-24,thin,CREBBP,microglial cell,55,250.0,0.14545454545454545,581.8181818181819
+band,20-24,thin,CREBBP,neural cell,200,250.0,0.04,160.0
+band,20-24,thin,CREBBP,neural cell,200,250.0,0.045,180.0
+band,20-24,thin,CREBBP,neural cell,200,250.0,0.065,320.0
+band,20-24,thin,CREBBP,neural cell,200,250.0,0.075,300.0
+band,20-24,thin,CREBBP,neural cell,200,250.0,0.075,300.0
+band,20-24,thin,CREBBP,neural cell,200,250.0,0.11,440.0
+band,20-24,thin,CREBBP,neural cell,200,250.0,0.12,480.0
+band,20-24,thin,CREBBP,oligodendrocyte precursor cell,200,250.0,0.03,120.0
+band,20-24,thin,CREBBP,oligodendrocyte precursor cell,58,250.0,0.034482758620689655,137.93103448275863
+band,20-24,thin,CREBBP,oligodendrocyte precursor cell,141,250.0,0.04964539007092199,198.58156028368793
+band,20-24,thin,CREBBP,oligodendrocyte precursor cell,194,250.0,0.06701030927835051,268.0412371134021
+band,20-24,thin,CREBBP,oligodendrocyte precursor cell,200,250.0,0.075,300.0
+band,20-24,thin,CREBBP,oligodendrocyte precursor cell,124,250.0,0.08870967741935484,419.35483870967744
+band,20-24,thin,CREBBP,oligodendrocyte precursor cell,169,250.0,0.08875739644970414,378.698224852071
+band,20-24,thin,EHMT1,astrocyte,200,250.0,0.04,200.0
+band,20-24,thin,EHMT1,astrocyte,200,250.0,0.06,280.0
+band,20-24,thin,EHMT1,astrocyte,200,250.0,0.075,340.0
+band,20-24,thin,EHMT1,astrocyte,200,250.0,0.085,380.0
+band,20-24,thin,EHMT1,astrocyte,200,250.0,0.105,440.0
+band,20-24,thin,EHMT1,astrocyte,200,250.0,0.125,500.0
+band,20-24,thin,EHMT1,astrocyte,200,250.0,0.125,520.0
+band,20-24,thin,EHMT1,microglial cell,55,250.0,0.03636363636363636,145.45454545454547
+band,20-24,thin,EHMT1,microglial cell,194,250.0,0.07731958762886598,309.2783505154639
+band,20-24,thin,EHMT1,microglial cell,107,250.0,0.11214953271028037,448.5981308411215
+band,20-24,thin,EHMT1,microglial cell,80,250.0,0.1125,450.0
+band,20-24,thin,EHMT1,microglial cell,64,250.0,0.171875,812.5
+band,20-24,thin,EHMT1,neural cell,200,250.0,0.07,300.0
+band,20-24,thin,EHMT1,neural cell,200,250.0,0.075,300.0
+band,20-24,thin,EHMT1,neural cell,200,250.0,0.085,340.0
+band,20-24,thin,EHMT1,neural cell,200,250.0,0.09,400.0
+band,20-24,thin,EHMT1,neural cell,200,250.0,0.105,440.0
+band,20-24,thin,EHMT1,neural cell,200,250.0,0.115,500.0
+band,20-24,thin,EHMT1,neural cell,200,250.0,0.12,560.0
+band,20-24,thin,EHMT1,oligodendrocyte precursor cell,58,250.0,0.017241379310344827,68.96551724137932
+band,20-24,thin,EHMT1,oligodendrocyte precursor cell,200,250.0,0.03,140.0
+band,20-24,thin,EHMT1,oligodendrocyte precursor cell,194,250.0,0.061855670103092786,247.42268041237114
+band,20-24,thin,EHMT1,oligodendrocyte precursor cell,200,250.0,0.065,280.0
+band,20-24,thin,EHMT1,oligodendrocyte precursor cell,169,250.0,0.07100591715976332,284.02366863905326
+band,20-24,thin,EHMT1,oligodendrocyte precursor cell,124,250.0,0.07258064516129033,354.83870967741933
+band,20-24,thin,EHMT1,oligodendrocyte precursor cell,141,250.0,0.09219858156028368,368.79432624113474
+band,20-24,thin,KDM6A,astrocyte,200,250.0,0.05,200.0
+band,20-24,thin,KDM6A,astrocyte,200,250.0,0.055,220.0
+band,20-24,thin,KDM6A,astrocyte,200,250.0,0.06,240.0
+band,20-24,thin,KDM6A,astrocyte,200,250.0,0.065,260.0
+band,20-24,thin,KDM6A,astrocyte,200,250.0,0.07,300.0
+band,20-24,thin,KDM6A,astrocyte,200,250.0,0.075,300.0
+band,20-24,thin,KDM6A,astrocyte,200,250.0,0.125,600.0
+band,20-24,thin,KDM6A,microglial cell,80,250.0,0.025,100.0
+band,20-24,thin,KDM6A,microglial cell,55,250.0,0.07272727272727272,290.90909090909093
+band,20-24,thin,KDM6A,microglial cell,107,250.0,0.08411214953271028,336.4485981308411
+band,20-24,thin,KDM6A,microglial cell,194,250.0,0.0979381443298969,432.9896907216495
+band,20-24,thin,KDM6A,microglial cell,64,250.0,0.140625,562.5
+band,20-24,thin,KDM6A,neural cell,200,250.0,0.03,120.0
+band,20-24,thin,KDM6A,neural cell,200,250.0,0.03,120.0
+band,20-24,thin,KDM6A,neural cell,200,250.0,0.035,140.0
+band,20-24,thin,KDM6A,neural cell,200,250.0,0.04,160.0
+band,20-24,thin,KDM6A,neural cell,200,250.0,0.05,220.0
+band,20-24,thin,KDM6A,neural cell,200,250.0,0.06,260.0
+band,20-24,thin,KDM6A,neural cell,200,250.0,0.065,280.0
+band,20-24,thin,KDM6A,oligodendrocyte precursor cell,200,250.0,0.015,60.0
+band,20-24,thin,KDM6A,oligodendrocyte precursor cell,58,250.0,0.017241379310344827,68.96551724137932
+band,20-24,thin,KDM6A,oligodendrocyte precursor cell,200,250.0,0.035,140.0
+band,20-24,thin,KDM6A,oligodendrocyte precursor cell,141,250.0,0.0425531914893617,198.58156028368793
+band,20-24,thin,KDM6A,oligodendrocyte precursor cell,169,250.0,0.047337278106508875,189.3491124260355
+band,20-24,thin,KDM6A,oligodendrocyte precursor cell,124,250.0,0.056451612903225805,225.80645161290323
+band,20-24,thin,KDM6A,oligodendrocyte precursor cell,194,250.0,0.06701030927835051,268.0412371134021
+band,20-24,thin,KMT2D,astrocyte,200,250.0,0.0,0.0
+band,20-24,thin,KMT2D,astrocyte,200,250.0,0.01,40.0
+band,20-24,thin,KMT2D,astrocyte,200,250.0,0.01,40.0
+band,20-24,thin,KMT2D,astrocyte,200,250.0,0.015,60.0
+band,20-24,thin,KMT2D,astrocyte,200,250.0,0.015,60.0
+band,20-24,thin,KMT2D,astrocyte,200,250.0,0.015,60.0
+band,20-24,thin,KMT2D,astrocyte,200,250.0,0.025,100.0
+band,20-24,thin,KMT2D,microglial cell,107,250.0,0.009345794392523364,37.38317757009346
+band,20-24,thin,KMT2D,microglial cell,80,250.0,0.0125,50.0
+band,20-24,thin,KMT2D,microglial cell,64,250.0,0.015625,62.5
+band,20-24,thin,KMT2D,microglial cell,55,250.0,0.01818181818181818,72.72727272727273
+band,20-24,thin,KMT2D,microglial cell,194,250.0,0.020618556701030927,82.47422680412372
+band,20-24,thin,KMT2D,neural cell,200,250.0,0.0,0.0
+band,20-24,thin,KMT2D,neural cell,200,250.0,0.0,0.0
+band,20-24,thin,KMT2D,neural cell,200,250.0,0.005,20.0
+band,20-24,thin,KMT2D,neural cell,200,250.0,0.01,40.0
+band,20-24,thin,KMT2D,neural cell,200,250.0,0.015,60.0
+band,20-24,thin,KMT2D,neural cell,200,250.0,0.02,80.0
+band,20-24,thin,KMT2D,neural cell,200,250.0,0.04,160.0
+band,20-24,thin,KMT2D,oligodendrocyte precursor cell,194,250.0,0.0,0.0
+band,20-24,thin,KMT2D,oligodendrocyte precursor cell,141,250.0,0.0070921985815602835,28.368794326241133
+band,20-24,thin,KMT2D,oligodendrocyte precursor cell,200,250.0,0.015,60.0
+band,20-24,thin,KMT2D,oligodendrocyte precursor cell,169,250.0,0.01775147928994083,71.00591715976331
+band,20-24,thin,KMT2D,oligodendrocyte precursor cell,200,250.0,0.02,80.0
+band,20-24,thin,KMT2D,oligodendrocyte precursor cell,124,250.0,0.024193548387096774,96.7741935483871
+band,20-24,thin,KMT2D,oligodendrocyte precursor cell,58,250.0,0.034482758620689655,137.93103448275863
+band,20-24,thin,NSD1,astrocyte,200,250.0,0.055,220.0
+band,20-24,thin,NSD1,astrocyte,200,250.0,0.055,220.0
+band,20-24,thin,NSD1,astrocyte,200,250.0,0.055,240.0
+band,20-24,thin,NSD1,astrocyte,200,250.0,0.07,300.0
+band,20-24,thin,NSD1,astrocyte,200,250.0,0.09,420.0
+band,20-24,thin,NSD1,astrocyte,200,250.0,0.135,560.0
+band,20-24,thin,NSD1,astrocyte,200,250.0,0.15,620.0
+band,20-24,thin,NSD1,microglial cell,55,250.0,0.05454545454545454,218.1818181818182
+band,20-24,thin,NSD1,microglial cell,107,250.0,0.06542056074766354,261.68224299065423
+band,20-24,thin,NSD1,microglial cell,64,250.0,0.078125,375.0
+band,20-24,thin,NSD1,microglial cell,80,250.0,0.0875,350.0
+band,20-24,thin,NSD1,microglial cell,194,250.0,0.09278350515463918,432.9896907216495
+band,20-24,thin,NSD1,neural cell,200,250.0,0.035,140.0
+band,20-24,thin,NSD1,neural cell,200,250.0,0.055,240.0
+band,20-24,thin,NSD1,neural cell,200,250.0,0.06,240.0
+band,20-24,thin,NSD1,neural cell,200,250.0,0.06,260.0
+band,20-24,thin,NSD1,neural cell,200,250.0,0.085,380.0
+band,20-24,thin,NSD1,neural cell,200,250.0,0.09,360.0
+band,20-24,thin,NSD1,neural cell,200,250.0,0.1,440.0
+band,20-24,thin,NSD1,oligodendrocyte precursor cell,58,250.0,0.017241379310344827,68.96551724137932
+band,20-24,thin,NSD1,oligodendrocyte precursor cell,141,250.0,0.028368794326241134,113.47517730496453
+band,20-24,thin,NSD1,oligodendrocyte precursor cell,169,250.0,0.04142011834319527,189.3491124260355
+band,20-24,thin,NSD1,oligodendrocyte precursor cell,200,250.0,0.06,240.0
+band,20-24,thin,NSD1,oligodendrocyte precursor cell,194,250.0,0.06701030927835051,268.0412371134021
+band,20-24,thin,NSD1,oligodendrocyte precursor cell,200,250.0,0.08,340.0
+band,20-24,thin,NSD1,oligodendrocyte precursor cell,124,250.0,0.08064516129032258,322.5806451612903
+band,20-24,thin,SETD5,astrocyte,200,250.0,0.09,380.0
+band,20-24,thin,SETD5,astrocyte,200,250.0,0.095,400.0
+band,20-24,thin,SETD5,astrocyte,200,250.0,0.1,400.0
+band,20-24,thin,SETD5,astrocyte,200,250.0,0.1,480.0
+band,20-24,thin,SETD5,astrocyte,200,250.0,0.125,520.0
+band,20-24,thin,SETD5,astrocyte,200,250.0,0.13,560.0
+band,20-24,thin,SETD5,astrocyte,200,250.0,0.15,640.0
+band,20-24,thin,SETD5,microglial cell,107,250.0,0.06542056074766354,261.68224299065423
+band,20-24,thin,SETD5,microglial cell,55,250.0,0.07272727272727272,290.90909090909093
+band,20-24,thin,SETD5,microglial cell,64,250.0,0.078125,312.5
+band,20-24,thin,SETD5,microglial cell,194,250.0,0.08247422680412371,350.5154639175258
+band,20-24,thin,SETD5,microglial cell,80,250.0,0.0875,350.0
+band,20-24,thin,SETD5,neural cell,200,250.0,0.045,220.0
+band,20-24,thin,SETD5,neural cell,200,250.0,0.06,240.0
+band,20-24,thin,SETD5,neural cell,200,250.0,0.07,280.0
+band,20-24,thin,SETD5,neural cell,200,250.0,0.07,280.0
+band,20-24,thin,SETD5,neural cell,200,250.0,0.075,320.0
+band,20-24,thin,SETD5,neural cell,200,250.0,0.08,320.0
+band,20-24,thin,SETD5,neural cell,200,250.0,0.085,340.0
+band,20-24,thin,SETD5,oligodendrocyte precursor cell,194,250.0,0.11855670103092783,494.8453608247423
+band,20-24,thin,SETD5,oligodendrocyte precursor cell,141,250.0,0.12056737588652482,510.63829787234044
+band,20-24,thin,SETD5,oligodendrocyte precursor cell,200,250.0,0.13,540.0
+band,20-24,thin,SETD5,oligodendrocyte precursor cell,58,250.0,0.13793103448275862,551.7241379310345
+band,20-24,thin,SETD5,oligodendrocyte precursor cell,169,250.0,0.14792899408284024,615.3846153846154
+band,20-24,thin,SETD5,oligodendrocyte precursor cell,200,250.0,0.15,680.0
+band,20-24,thin,SETD5,oligodendrocyte precursor cell,124,250.0,0.1774193548387097,774.1935483870968
+week,23,alternate,ARID1B,astrocyte,200,2817.5,0.805,833.325505530678
+week,23,alternate,ARID1B,astrocyte,200,2943.5,0.84,933.6663313561576
+week,23,alternate,ARID1B,astrocyte,200,2781.5,0.855,912.1829569322732
+week,23,alternate,ARID1B,astrocyte,200,3716.0,0.895,869.894320067542
+week,23,alternate,ARID1B,microglial cell,107,2224.0,0.8037383177570093,972.703507812025
+week,23,alternate,ARID1B,microglial cell,194,2780.5,0.8144329896907216,976.2495621781544
+week,23,alternate,ARID1B,microglial cell,80,3161.5,0.85,1015.9905455597897
+week,23,alternate,ARID1B,microglial cell,64,4215.5,0.953125,1003.315302739487
+week,23,alternate,ARID1B,neural cell,200,2867.5,0.81,881.9055800759892
+week,23,alternate,ARID1B,neural cell,200,3929.5,0.85,971.0593867964456
+week,23,alternate,ARID1B,neural cell,200,2698.0,0.875,916.3466448422275
+week,23,alternate,ARID1B,neural cell,200,2961.5,0.9,1093.4699173369384
+week,23,alternate,ARID1B,oligodendrocyte precursor cell,194,2687.0,0.7680412371134021,771.6914632837642
+week,23,alternate,ARID1B,oligodendrocyte precursor cell,124,3471.5,0.8709677419354839,820.7391154847478
+week,23,alternate,ARID1B,oligodendrocyte precursor cell,141,3730.0,0.8936170212765957,818.3251389482685
+week,23,alternate,ARID1B,oligodendrocyte precursor cell,200,5523.0,0.945,766.378805403127
+week,23,alternate,CHD8,astrocyte,200,2817.5,0.27,106.0108131029365
+week,23,alternate,CHD8,astrocyte,200,2781.5,0.295,120.56679082930916
+week,23,alternate,CHD8,astrocyte,200,2943.5,0.305,114.17900956213073
+week,23,alternate,CHD8,astrocyte,200,3716.0,0.345,102.47751026230749
+week,23,alternate,CHD8,microglial cell,107,2224.0,0.18691588785046728,89.40289593860524
+week,23,alternate,CHD8,microglial cell,194,2780.5,0.25257731958762886,89.42744081021262
+week,23,alternate,CHD8,microglial cell,80,3161.5,0.325,114.56273214027303
+week,23,alternate,CHD8,microglial cell,64,4215.5,0.375,116.32641191182458
+week,23,alternate,CHD8,neural cell,200,2698.0,0.31,104.92518834071308
+week,23,alternate,CHD8,neural cell,200,2961.5,0.31,114.24312569191893
+week,23,alternate,CHD8,neural cell,200,2867.5,0.355,106.86620558567868
+week,23,alternate,CHD8,neural cell,200,3929.5,0.365,97.0108300227595
+week,23,alternate,CHD8,oligodendrocyte precursor cell,194,2687.0,0.24742268041237114,88.02105753080436
+week,23,alternate,CHD8,oligodendrocyte precursor cell,124,3471.5,0.3064516129032258,112.57020287197288
+week,23,alternate,CHD8,oligodendrocyte precursor cell,141,3730.0,0.3333333333333333,118.57364258230012
+week,23,alternate,CHD8,oligodendrocyte precursor cell,200,5523.0,0.395,106.35460972941354
+week,23,alternate,CREBBP,astrocyte,200,2817.5,0.515,288.5104407231816
+week,23,alternate,CREBBP,astrocyte,200,2781.5,0.625,344.2499159205274
+week,23,alternate,CREBBP,astrocyte,200,2943.5,0.665,387.3414501601397
+week,23,alternate,CREBBP,astrocyte,200,3716.0,0.71,402.9229380767999
+week,23,alternate,CREBBP,microglial cell,107,2224.0,0.5327102803738317,346.8832362417883
+week,23,alternate,CREBBP,microglial cell,194,2780.5,0.5567010309278351,305.5437561015598
+week,23,alternate,CREBBP,microglial cell,80,3161.5,0.7125,431.1176498962906
+week,23,alternate,CREBBP,microglial cell,64,4215.5,0.78125,456.5811667539115
+week,23,alternate,CREBBP,neural cell,200,3929.5,0.545,248.23359447000226
+week,23,alternate,CREBBP,neural cell,200,2867.5,0.565,260.42153011655677
+week,23,alternate,CREBBP,neural cell,200,2698.0,0.625,265.81047712980643
+week,23,alternate,CREBBP,neural cell,200,2961.5,0.63,315.52863286339516
+week,23,alternate,CREBBP,oligodendrocyte precursor cell,194,2687.0,0.5463917525773195,219.44975987132045
+week,23,alternate,CREBBP,oligodendrocyte precursor cell,124,3471.5,0.5967741935483871,298.8227203510553
+week,23,alternate,CREBBP,oligodendrocyte precursor cell,141,3730.0,0.6170212765957447,320.6498503634032
+week,23,alternate,CREBBP,oligodendrocyte precursor cell,200,5523.0,0.795,307.33354135043766
+week,23,alternate,EHMT1,astrocyte,200,2817.5,0.61,344.8706198411985
+week,23,alternate,EHMT1,astrocyte,200,2781.5,0.625,390.25566505276385
+week,23,alternate,EHMT1,astrocyte,200,3716.0,0.725,444.84555591138025
+week,23,alternate,EHMT1,astrocyte,200,2943.5,0.745,489.95802837420655
+week,23,alternate,EHMT1,microglial cell,194,2780.5,0.5979381443298969,385.03481459952656
+week,23,alternate,EHMT1,microglial cell,107,2224.0,0.5981308411214953,486.3517539060125
+week,23,alternate,EHMT1,microglial cell,80,3161.5,0.7375,385.8955187882881
+week,23,alternate,EHMT1,microglial cell,64,4215.5,0.78125,392.60164020240796
+week,23,alternate,EHMT1,neural cell,200,2867.5,0.56,385.96338328031527
+week,23,alternate,EHMT1,neural cell,200,3929.5,0.625,337.6357319419571
+week,23,alternate,EHMT1,neural cell,200,2961.5,0.66,414.81134923851516
+week,23,alternate,EHMT1,neural cell,200,2698.0,0.685,373.06733632253537
+week,23,alternate,EHMT1,oligodendrocyte precursor cell,194,2687.0,0.520618556701031,242.3593501875572
+week,23,alternate,EHMT1,oligodendrocyte precursor cell,124,3471.5,0.6290322580645161,311.1031061189069
+week,23,alternate,EHMT1,oligodendrocyte precursor cell,141,3730.0,0.6382978723404256,340.69046601111586
+week,23,alternate,EHMT1,oligodendrocyte precursor cell,200,5523.0,0.795,368.33103810701306
+week,23,alternate,KDM6A,astrocyte,200,2781.5,0.52,277.6208999359092
+week,23,alternate,KDM6A,astrocyte,200,3716.0,0.53,251.53570700748202
+week,23,alternate,KDM6A,astrocyte,200,2817.5,0.565,391.8374357728792
+week,23,alternate,KDM6A,astrocyte,200,2943.5,0.57,296.2873032941367
+week,23,alternate,KDM6A,microglial cell,107,2224.0,0.37383177570093457,193.1102552273873
+week,23,alternate,KDM6A,microglial cell,80,3161.5,0.5875,247.21431672374703
+week,23,alternate,KDM6A,microglial cell,194,2780.5,0.6237113402061856,438.44286952784796
+week,23,alternate,KDM6A,microglial cell,64,4215.5,0.640625,311.1731518641308
+week,23,alternate,KDM6A,neural cell,200,2961.5,0.365,170.00465132726032
+week,23,alternate,KDM6A,neural cell,200,2867.5,0.39,152.51778855431812
+week,23,alternate,KDM6A,neural cell,200,2698.0,0.42,171.37780762316467
+week,23,alternate,KDM6A,neural cell,200,3929.5,0.525,227.30968995528943
+week,23,alternate,KDM6A,oligodendrocyte precursor cell,141,3730.0,0.40425531914893614,160.3249251817016
+week,23,alternate,KDM6A,oligodendrocyte precursor cell,124,3471.5,0.4435483870967742,182.1590555564652
+week,23,alternate,KDM6A,oligodendrocyte precursor cell,194,2687.0,0.5,204.98054493474987
+week,23,alternate,KDM6A,oligodendrocyte precursor cell,200,5523.0,0.58,166.5700872968021
+week,23,alternate,KMT2D,astrocyte,200,2817.5,0.09,24.154362479150087
+week,23,alternate,KMT2D,astrocyte,200,2943.5,0.115,39.02320579971556
+week,23,alternate,KMT2D,astrocyte,200,2781.5,0.155,58.69699027216367
+week,23,alternate,KMT2D,astrocyte,200,3716.0,0.195,47.74520364493872
+week,23,alternate,KMT2D,microglial cell,194,2780.5,0.13402061855670103,42.229624827044844
+week,23,alternate,KMT2D,microglial cell,107,2224.0,0.17757009345794392,78.67454842597262
+week,23,alternate,KMT2D,microglial cell,64,4215.5,0.234375,58.16320595591229
+week,23,alternate,KMT2D,microglial cell,80,3161.5,0.2375,69.34060103227051
+week,23,alternate,KMT2D,neural cell,200,2961.5,0.075,20.400558159271238
+week,23,alternate,KMT2D,neural cell,200,3929.5,0.11,20.923904514712834
+week,23,alternate,KMT2D,neural cell,200,2867.5,0.15,35.276223203039564
+week,23,alternate,KMT2D,neural cell,200,2698.0,0.16,41.97007533628523
+week,23,alternate,KMT2D,oligodendrocyte precursor cell,194,2687.0,0.10824742268041238,28.938429873141157
+week,23,alternate,KMT2D,oligodendrocyte precursor cell,141,3730.0,0.1276595744680851,33.401026079521166
+week,23,alternate,KMT2D,oligodendrocyte precursor cell,124,3471.5,0.1774193548387097,55.26173595533214
+week,23,alternate,KMT2D,oligodendrocyte precursor cell,200,5523.0,0.245,44.57509378365126
+week,23,alternate,NSD1,astrocyte,200,2781.5,0.62,410.8789319051457
+week,23,alternate,NSD1,astrocyte,200,2817.5,0.625,364.99925524049024
+week,23,alternate,NSD1,astrocyte,200,2943.5,0.625,414.80222461179136
+week,23,alternate,NSD1,astrocyte,200,3716.0,0.69,458.81976185624035
+week,23,alternate,NSD1,microglial cell,107,2224.0,0.5046728971962616,329.0026570540673
+week,23,alternate,NSD1,microglial cell,194,2780.5,0.5515463917525774,321.69037735895927
+week,23,alternate,NSD1,microglial cell,80,3161.5,0.7125,400.9695624909556
+week,23,alternate,NSD1,microglial cell,64,4215.5,0.734375,386.7853196068167
+week,23,alternate,NSD1,neural cell,200,2698.0,0.5,248.3229457396876
+week,23,alternate,NSD1,neural cell,200,2867.5,0.53,288.43500148367644
+week,23,alternate,NSD1,neural cell,200,2961.5,0.55,252.96692117496335
+week,23,alternate,NSD1,neural cell,200,3929.5,0.645,295.7879229125314
+week,23,alternate,NSD1,oligodendrocyte precursor cell,194,2687.0,0.5567010309278351,286.9727629086498
+week,23,alternate,NSD1,oligodendrocyte precursor cell,124,3471.5,0.5967741935483871,264.02829400880916
+week,23,alternate,NSD1,oligodendrocyte precursor cell,141,3730.0,0.6382978723404256,282.23867037195384
+week,23,alternate,NSD1,oligodendrocyte precursor cell,200,5523.0,0.77,347.9985391881546
+week,23,alternate,SETD5,astrocyte,200,2817.5,0.59,362.31543718725135
+week,23,alternate,SETD5,astrocyte,200,2943.5,0.67,404.6850971822355
+week,23,alternate,SETD5,astrocyte,200,2781.5,0.7,471.1623273198002
+week,23,alternate,SETD5,astrocyte,200,3716.0,0.745,446.0100730734519
+week,23,alternate,SETD5,microglial cell,107,2224.0,0.4953271028037383,307.545962028802
+week,23,alternate,SETD5,microglial cell,194,2780.5,0.5154639175257731,309.26989946865194
+week,23,alternate,SETD5,microglial cell,80,3161.5,0.6625,382.8807100477546
+week,23,alternate,SETD5,microglial cell,64,4215.5,0.6875,311.1731518641308
+week,23,alternate,SETD5,neural cell,200,2867.5,0.485,239.67081058535706
+week,23,alternate,SETD5,neural cell,200,2961.5,0.545,248.8868095431091
+week,23,alternate,SETD5,neural cell,200,3929.5,0.56,251.086854176554
+week,23,alternate,SETD5,neural cell,200,2698.0,0.575,271.63965425984605
+week,23,alternate,SETD5,oligodendrocyte precursor cell,194,2687.0,0.6855670103092784,470.24948543854384
+week,23,alternate,SETD5,oligodendrocyte precursor cell,141,3730.0,0.8156028368794326,455.92400598546385
+week,23,alternate,SETD5,oligodendrocyte precursor cell,124,3471.5,0.8306451612903226,489.1686997527549
+week,23,alternate,SETD5,oligodendrocyte precursor cell,200,5523.0,0.91,579.4762191874664
+week,23,main,ARID1B,astrocyte,200,2428.0,0.775,820.8862248923712
+week,23,main,ARID1B,astrocyte,200,2884.5,0.845,847.2833804122986
+week,23,main,ARID1B,astrocyte,200,2733.5,0.89,846.4122309702235
+week,23,main,ARID1B,astrocyte,200,3947.5,0.92,911.8698171090537
+week,23,main,ARID1B,microglial cell,107,2224.0,0.8037383177570093,972.703507812025
+week,23,main,ARID1B,microglial cell,194,2780.5,0.8144329896907216,976.2495621781544
+week,23,main,ARID1B,microglial cell,80,3161.5,0.85,1015.9905455597897
+week,23,main,ARID1B,microglial cell,64,4215.5,0.953125,1003.315302739487
+week,23,main,ARID1B,neural cell,200,2873.5,0.78,778.0673864971747
+week,23,main,ARID1B,neural cell,200,2438.5,0.84,919.8139375075309
+week,23,main,ARID1B,neural cell,200,2713.5,0.86,887.7986867155723
+week,23,main,ARID1B,neural cell,200,3820.5,0.905,924.6720105207127
+week,23,main,ARID1B,oligodendrocyte precursor cell,194,2687.0,0.7680412371134021,771.6914632837642
+week,23,main,ARID1B,oligodendrocyte precursor cell,124,3471.5,0.8709677419354839,820.7391154847478
+week,23,main,ARID1B,oligodendrocyte precursor cell,141,3730.0,0.8936170212765957,818.3251389482685
+week,23,main,ARID1B,oligodendrocyte precursor cell,200,5451.5,0.96,795.1511665143532
+week,23,main,CHD8,astrocyte,200,2428.0,0.265,96.90056617616523
+week,23,main,CHD8,astrocyte,200,2733.5,0.265,114.42239418671541
+week,23,main,CHD8,astrocyte,200,2884.5,0.305,118.6748708720809
+week,23,main,CHD8,astrocyte,200,3947.5,0.32,96.79679602605154
+week,23,main,CHD8,microglial cell,107,2224.0,0.18691588785046728,89.40289593860524
+week,23,main,CHD8,microglial cell,194,2780.5,0.25257731958762886,89.42744081021262
+week,23,main,CHD8,microglial cell,80,3161.5,0.325,114.56273214027303
+week,23,main,CHD8,microglial cell,64,4215.5,0.375,116.32641191182458
+week,23,main,CHD8,neural cell,200,2438.5,0.275,104.98524837958848
+week,23,main,CHD8,neural cell,200,2873.5,0.315,90.75877169347359
+week,23,main,CHD8,neural cell,200,2713.5,0.33,96.45220300119799
+week,23,main,CHD8,neural cell,200,3820.5,0.35,109.59075680245483
+week,23,main,CHD8,oligodendrocyte precursor cell,194,2687.0,0.24742268041237114,88.02105753080436
+week,23,main,CHD8,oligodendrocyte precursor cell,124,3471.5,0.3064516129032258,112.57020287197288
+week,23,main,CHD8,oligodendrocyte precursor cell,141,3730.0,0.3333333333333333,118.57364258230012
+week,23,main,CHD8,oligodendrocyte precursor cell,200,5451.5,0.385,103.67901645402713
+week,23,main,CREBBP,astrocyte,200,2428.0,0.515,281.0116419108792
+week,23,main,CREBBP,astrocyte,200,2733.5,0.675,390.2900842807142
+week,23,main,CREBBP,astrocyte,200,2884.5,0.68,393.2830023086402
+week,23,main,CREBBP,astrocyte,200,3947.5,0.7,390.48707487782156
+week,23,main,CREBBP,microglial cell,107,2224.0,0.5327102803738317,346.8832362417883
+week,23,main,CREBBP,microglial cell,194,2780.5,0.5567010309278351,305.5437561015598
+week,23,main,CREBBP,microglial cell,80,3161.5,0.7125,431.1176498962906
+week,23,main,CREBBP,microglial cell,64,4215.5,0.78125,456.5811667539115
+week,23,main,CREBBP,neural cell,200,2873.5,0.495,257.1498531315085
+week,23,main,CREBBP,neural cell,200,3820.5,0.535,242.6652472054357
+week,23,main,CREBBP,neural cell,200,2438.5,0.58,281.5513479270782
+week,23,main,CREBBP,neural cell,200,2713.5,0.585,252.09098511676746
+week,23,main,CREBBP,oligodendrocyte precursor cell,194,2687.0,0.5463917525773195,219.44975987132045
+week,23,main,CREBBP,oligodendrocyte precursor cell,124,3471.5,0.5967741935483871,298.8227203510553
+week,23,main,CREBBP,oligodendrocyte precursor cell,141,3730.0,0.6170212765957447,320.6498503634032
+week,23,main,CREBBP,oligodendrocyte precursor cell,200,5451.5,0.75,292.64238515249593
+week,23,main,EHMT1,astrocyte,200,2428.0,0.575,340.5362754190949
+week,23,main,EHMT1,astrocyte,200,2733.5,0.69,456.12214668950935
+week,23,main,EHMT1,astrocyte,200,2884.5,0.71,470.5596624113906
+week,23,main,EHMT1,astrocyte,200,3947.5,0.795,468.58448985338583
+week,23,main,EHMT1,microglial cell,194,2780.5,0.5979381443298969,385.03481459952656
+week,23,main,EHMT1,microglial cell,107,2224.0,0.5981308411214953,486.3517539060125
+week,23,main,EHMT1,microglial cell,80,3161.5,0.7375,385.8955187882881
+week,23,main,EHMT1,microglial cell,64,4215.5,0.78125,392.60164020240796
+week,23,main,EHMT1,neural cell,200,2873.5,0.575,381.9431642100347
+week,23,main,EHMT1,neural cell,200,2438.5,0.63,418.74797933222226
+week,23,main,EHMT1,neural cell,200,3820.5,0.665,339.5356483076056
+week,23,main,EHMT1,neural cell,200,2713.5,0.67,366.0799523000014
+week,23,main,EHMT1,oligodendrocyte precursor cell,194,2687.0,0.520618556701031,242.3593501875572
+week,23,main,EHMT1,oligodendrocyte precursor cell,124,3471.5,0.6290322580645161,311.1031061189069
+week,23,main,EHMT1,oligodendrocyte precursor cell,141,3730.0,0.6382978723404256,340.69046601111586
+week,23,main,EHMT1,oligodendrocyte precursor cell,200,5451.5,0.775,356.18758878560936
+week,23,main,KDM6A,astrocyte,200,2733.5,0.515,269.59796986458974
+week,23,main,KDM6A,astrocyte,200,2428.0,0.54,297.62316754107894
+week,23,main,KDM6A,astrocyte,200,2884.5,0.56,288.4075350263362
+week,23,main,KDM6A,astrocyte,200,3947.5,0.605,271.6910070276674
+week,23,main,KDM6A,microglial cell,107,2224.0,0.37383177570093457,193.1102552273873
+week,23,main,KDM6A,microglial cell,80,3161.5,0.5875,247.21431672374703
+week,23,main,KDM6A,microglial cell,194,2780.5,0.6237113402061856,438.44286952784796
+week,23,main,KDM6A,microglial cell,64,4215.5,0.640625,311.1731518641308
+week,23,main,KDM6A,neural cell,200,2438.5,0.33,155.09184419711934
+week,23,main,KDM6A,neural cell,200,2873.5,0.395,146.53760013008758
+week,23,main,KDM6A,neural cell,200,2713.5,0.42,139.19806569491072
+week,23,main,KDM6A,neural cell,200,3820.5,0.52,246.57920280552338
+week,23,main,KDM6A,oligodendrocyte precursor cell,141,3730.0,0.40425531914893614,160.3249251817016
+week,23,main,KDM6A,oligodendrocyte precursor cell,124,3471.5,0.4435483870967742,182.1590555564652
+week,23,main,KDM6A,oligodendrocyte precursor cell,194,2687.0,0.5,204.98054493474987
+week,23,main,KDM6A,oligodendrocyte precursor cell,200,5451.5,0.53,171.40482558931905
+week,23,main,KMT2D,astrocyte,200,2428.0,0.115,34.60734506291615
+week,23,main,KMT2D,astrocyte,200,2884.5,0.13,37.25838969239749
+week,23,main,KMT2D,astrocyte,200,2733.5,0.15,54.8600520073293
+week,23,main,KMT2D,astrocyte,200,3947.5,0.19,45.098507239410374
+week,23,main,KMT2D,microglial cell,194,2780.5,0.13402061855670103,42.229624827044844
+week,23,main,KMT2D,microglial cell,107,2224.0,0.17757009345794392,78.67454842597262
+week,23,main,KMT2D,microglial cell,64,4215.5,0.234375,58.16320595591229
+week,23,main,KMT2D,microglial cell,80,3161.5,0.2375,69.34060103227051
+week,23,main,KMT2D,neural cell,200,2713.5,0.09,23.017002988922247
+week,23,main,KMT2D,neural cell,200,2438.5,0.11,36.983439770082306
+week,23,main,KMT2D,neural cell,200,3820.5,0.145,32.2901337007233
+week,23,main,KMT2D,neural cell,200,2873.5,0.15,34.97994325685961
+week,23,main,KMT2D,oligodendrocyte precursor cell,194,2687.0,0.10824742268041238,28.938429873141157
+week,23,main,KMT2D,oligodendrocyte precursor cell,141,3730.0,0.1276595744680851,33.401026079521166
+week,23,main,KMT2D,oligodendrocyte precursor cell,124,3471.5,0.1774193548387097,55.26173595533214
+week,23,main,KMT2D,oligodendrocyte precursor cell,200,5451.5,0.21,41.806055021785134
+week,23,main,NSD1,astrocyte,200,2428.0,0.57,321.1561621838619
+week,23,main,NSD1,astrocyte,200,2733.5,0.57,369.9134935351347
+week,23,main,NSD1,astrocyte,200,2884.5,0.61,375.34377764193033
+week,23,main,NSD1,astrocyte,200,3947.5,0.71,406.9865287458985
+week,23,main,NSD1,microglial cell,107,2224.0,0.5046728971962616,329.0026570540673
+week,23,main,NSD1,microglial cell,194,2780.5,0.5515463917525774,321.69037735895927
+week,23,main,NSD1,microglial cell,80,3161.5,0.7125,400.9695624909556
+week,23,main,NSD1,microglial cell,64,4215.5,0.734375,386.7853196068167
+week,23,main,NSD1,neural cell,200,2438.5,0.51,268.42819187962965
+week,23,main,NSD1,neural cell,200,2873.5,0.555,293.07520026017517
+week,23,main,NSD1,neural cell,200,2713.5,0.57,242.2265552643722
+week,23,main,NSD1,neural cell,200,3820.5,0.59,300.39609230672886
+week,23,main,NSD1,oligodendrocyte precursor cell,194,2687.0,0.5567010309278351,286.9727629086498
+week,23,main,NSD1,oligodendrocyte precursor cell,124,3471.5,0.5967741935483871,264.02829400880916
+week,23,main,NSD1,oligodendrocyte precursor cell,141,3730.0,0.6382978723404256,282.23867037195384
+week,23,main,NSD1,oligodendrocyte precursor cell,200,5451.5,0.765,331.940076872974
+week,23,main,SETD5,astrocyte,200,2428.0,0.645,426.362491175127
+week,23,main,SETD5,astrocyte,200,2884.5,0.685,387.76324087272945
+week,23,main,SETD5,astrocyte,200,2733.5,0.72,479.6335975497933
+week,23,main,SETD5,astrocyte,200,3947.5,0.775,421.2860554315652
+week,23,main,SETD5,microglial cell,107,2224.0,0.4953271028037383,307.545962028802
+week,23,main,SETD5,microglial cell,194,2780.5,0.5154639175257731,309.26989946865194
+week,23,main,SETD5,microglial cell,80,3161.5,0.6625,382.8807100477546
+week,23,main,SETD5,microglial cell,64,4215.5,0.6875,311.1731518641308
+week,23,main,SETD5,neural cell,200,2873.5,0.485,224.06071761826294
+week,23,main,SETD5,neural cell,200,2713.5,0.49,223.59374332095896
+week,23,main,SETD5,neural cell,200,2438.5,0.58,261.27010676283953
+week,23,main,SETD5,neural cell,200,3820.5,0.64,293.5466700065754
+week,23,main,SETD5,oligodendrocyte precursor cell,194,2687.0,0.6855670103092784,470.24948543854384
+week,23,main,SETD5,oligodendrocyte precursor cell,141,3730.0,0.8156028368794326,455.92400598546385
+week,23,main,SETD5,oligodendrocyte precursor cell,124,3471.5,0.8306451612903226,489.1686997527549
+week,23,main,SETD5,oligodendrocyte precursor cell,200,5451.5,0.89,581.9402859032491
+week,23,thin,ARID1B,astrocyte,200,250.0,0.16,740.0
+week,23,thin,ARID1B,astrocyte,200,250.0,0.17,720.0
+week,23,thin,ARID1B,astrocyte,200,250.0,0.2,920.0
+week,23,thin,ARID1B,astrocyte,200,250.0,0.21,960.0
+week,23,thin,ARID1B,microglial cell,107,250.0,0.205607476635514,859.8130841121496
+week,23,thin,ARID1B,microglial cell,194,250.0,0.211340206185567,948.4536082474227
+week,23,thin,ARID1B,microglial cell,80,250.0,0.2125,900.0
+week,23,thin,ARID1B,microglial cell,64,250.0,0.3125,1312.5
+week,23,thin,ARID1B,neural cell,200,250.0,0.18,860.0
+week,23,thin,ARID1B,neural cell,200,250.0,0.19,880.0
+week,23,thin,ARID1B,neural cell,200,250.0,0.24,1140.0
+week,23,thin,ARID1B,neural cell,200,250.0,0.24,1180.0
+week,23,thin,ARID1B,oligodendrocyte precursor cell,141,250.0,0.15602836879432624,709.2198581560284
+week,23,thin,ARID1B,oligodendrocyte precursor cell,124,250.0,0.1774193548387097,838.7096774193549
+week,23,thin,ARID1B,oligodendrocyte precursor cell,200,250.0,0.18,780.0
+week,23,thin,ARID1B,oligodendrocyte precursor cell,194,250.0,0.19072164948453607,927.8350515463917
+week,23,thin,CHD8,astrocyte,200,250.0,0.02,80.0
+week,23,thin,CHD8,astrocyte,200,250.0,0.025,100.0
+week,23,thin,CHD8,astrocyte,200,250.0,0.03,120.0
+week,23,thin,CHD8,astrocyte,200,250.0,0.04,160.0
+week,23,thin,CHD8,microglial cell,107,250.0,0.0,0.0
+week,23,thin,CHD8,microglial cell,64,250.0,0.0,0.0
+week,23,thin,CHD8,microglial cell,194,250.0,0.030927835051546393,123.71134020618557
+week,23,thin,CHD8,microglial cell,80,250.0,0.0375,150.0
+week,23,thin,CHD8,neural cell,200,250.0,0.02,80.0
+week,23,thin,CHD8,neural cell,200,250.0,0.025,100.0
+week,23,thin,CHD8,neural cell,200,250.0,0.025,100.0
+week,23,thin,CHD8,neural cell,200,250.0,0.03,120.0
+week,23,thin,CHD8,oligodendrocyte precursor cell,200,250.0,0.005,20.0
+week,23,thin,CHD8,oligodendrocyte precursor cell,194,250.0,0.020618556701030927,82.47422680412372
+week,23,thin,CHD8,oligodendrocyte precursor cell,124,250.0,0.024193548387096774,96.7741935483871
+week,23,thin,CHD8,oligodendrocyte precursor cell,141,250.0,0.0425531914893617,170.2127659574468
+week,23,thin,CREBBP,astrocyte,200,250.0,0.08,340.0
+week,23,thin,CREBBP,astrocyte,200,250.0,0.08,340.0
+week,23,thin,CREBBP,astrocyte,200,250.0,0.09,400.0
+week,23,thin,CREBBP,astrocyte,200,250.0,0.11,440.0
+week,23,thin,CREBBP,microglial cell,194,250.0,0.05670103092783505,247.42268041237114
+week,23,thin,CREBBP,microglial cell,64,250.0,0.0625,250.0
+week,23,thin,CREBBP,microglial cell,107,250.0,0.07476635514018691,336.4485981308411
+week,23,thin,CREBBP,microglial cell,80,250.0,0.1375,550.0
+week,23,thin,CREBBP,neural cell,200,250.0,0.045,180.0
+week,23,thin,CREBBP,neural cell,200,250.0,0.045,200.0
+week,23,thin,CREBBP,neural cell,200,250.0,0.085,340.0
+week,23,thin,CREBBP,neural cell,200,250.0,0.085,360.0
+week,23,thin,CREBBP,oligodendrocyte precursor cell,200,250.0,0.055,220.0
+week,23,thin,CREBBP,oligodendrocyte precursor cell,124,250.0,0.056451612903225805,258.06451612903226
+week,23,thin,CREBBP,oligodendrocyte precursor cell,194,250.0,0.061855670103092786,247.42268041237114
+week,23,thin,CREBBP,oligodendrocyte precursor cell,141,250.0,0.07092198581560284,283.68794326241135
+week,23,thin,EHMT1,astrocyte,200,250.0,0.08,320.0
+week,23,thin,EHMT1,astrocyte,200,250.0,0.105,420.0
+week,23,thin,EHMT1,astrocyte,200,250.0,0.13,580.0
+week,23,thin,EHMT1,astrocyte,200,250.0,0.155,620.0
+week,23,thin,EHMT1,microglial cell,80,250.0,0.05,200.0
+week,23,thin,EHMT1,microglial cell,107,250.0,0.08411214953271028,336.4485981308411
+week,23,thin,EHMT1,microglial cell,194,250.0,0.0979381443298969,412.37113402061857
+week,23,thin,EHMT1,microglial cell,64,250.0,0.15625,750.0
+week,23,thin,EHMT1,neural cell,200,250.0,0.065,280.0
+week,23,thin,EHMT1,neural cell,200,250.0,0.075,300.0
+week,23,thin,EHMT1,neural cell,200,250.0,0.075,300.0
+week,23,thin,EHMT1,neural cell,200,250.0,0.105,440.0
+week,23,thin,EHMT1,oligodendrocyte precursor cell,194,250.0,0.030927835051546393,144.3298969072165
+week,23,thin,EHMT1,oligodendrocyte precursor cell,200,250.0,0.045,200.0
+week,23,thin,EHMT1,oligodendrocyte precursor cell,124,250.0,0.08870967741935484,387.0967741935484
+week,23,thin,EHMT1,oligodendrocyte precursor cell,141,250.0,0.09219858156028368,368.79432624113474
+week,23,thin,KDM6A,astrocyte,200,250.0,0.055,240.0
+week,23,thin,KDM6A,astrocyte,200,250.0,0.07,300.0
+week,23,thin,KDM6A,astrocyte,200,250.0,0.075,360.0
+week,23,thin,KDM6A,astrocyte,200,250.0,0.095,380.0
+week,23,thin,KDM6A,microglial cell,80,250.0,0.025,100.0
+week,23,thin,KDM6A,microglial cell,64,250.0,0.0625,250.0
+week,23,thin,KDM6A,microglial cell,107,250.0,0.06542056074766354,299.06542056074767
+week,23,thin,KDM6A,microglial cell,194,250.0,0.08247422680412371,329.89690721649487
+week,23,thin,KDM6A,neural cell,200,250.0,0.03,140.0
+week,23,thin,KDM6A,neural cell,200,250.0,0.055,220.0
+week,23,thin,KDM6A,neural cell,200,250.0,0.055,240.0
+week,23,thin,KDM6A,neural cell,200,250.0,0.06,240.0
+week,23,thin,KDM6A,oligodendrocyte precursor cell,124,250.0,0.024193548387096774,96.7741935483871
+week,23,thin,KDM6A,oligodendrocyte precursor cell,200,250.0,0.035,140.0
+week,23,thin,KDM6A,oligodendrocyte precursor cell,141,250.0,0.03546099290780142,141.84397163120568
+week,23,thin,KDM6A,oligodendrocyte precursor cell,194,250.0,0.05670103092783505,226.8041237113402
+week,23,thin,KMT2D,astrocyte,200,250.0,0.005,20.0
+week,23,thin,KMT2D,astrocyte,200,250.0,0.015,60.0
+week,23,thin,KMT2D,astrocyte,200,250.0,0.02,80.0
+week,23,thin,KMT2D,astrocyte,200,250.0,0.02,80.0
+week,23,thin,KMT2D,microglial cell,107,250.0,0.009345794392523364,37.38317757009346
+week,23,thin,KMT2D,microglial cell,80,250.0,0.0125,50.0
+week,23,thin,KMT2D,microglial cell,194,250.0,0.020618556701030927,82.47422680412372
+week,23,thin,KMT2D,microglial cell,64,250.0,0.03125,125.0
+week,23,thin,KMT2D,neural cell,200,250.0,0.005,20.0
+week,23,thin,KMT2D,neural cell,200,250.0,0.01,40.0
+week,23,thin,KMT2D,neural cell,200,250.0,0.01,40.0
+week,23,thin,KMT2D,neural cell,200,250.0,0.015,60.0
+week,23,thin,KMT2D,oligodendrocyte precursor cell,141,250.0,0.0070921985815602835,28.368794326241133
+week,23,thin,KMT2D,oligodendrocyte precursor cell,200,250.0,0.015,60.0
+week,23,thin,KMT2D,oligodendrocyte precursor cell,124,250.0,0.016129032258064516,64.51612903225806
+week,23,thin,KMT2D,oligodendrocyte precursor cell,194,250.0,0.02577319587628866,103.09278350515464
+week,23,thin,NSD1,astrocyte,200,250.0,0.06,260.0
+week,23,thin,NSD1,astrocyte,200,250.0,0.085,340.0
+week,23,thin,NSD1,astrocyte,200,250.0,0.1,460.0
+week,23,thin,NSD1,astrocyte,200,250.0,0.11,460.0
+week,23,thin,NSD1,microglial cell,107,250.0,0.07476635514018691,299.06542056074767
+week,23,thin,NSD1,microglial cell,64,250.0,0.078125,312.5
+week,23,thin,NSD1,microglial cell,194,250.0,0.08762886597938144,371.1340206185567
+week,23,thin,NSD1,microglial cell,80,250.0,0.125,500.0
+week,23,thin,NSD1,neural cell,200,250.0,0.05,220.0
+week,23,thin,NSD1,neural cell,200,250.0,0.055,220.0
+week,23,thin,NSD1,neural cell,200,250.0,0.085,340.0
+week,23,thin,NSD1,neural cell,200,250.0,0.1,400.0
+week,23,thin,NSD1,oligodendrocyte precursor cell,200,250.0,0.055,220.0
+week,23,thin,NSD1,oligodendrocyte precursor cell,194,250.0,0.07216494845360824,288.659793814433
+week,23,thin,NSD1,oligodendrocyte precursor cell,124,250.0,0.08870967741935484,354.83870967741933
+week,23,thin,NSD1,oligodendrocyte precursor cell,141,250.0,0.12056737588652482,510.63829787234044
+week,23,thin,SETD5,astrocyte,200,250.0,0.065,280.0
+week,23,thin,SETD5,astrocyte,200,250.0,0.105,460.0
+week,23,thin,SETD5,astrocyte,200,250.0,0.125,560.0
+week,23,thin,SETD5,astrocyte,200,250.0,0.15,660.0
+week,23,thin,SETD5,microglial cell,194,250.0,0.05154639175257732,206.18556701030928
+week,23,thin,SETD5,microglial cell,107,250.0,0.056074766355140186,224.29906542056074
+week,23,thin,SETD5,microglial cell,64,250.0,0.109375,500.0
+week,23,thin,SETD5,microglial cell,80,250.0,0.1125,500.0
+week,23,thin,SETD5,neural cell,200,250.0,0.055,220.0
+week,23,thin,SETD5,neural cell,200,250.0,0.065,260.0
+week,23,thin,SETD5,neural cell,200,250.0,0.065,260.0
+week,23,thin,SETD5,neural cell,200,250.0,0.095,380.0
+week,23,thin,SETD5,oligodendrocyte precursor cell,141,250.0,0.06382978723404255,283.68794326241135
+week,23,thin,SETD5,oligodendrocyte precursor cell,194,250.0,0.10824742268041238,515.4639175257732
+week,23,thin,SETD5,oligodendrocyte precursor cell,124,250.0,0.13709677419354838,612.9032258064516
+week,23,thin,SETD5,oligodendrocyte precursor cell,200,250.0,0.16,660.0

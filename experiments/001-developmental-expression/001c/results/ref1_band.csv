@@ -1,0 +1,149 @@
+dataset,tissue,region,assay,suspension_type,stage,cell_type,observations,labels,supported,min_n,max_n,pass
+Herring,dorsolateral prefrontal cortex,BA9/46,10x 3' v3,nucleus,20-24,astrocyte,192,1,1,192,192,False
+Herring,dorsolateral prefrontal cortex,BA9/46,10x 3' v3,nucleus,20-24,microglial cell,35,1,1,35,35,False
+Herring,dorsolateral prefrontal cortex,BA9/46,10x 3' v3,nucleus,20-24,neural cell,10114,1,1,10114,10114,False
+Herring,dorsolateral prefrontal cortex,BA9/46,10x 3' v3,nucleus,20-24,oligodendrocyte precursor cell,106,1,1,106,106,False
+Herring,Brodmann (1909) area 9,BA9,10x 3' v3,nucleus,20-24,astrocyte,509,1,1,509,509,False
+Herring,Brodmann (1909) area 9,BA9,10x 3' v3,nucleus,20-24,microglial cell,22,1,0,22,22,False
+Herring,Brodmann (1909) area 9,BA9,10x 3' v3,nucleus,20-24,neural cell,8652,1,1,8652,8652,False
+Herring,Brodmann (1909) area 9,BA9,10x 3' v3,nucleus,20-24,oligodendrocyte precursor cell,189,1,1,189,189,False
+Herring,Brodmann (1909) area 9,BA9,10x 3' v3,nucleus,30-34,astrocyte,377,1,1,377,377,False
+Herring,Brodmann (1909) area 9,BA9,10x 3' v3,nucleus,30-34,microglial cell,48,1,1,48,48,False
+Herring,Brodmann (1909) area 9,BA9,10x 3' v3,nucleus,30-34,neural cell,5840,1,1,5840,5840,False
+Herring,Brodmann (1909) area 9,BA9,10x 3' v3,nucleus,30-34,oligodendrocyte precursor cell,136,1,1,136,136,False
+Ramos,frontal cortex,Frontoparietal cortex,10x 3' v3,nucleus,15-19,astrocyte,1307,5,5,54,877,True
+Ramos,frontal cortex,Frontoparietal cortex,10x 3' v3,nucleus,15-19,oligodendrocyte,1,1,0,1,1,False
+Ramos,frontal cortex,Frontoparietal cortex,10x 3' v3,nucleus,15-19,microglial cell,325,5,5,44,120,True
+Ramos,frontal cortex,Frontoparietal cortex,10x 3' v3,nucleus,15-19,neural cell,60453,5,5,8888,14041,True
+Ramos,frontal cortex,Frontoparietal cortex,10x 3' v3,nucleus,15-19,oligodendrocyte precursor cell,696,5,5,50,324,True
+Ramos,frontal cortex,Frontoparietal cortex,10x 3' v3,nucleus,20-24,astrocyte,3406,7,7,280,968,True
+Ramos,frontal cortex,Frontoparietal cortex,10x 3' v3,nucleus,20-24,oligodendrocyte,1,1,0,1,1,False
+Ramos,frontal cortex,Frontoparietal cortex,10x 3' v3,nucleus,20-24,microglial cell,543,7,5,16,194,True
+Ramos,frontal cortex,Frontoparietal cortex,10x 3' v3,nucleus,20-24,neural cell,71506,7,7,2960,16118,True
+Ramos,frontal cortex,Frontoparietal cortex,10x 3' v3,nucleus,20-24,oligodendrocyte precursor cell,1157,7,7,58,253,True
+Ramos,frontal cortex,Frontoparietal cortex,10x 3' v3,nucleus,30-34,astrocyte,1727,2,2,837,890,False
+Ramos,frontal cortex,Frontoparietal cortex,10x 3' v3,nucleus,30-34,oligodendrocyte,2,2,0,1,1,False
+Ramos,frontal cortex,Frontoparietal cortex,10x 3' v3,nucleus,30-34,microglial cell,450,2,2,183,267,False
+Ramos,frontal cortex,Frontoparietal cortex,10x 3' v3,nucleus,30-34,neural cell,21908,2,2,8141,13767,False
+Ramos,frontal cortex,Frontoparietal cortex,10x 3' v3,nucleus,30-34,oligodendrocyte precursor cell,1097,2,2,303,794,False
+Trevino,cerebral cortex,cortex,10x multiome,nucleus,20-24,astrocyte,814,1,1,814,814,False
+Trevino,cerebral cortex,cortex,10x multiome,nucleus,20-24,oligodendrocyte,17,1,0,17,17,False
+Trevino,cerebral cortex,cortex,10x multiome,nucleus,20-24,microglial cell,51,1,1,51,51,False
+Trevino,cerebral cortex,cortex,10x multiome,nucleus,20-24,neural cell,7869,1,1,7869,7869,False
+Trevino,cerebral cortex,cortex,10x multiome,nucleus,20-24,oligodendrocyte precursor cell,172,1,1,172,172,False
+Velmeshev,prefrontal cortex,PFC,10x 3' v2,nucleus,15-19,astrocyte,188,3,2,17,127,False
+Velmeshev,prefrontal cortex,PFC,10x 3' v2,nucleus,15-19,microglial cell,54,4,1,2,38,False
+Velmeshev,prefrontal cortex,PFC,10x 3' v2,nucleus,15-19,neural cell,35852,4,4,2925,15414,True
+Velmeshev,prefrontal cortex,PFC,10x 3' v2,nucleus,15-19,oligodendrocyte precursor cell,242,4,2,17,170,False
+Velmeshev,prefrontal cortex,PFC,10x 3' v2,nucleus,20-24,astrocyte,240,1,1,240,240,False
+Velmeshev,prefrontal cortex,PFC,10x 3' v2,nucleus,20-24,microglial cell,12,1,0,12,12,False
+Velmeshev,prefrontal cortex,PFC,10x 3' v2,nucleus,20-24,neural cell,4988,1,1,4988,4988,False
+Velmeshev,prefrontal cortex,PFC,10x 3' v2,nucleus,20-24,oligodendrocyte precursor cell,10,1,0,10,10,False
+Velmeshev,prefrontal cortex,PFC,10x 3' v2,nucleus,25-29,astrocyte,963,2,2,402,561,False
+Velmeshev,prefrontal cortex,PFC,10x 3' v2,nucleus,25-29,microglial cell,42,2,1,12,30,False
+Velmeshev,prefrontal cortex,PFC,10x 3' v2,nucleus,25-29,neural cell,5355,2,2,1222,4133,False
+Velmeshev,prefrontal cortex,PFC,10x 3' v2,nucleus,25-29,oligodendrocyte precursor cell,79,2,1,18,61,False
+Velmeshev,cerebral cortex,cortex,10x 3' v2,nucleus,15-19,astrocyte,242,4,3,22,101,True
+Velmeshev,cerebral cortex,cortex,10x 3' v2,nucleus,15-19,microglial cell,141,4,1,1,111,False
+Velmeshev,cerebral cortex,cortex,10x 3' v2,nucleus,15-19,neural cell,21637,4,4,2618,8211,True
+Velmeshev,cerebral cortex,cortex,10x 3' v2,nucleus,15-19,oligodendrocyte precursor cell,87,4,1,10,36,False
+Velmeshev,cerebral cortex,cortex,10x 3' v2,nucleus,20-24,astrocyte,198,2,2,92,106,False
+Velmeshev,cerebral cortex,cortex,10x 3' v2,nucleus,20-24,microglial cell,59,2,1,27,32,False
+Velmeshev,cerebral cortex,cortex,10x 3' v2,nucleus,20-24,neural cell,16538,2,2,7137,9401,False
+Velmeshev,cerebral cortex,cortex,10x 3' v2,nucleus,20-24,oligodendrocyte precursor cell,99,2,1,24,75,False
+Velmeshev,frontal cortex,BA9,10x 3' v2,nucleus,20-24,astrocyte,11,1,0,11,11,False
+Velmeshev,frontal cortex,BA9,10x 3' v2,nucleus,20-24,neural cell,324,1,1,324,324,False
+Velmeshev,frontal cortex,BA9,10x 3' v2,nucleus,20-24,oligodendrocyte precursor cell,3,1,0,3,3,False
+Velmeshev,frontal cortex,BA9,10x 3' v2,nucleus,25-29,astrocyte,116,1,1,116,116,False
+Velmeshev,frontal cortex,BA9,10x 3' v2,nucleus,25-29,microglial cell,16,1,0,16,16,False
+Velmeshev,frontal cortex,BA9,10x 3' v2,nucleus,25-29,neural cell,3569,1,1,3569,3569,False
+Velmeshev,frontal cortex,BA9,10x 3' v2,nucleus,25-29,oligodendrocyte precursor cell,67,1,1,67,67,False
+Velmeshev,frontal cortex,BA9,10x 3' v2,nucleus,30-34,astrocyte,255,1,1,255,255,False
+Velmeshev,frontal cortex,BA9,10x 3' v2,nucleus,30-34,microglial cell,24,1,0,24,24,False
+Velmeshev,frontal cortex,BA9,10x 3' v2,nucleus,30-34,neural cell,1331,1,1,1331,1331,False
+Velmeshev,frontal cortex,BA9,10x 3' v2,nucleus,30-34,oligodendrocyte precursor cell,49,1,1,49,49,False
+Velmeshev,frontal cortex,BA9,10x 3' v2,nucleus,35-37,astrocyte,42,1,1,42,42,False
+Velmeshev,frontal cortex,BA9,10x 3' v2,nucleus,35-37,microglial cell,12,1,0,12,12,False
+Velmeshev,frontal cortex,BA9,10x 3' v2,nucleus,35-37,neural cell,133,1,1,133,133,False
+Velmeshev,frontal cortex,BA9,10x 3' v2,nucleus,35-37,oligodendrocyte precursor cell,16,1,0,16,16,False
+Velmeshev,frontal cortex,FC,10x 3' v2,nucleus,35-37,astrocyte,634,1,1,634,634,False
+Velmeshev,frontal cortex,FC,10x 3' v2,nucleus,35-37,microglial cell,59,1,1,59,59,False
+Velmeshev,frontal cortex,FC,10x 3' v2,nucleus,35-37,neural cell,2087,1,1,2087,2087,False
+Velmeshev,frontal cortex,FC,10x 3' v2,nucleus,35-37,oligodendrocyte precursor cell,150,1,1,150,150,False
+Velmeshev,cingulate cortex,ACC,10x 3' v2,nucleus,15-19,astrocyte,70,1,1,70,70,False
+Velmeshev,cingulate cortex,ACC,10x 3' v2,nucleus,15-19,microglial cell,10,1,0,10,10,False
+Velmeshev,cingulate cortex,ACC,10x 3' v2,nucleus,15-19,neural cell,3134,1,1,3134,3134,False
+Velmeshev,cingulate cortex,ACC,10x 3' v2,nucleus,15-19,oligodendrocyte precursor cell,53,1,1,53,53,False
+Velmeshev,cingulate cortex,BA24,10x 3' v2,nucleus,30-34,astrocyte,336,1,1,336,336,False
+Velmeshev,cingulate cortex,BA24,10x 3' v2,nucleus,30-34,microglial cell,40,1,1,40,40,False
+Velmeshev,cingulate cortex,BA24,10x 3' v2,nucleus,30-34,neural cell,1493,1,1,1493,1493,False
+Velmeshev,cingulate cortex,BA24,10x 3' v2,nucleus,30-34,oligodendrocyte precursor cell,94,1,1,94,94,False
+Velmeshev,cingulate cortex,Cing,10x 3' v2,nucleus,35-37,astrocyte,450,1,1,450,450,False
+Velmeshev,cingulate cortex,Cing,10x 3' v2,nucleus,35-37,microglial cell,49,1,1,49,49,False
+Velmeshev,cingulate cortex,Cing,10x 3' v2,nucleus,35-37,neural cell,2049,1,1,2049,2049,False
+Velmeshev,cingulate cortex,Cing,10x 3' v2,nucleus,35-37,oligodendrocyte precursor cell,91,1,1,91,91,False
+Velmeshev,cingulate cortex,cing,10x 3' v2,nucleus,15-19,astrocyte,200,2,1,1,199,False
+Velmeshev,cingulate cortex,cing,10x 3' v2,nucleus,15-19,microglial cell,57,2,1,21,36,False
+Velmeshev,cingulate cortex,cing,10x 3' v2,nucleus,15-19,neural cell,15738,2,2,4645,11093,False
+Velmeshev,cingulate cortex,cing,10x 3' v2,nucleus,15-19,oligodendrocyte precursor cell,157,2,2,73,84,False
+Velmeshev,cingulate cortex,cing,10x 3' v2,nucleus,25-29,astrocyte,1201,2,2,195,1006,False
+Velmeshev,cingulate cortex,cing,10x 3' v2,nucleus,25-29,microglial cell,133,2,1,19,114,False
+Velmeshev,cingulate cortex,cing,10x 3' v2,nucleus,25-29,neural cell,3835,2,2,1835,2000,False
+Velmeshev,cingulate cortex,cing,10x 3' v2,nucleus,25-29,oligodendrocyte precursor cell,114,2,2,32,82,False
+Velmeshev,ganglionic eminence,GE,10x 3' v2,nucleus,15-19,astrocyte,26,1,0,26,26,False
+Velmeshev,ganglionic eminence,GE,10x 3' v2,nucleus,15-19,microglial cell,7,1,0,7,7,False
+Velmeshev,ganglionic eminence,GE,10x 3' v2,nucleus,15-19,neural cell,4087,1,1,4087,4087,False
+Velmeshev,medial ganglionic eminence,MGE,10x 3' v2,nucleus,15-19,microglial cell,2,1,0,2,2,False
+Velmeshev,medial ganglionic eminence,MGE,10x 3' v2,nucleus,15-19,neural cell,3404,2,2,512,2892,False
+Velmeshev,medial ganglionic eminence,MGE,10x 3' v2,nucleus,15-19,oligodendrocyte precursor cell,20,2,0,7,13,False
+Velmeshev,lateral ganglionic eminence,LGE,10x 3' v2,nucleus,15-19,astrocyte,8,3,0,1,5,False
+Velmeshev,lateral ganglionic eminence,LGE,10x 3' v2,nucleus,15-19,microglial cell,12,3,0,1,6,False
+Velmeshev,lateral ganglionic eminence,LGE,10x 3' v2,nucleus,15-19,neural cell,6338,3,3,454,4459,True
+Velmeshev,lateral ganglionic eminence,LGE,10x 3' v2,nucleus,15-19,oligodendrocyte precursor cell,25,2,0,2,23,False
+Velmeshev,caudal ganglionic eminence,CGE,10x 3' v2,nucleus,15-19,astrocyte,14,2,0,4,10,False
+Velmeshev,caudal ganglionic eminence,CGE,10x 3' v2,nucleus,15-19,microglial cell,9,3,0,1,5,False
+Velmeshev,caudal ganglionic eminence,CGE,10x 3' v2,nucleus,15-19,neural cell,4643,3,3,234,2996,True
+Velmeshev,caudal ganglionic eminence,CGE,10x 3' v2,nucleus,15-19,oligodendrocyte precursor cell,3,1,0,3,3,False
+Velmeshev,temporal cortex,BA22,10x 3' v2,nucleus,20-24,astrocyte,316,1,1,316,316,False
+Velmeshev,temporal cortex,BA22,10x 3' v2,nucleus,20-24,microglial cell,18,1,0,18,18,False
+Velmeshev,temporal cortex,BA22,10x 3' v2,nucleus,20-24,neural cell,7585,1,1,7585,7585,False
+Velmeshev,temporal cortex,BA22,10x 3' v2,nucleus,20-24,oligodendrocyte precursor cell,126,1,1,126,126,False
+Velmeshev,temporal cortex,BA22,10x 3' v2,nucleus,25-29,astrocyte,82,2,1,12,70,False
+Velmeshev,temporal cortex,BA22,10x 3' v2,nucleus,25-29,microglial cell,10,2,0,3,7,False
+Velmeshev,temporal cortex,BA22,10x 3' v2,nucleus,25-29,neural cell,505,2,2,219,286,False
+Velmeshev,temporal cortex,BA22,10x 3' v2,nucleus,25-29,oligodendrocyte precursor cell,17,2,0,1,16,False
+Velmeshev,temporal cortex,BA22,10x 3' v2,nucleus,30-34,astrocyte,999,1,1,999,999,False
+Velmeshev,temporal cortex,BA22,10x 3' v2,nucleus,30-34,oligodendrocyte,3,1,0,3,3,False
+Velmeshev,temporal cortex,BA22,10x 3' v2,nucleus,30-34,microglial cell,235,1,1,235,235,False
+Velmeshev,temporal cortex,BA22,10x 3' v2,nucleus,30-34,neural cell,3084,1,1,3084,3084,False
+Velmeshev,temporal cortex,BA22,10x 3' v2,nucleus,30-34,oligodendrocyte precursor cell,353,1,1,353,353,False
+Velmeshev,temporal cortex,BA22,10x 3' v2,nucleus,35-37,astrocyte,1155,2,2,372,783,False
+Velmeshev,temporal cortex,BA22,10x 3' v2,nucleus,35-37,oligodendrocyte,2,1,0,2,2,False
+Velmeshev,temporal cortex,BA22,10x 3' v2,nucleus,35-37,microglial cell,127,2,1,27,100,False
+Velmeshev,temporal cortex,BA22,10x 3' v2,nucleus,35-37,neural cell,5181,2,2,774,4407,False
+Velmeshev,temporal cortex,BA22,10x 3' v2,nucleus,35-37,oligodendrocyte precursor cell,276,2,2,73,203,False
+Velmeshev,temporal cortex,STG,10x 3' v2,nucleus,25-29,astrocyte,485,1,1,485,485,False
+Velmeshev,temporal cortex,STG,10x 3' v2,nucleus,25-29,microglial cell,34,1,1,34,34,False
+Velmeshev,temporal cortex,STG,10x 3' v2,nucleus,25-29,neural cell,990,1,1,990,990,False
+Velmeshev,temporal cortex,STG,10x 3' v2,nucleus,25-29,oligodendrocyte precursor cell,7,1,0,7,7,False
+Velmeshev,temporal cortex,temp,10x 3' v2,nucleus,15-19,astrocyte,479,1,1,479,479,False
+Velmeshev,temporal cortex,temp,10x 3' v2,nucleus,15-19,microglial cell,76,3,1,6,44,False
+Velmeshev,temporal cortex,temp,10x 3' v2,nucleus,15-19,neural cell,19151,3,3,3286,9976,True
+Velmeshev,temporal cortex,temp,10x 3' v2,nucleus,15-19,oligodendrocyte precursor cell,252,3,3,35,161,True
+Velmeshev,temporal cortex,temp,10x 3' v2,nucleus,25-29,astrocyte,240,1,1,240,240,False
+Velmeshev,temporal cortex,temp,10x 3' v2,nucleus,25-29,microglial cell,18,1,0,18,18,False
+Velmeshev,temporal cortex,temp,10x 3' v2,nucleus,25-29,neural cell,3653,1,1,3653,3653,False
+Velmeshev,temporal cortex,temp,10x 3' v2,nucleus,25-29,oligodendrocyte precursor cell,36,1,1,36,36,False
+Velmeshev,insular cortex,BA13,10x 3' v2,nucleus,20-24,astrocyte,353,1,1,353,353,False
+Velmeshev,insular cortex,BA13,10x 3' v2,nucleus,20-24,microglial cell,20,1,0,20,20,False
+Velmeshev,insular cortex,BA13,10x 3' v2,nucleus,20-24,neural cell,2953,1,1,2953,2953,False
+Velmeshev,insular cortex,BA13,10x 3' v2,nucleus,20-24,oligodendrocyte precursor cell,118,1,1,118,118,False
+Velmeshev,insular cortex,BA13,10x 3' v2,nucleus,25-29,astrocyte,369,2,1,22,347,False
+Velmeshev,insular cortex,BA13,10x 3' v2,nucleus,25-29,microglial cell,16,2,0,2,14,False
+Velmeshev,insular cortex,BA13,10x 3' v2,nucleus,25-29,neural cell,7297,2,2,518,6779,False
+Velmeshev,insular cortex,BA13,10x 3' v2,nucleus,25-29,oligodendrocyte precursor cell,159,2,1,9,150,False
+Velmeshev,insular cortex,BA13,10x 3' v2,nucleus,30-34,astrocyte,1391,1,1,1391,1391,False
+Velmeshev,insular cortex,BA13,10x 3' v2,nucleus,30-34,oligodendrocyte,1,1,0,1,1,False
+Velmeshev,insular cortex,BA13,10x 3' v2,nucleus,30-34,microglial cell,423,1,1,423,423,False
+Velmeshev,insular cortex,BA13,10x 3' v2,nucleus,30-34,neural cell,5465,1,1,5465,5465,False
+Velmeshev,insular cortex,BA13,10x 3' v2,nucleus,30-34,oligodendrocyte precursor cell,453,1,1,453,453,False

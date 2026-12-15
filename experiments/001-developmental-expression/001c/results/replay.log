@@ -1,0 +1,93 @@
+dataset ['Velmeshev', 'Ramos', 'Herring', 'Trevino']
+region ['BA9', 'BA24', 'PFC', 'BA46', 'FIC', 'FC', 'Cing', 'INS', 'cortex', 'BA13', 'BA22', 'LGE', 'CGE', 'cing', 'STG', 'temp', 'ACC', 'MGE', 'GE', 'Frontoparietal\xa0cortex', 'Primary motor cortex', 'BA8', 'BA10', 'BA9/46']
+development_stage ['12-year-old stage', '14-year-old stage', '22-year-old stage', '21-year-old stage', '19-year-old stage', '13-year-old stage', '15-year-old stage', '8-year-old stage', '6-year-old stage', '4-year-old stage', '39-year-old stage', '54-year-old stage', '34-year-old stage', '44-year-old stage', '2-year-old stage', '6-month-old stage', '35th week post-fertilization stage', '38th week post-fertilization and over stage', '2-month-old stage', '3-year-old stage', '1-month-old stage', '1-year-old stage', '19th week post-fertilization stage', '18th week post-fertilization stage', '22nd week post-fertilization stage', '21st week post-fertilization stage', '32nd week post-fertilization stage', '37th week post-fertilization stage', '36th week post-fertilization stage', '24th week post-fertilization stage', '27th week post-fertilization stage', '26th week post-fertilization stage', '17th week post-fertilization stage', '29th week post-fertilization stage', '10-month-old stage', '5-year-old stage', '3-month-old stage', '16-year-old stage', '15th week post-fertilization stage', '16th week post-fertilization stage', '23rd week post-fertilization stage', '20th week post-fertilization stage', '31st week post-fertilization stage', '45-year-old stage', '53-year-old stage']
+disease ['normal']
+suspension_type ['nucleus']
+assay ["10x 3' v2", "10x 3' v3", '10x multiome']
+tissue ['frontal cortex', 'cingulate cortex', 'prefrontal cortex', 'insular cortex', 'cerebral cortex', 'temporal cortex', 'lateral ganglionic eminence', 'caudal ganglionic eminence', 'medial ganglionic eminence', 'ganglionic eminence', 'primary motor cortex', 'Brodmann (1909) area 9', 'Brodmann (1909) area 8', 'Brodmann (1909) area 10', 'dorsolateral prefrontal cortex', 'Brodmann (1909) area 46']
+cell_type ['oligodendrocyte precursor cell', 'unknown', 'neural cell', 'oligodendrocyte', 'microglial cell', 'astrocyte']
+is_primary_data [True]
+seconds 0.75 peak_KiB 97916 cumulative_reserved 1546430815
+rows, labels, labels spanning studies or ages 709372 106 {'dataset': 0, 'development_stage': 0}
+dataset
+Herring      27
+Ramos        18
+Trevino       1
+Velmeshev    60
+Name: donor_id, dtype: int64
+week 408061 41 264 230 4
+dataset  tissue          region                 assay      suspension_type  stage
+Ramos    frontal cortex  Frontoparietal cortex  10x 3' v3  nucleus          23       4
+dtype: int64
+band 408061 41 264 148 15
+dataset    tissue                       region                 assay      suspension_type  stage
+Ramos      frontal cortex               Frontoparietal cortex  10x 3' v3  nucleus          15-19    4
+                                                                                           20-24    4
+Velmeshev  cerebral cortex              cortex                 10x 3' v2  nucleus          15-19    2
+           temporal cortex              temp                   10x 3' v2  nucleus          15-19    2
+           prefrontal cortex            PFC                    10x 3' v2  nucleus          15-19    1
+           lateral ganglionic eminence  LGE                    10x 3' v2  nucleus          15-19    1
+           caudal ganglionic eminence   CGE                    10x 3' v2  nucleus          15-19    1
+dtype: int64
+Age 18 0 [8.0, 9.5, 10.0, 8.100000381469727, 6.599999904632568, 7.5, 9.199999809265137, 6.900000095367432, 8.5, 6.0, 6.699999809265137, 5.0, 12.0, 11.5, 13.0, 14.0, 5.5, 7.0] 1546430815
+Donor 26 0  1546430815
+Chemistry 2 0 ['v2', 'v3'] 1546430815
+Region 10 0 ['Telencephalon', 'Diencephalon', 'Midbrain', 'Forebrain', 'Cerebellum', 'Medulla', 'Pons', 'Hindbrain', 'Head', 'Brain'] 1546430815
+Tissue 31 0 ['Cortex', 'Hypothalamus', 'Thalamus', 'Ventral midbrain', 'Forebrain cortex', 'Subcortical forebrain', 'Forebrain', 'Cerebellum', 'Dorsal midbrain', 'Medulla', 'Mesencephalon', 'Pons/Cereb', 'Tel/diencephalon', 'Diencephalon', 'Pons', 'Striatum', 'Telencephalon', 'Hindbrain', 'Head', 'Pons/Medulla', 'Subcortex', 'Enthorinal cortex', 'Hippocampus', 'Cortical hem', 'Frontotemporal cortex', 'Lower cortex', 'Occipital cortex', 'Upper cortex', 'Caudate-Putamen', 'Brain', 'Midbrain'] 1546430815
+CellClass 12 0 ['Erythrocyte', 'Fibroblast', 'Glioblast', 'Immune', 'Neuroblast', 'Neural crest', 'Neuron', 'Neuronal IPC', 'Oligo', 'Radial glia', 'Placodes', 'Vascular'] 1546430815
+rows, labels, labels spanning studies or ages 1665937 26 {'dataset': 0, 'development_stage': 0}
+dataset
+Braun    26
+Name: donor_id, dtype: int64
+week 1665937 26 1035 817 27
+dataset  tissue         region        assay  suspension_type  stage
+Braun    Medulla        Medulla       v2     cell             6        8
+         Mesencephalon  Midbrain      v2     cell             6        6
+         Thalamus       Diencephalon  v2     cell             8        5
+         Cerebellum     Cerebellum    v2     cell             6        4
+         Diencephalon   Diencephalon  v2     cell             6        4
+dtype: int64
+band 1665937 26 1035 540 71
+dataset  tissue         region         assay  suspension_type  stage
+Braun    Forebrain      Forebrain      v2     cell             5-9      8
+         Medulla        Medulla        v2     cell             5-9      8
+         Mesencephalon  Midbrain       v2     cell             5-9      7
+         Cerebellum     Cerebellum     v3     cell             10-14    7
+         Thalamus       Diencephalon   v2     cell             5-9      6
+         Pons           Pons           v3     cell             5-9      5
+         Hindbrain      Hindbrain      v3     cell             5-9      5
+         Cortex         Telencephalon  v2     cell             5-9      5
+         Cerebellum     Cerebellum     v2     cell             5-9      5
+         Diencephalon   Diencephalon   v2     cell             5-9      4
+         Cerebellum     Cerebellum     v3     cell             5-9      4
+         Medulla        Medulla        v3     cell             5-9      4
+dtype: int64
+seconds 3.44 peak_KiB 541456 cumulative_reserved 1546430815
+12354 count     12354.00000
+mean       4767.81933
+std        5200.90920
+min         830.00000
+25%        1807.50000
+50%        3256.50000
+75%        5933.50000
+max      185125.00000
+Name: depth, dtype: float64 ['SETD5', 'CHD8', 'ARID1B', 'KMT2D', 'KDM6A', 'EHMT1', 'NSD1', 'CREBBP']
+seconds 12.11 peak_KiB 150032 cumulative_reserved 1546430815
+results/comparisons.csv: OK
+results/donors.csv: OK
+results/expression.csv: OK
+results/paired.csv: OK
+results/ref1_band.csv: OK
+results/ref1_week.csv: OK
+results/ref2_band.csv: OK
+results/ref2_week.csv: OK
+results/detection.png: OK
+test_equal_weight (test_study.Audit.test_equal_weight) ... ok
+test_expression (test_study.Audit.test_expression) ... ok
+test_gate (test_study.Audit.test_gate) ... ok
+test_tau (test_study.Audit.test_tau) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.020s
+
+OK
