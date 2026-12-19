@@ -1,0 +1,9 @@
+[project]
+name = "chromatinopathies"
+version = "0.1.0"
+description = "Computational research on chromatinopathies"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.uv]
+package = false
