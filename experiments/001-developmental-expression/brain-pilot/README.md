@@ -2,7 +2,7 @@
 
 **Research question.** How broadly and uniformly are SETD5 and other chromatinopathy-associated genes expressed across human fetal cell types and tissues?
 
-**Status.** Exploratory brain pilot complete. See [pilot findings](brain-pilot.md). Other organs remain pending. The phenotype and perturbation studies in the [founding memorandum](../../../FOUNDING_RESEARCH_MEMORANDUM.md) and [scoping review](../../../literature/chromatinopathies-scoping-review-2026-12-12.md) motivate this reference-atlas study. Baseline RNA abundance cannot establish which cell types are vulnerable to altered dosage or explain a disease mechanism.
+**Status.** Exploratory brain pilot complete. See [pilot findings](brain-pilot.md). See the [exploratory follow-up](followup.md) for depth, lineage and other tissues. The phenotype and perturbation studies in the [founding memorandum](../../../FOUNDING_RESEARCH_MEMORANDUM.md) and [scoping review](../../../literature/chromatinopathies-scoping-review-2026-12-12.md) motivate this reference-atlas study. Baseline RNA abundance cannot establish which cell types are vulnerable to altered dosage or explain a disease mechanism.
 
 **Panel.** SETD5, CHD8, ARID1B, KMT2D, KDM6A, EHMT1, NSD1, CREBBP. See [configuration](config.toml) and the [source inventory and acquisition plan](data-provenance.md).
 
