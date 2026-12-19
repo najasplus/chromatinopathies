@@ -1,5 +1,7 @@
 # Experiment 001 — Developmental expression landscape of chromatinopathy genes
 
+
+See also the [age-pooled brain pilot](brain-pilot/brain-pilot.md), [001B](001b/findings.md) and [001C](001c/findings.md).
 Status: 001A completed. Coverage insufficient for 001B. See [findings and reproduction commands](findings.md) and [source record](data_sources.md).
 Date: 2026-12-13
 Scope: cloud-only feasibility and small exploratory pilot.

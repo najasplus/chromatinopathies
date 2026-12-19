@@ -1,0 +1,17 @@
+experiment_id = "001"
+phase = "brain-pilot"
+analysis_type = "exploratory"
+species = "Homo sapiens"
+primary_gene = "SETD5"
+gene_symbols = ["SETD5", "CHD8", "ARID1B", "KMT2D", "KDM6A", "EHMT1", "NSD1", "CREBBP"]
+
+[source]
+geo_accession = "GSE156793"
+publication_doi = "10.1126/science.aba7721"
+cellxgene_collection_id = "c114c20f-1ef4-49a5-9c2e-d965787fb90c"
+cellxgene_primary_dataset_id = "f7c1c579-2dc0-47e2-ba19-8165c5a0e353"
+census_candidate_release = "2025-11-08"
+
+[local]
+data_dir = "data"
+results_dir = "results"
