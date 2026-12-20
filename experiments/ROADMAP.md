@@ -14,13 +14,14 @@ Candidate data sources are tracked in [the dataset catalog](../research/datasets
 
 | ID | Study | Priority / dependency | Independent deliverable |
 | --- | --- | --- | --- |
-| 001C | Expression background and neural reference | Start now; metadata first | Coverage report, donor-level neural expression map and matched background comparison where supported |
+| 001C | Expression background and neural reference | Exploratory neural analysis executed; matching gate failed | Coverage report, donor-level neural expression map |
+| 001E | Oligodendrocyte-lineage SETD5 enrichment and specificity | Next priority; independent cohort and matching gate first | [Frozen-plan candidate](001-developmental-expression/001e/protocol.md), replication and matched-background result or documented blocker |
 | 003A | Comparative perturbation response in human neural states | Start independently of 001C | Reproducible effect matrix and convergence analysis from public processed results |
 | 003B | Cell-state response to heterozygous Setd5 loss in mouse | After sample-level design audit; independent of 003A | Sample-aware within-state and composition results |
 | 001D | Independent heart contrast | After independent donor and annotation check | Replication or documented nonreplication/insufficient coverage |
 | 004A | Regulatory context and expression–response prediction | Conditional on interpretable reference and perturbation results | Held-out model comparison or explicit non-identifiability |
 
-IDs 001C, 001D, 003A/B and 004A are provisional; 002 is already used by the bibliometrics study. Do not start all studies simultaneously. Prioritize 001C and 003A as two complementary, bounded Codex Cloud tasks. 003B may precede 003A if the public statistics are inaccessible.
+IDs 001C, 001D, 001E, 003A/B and 004A are provisional; 002 is already used by the bibliometrics study. Do not start all studies simultaneously. Prioritize 001C and 003A as two complementary, bounded Codex Cloud tasks. 003B may precede 003A if the public statistics are inaccessible.
 
 ## 001C — Expression background and neural reference
 
@@ -35,6 +36,10 @@ IDs 001C, 001D, 003A/B and 004A are provisional; 002 is already used by the bibl
 **Predictions.** Broad neural expression with similar heterogeneity to controls weakens a simple expression-localization account, but does not demonstrate vulnerability. Reproducible enrichment beyond matched controls supports prioritization of those populations. Neither result is evidence of causality. Report absent neural coverage as an informative failure; do not choose age bands or controls after inspecting target profiles.
 
 **Outputs.** Metadata coverage audit, frozen configuration, sample hashes, donor-level aggregates, expression and comparison tables, figures, uncertainty/robustness and limitations. A complete coverage assessment is an acceptable first milestone even if count access fails. Separate exploratory from independent replication.
+
+## 001E — Oligodendrocyte-lineage expression specificity
+
+**Update, 2026-12-20.** [001C](001-developmental-expression/001c/findings.md) and the [age-pooled brain follow-up](001-developmental-expression/brain-pilot/followup.md) found higher SETD5 abundance in OPC or oligodendrocyte labels, but stage resolution and the matched-background comparison remain unresolved. Prioritize a metadata-first independent prenatal cortical cohort, donor-paired OPC versus neuron contrasts, and controls matched in a separate reference. Distinguish normal expression from mutant response or maturation delay. See the [detailed 001E protocol](001-developmental-expression/001e/protocol.md) for gates, matching, decision thresholds, resource bounds and deliverables. Proposed only; no new outcome data accessed. 001D and 003B remain independent studies.
 
 ## 003A — Comparative human neural perturbation landscape
 
@@ -83,4 +88,4 @@ IDs 001C, 001D, 003A/B and 004A are provisional; 002 is already used by the bibl
 
 ## Review and next decision
 
-After 001C and 003A, decide whether to prioritize neural reference refinement, direct heterozygous perturbation, independent heart replication or regulatory modeling. Reassess the roadmap as findings arrive. The ultimate question is how molecular function and developmental architecture interact; an expression map, a perturbation map and a regulatory map are intermediate scientific contributions, not a proof of syndrome-specific mechanisms.
+Following the exploratory 001C and brain-pilot findings, prioritize the proposed 001E specificity and independent replication study. 003B remains a separate sample-audited test of heterozygous perturbation; 003A full-effect analysis remains conditional on access. Reassess direct perturbation, independent heart replication and regulatory modeling after these gates. Reassess the roadmap as findings arrive. The ultimate question is how molecular function and developmental architecture interact; an expression map, a perturbation map and a regulatory map are intermediate scientific contributions, not a proof of syndrome-specific mechanisms.
