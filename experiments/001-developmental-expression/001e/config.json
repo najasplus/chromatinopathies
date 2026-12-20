@@ -1,0 +1,23 @@
+{
+  "protocol_commit": "e5ac299e379af7878eec957014b765eaef0283ccc7956301715867d1d37d1b28",
+  "primary": [5,100], "descriptive": [3,30],
+  "exact": [23,23], "band": [20,24],
+  "seeds_reserved_unused": [1001,1003],
+  "selection": null,
+  "screen": {
+    "ad2149": "Wang",
+    "ceb895": "Zhu",
+    "0e9fd1": "Lattke"
+  },
+  "exclusions": {
+    "462489": "adolescent",
+    "e02201": "prenatal arm whole cells, one donor",
+    "de379e": "organoids",
+    "9e4e8f": "no target prenatal stage",
+    "bacccb": "REF-001 discovery overlap, matching candidates only",
+    "f406a6": "postnatal",
+    "72d37b": "cerebellum",
+    "c114c2": "Cao discovery",
+    "a66d41": "first trimester"
+  }
+}
