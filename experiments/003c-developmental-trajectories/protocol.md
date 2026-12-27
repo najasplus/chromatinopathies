@@ -1,6 +1,6 @@
 # 003C — Developmental timing and trajectory distortion across chromatinopathies
 
-**Protocol v0.1 | 2026-12-27 | Proposed, AI-assisted; awaiting human review.** No new biological matrices, supplementary workbooks or genotype effect tables were acquired or analyzed while drafting this protocol. The source paper's published conclusions and the exploratory 003B findings were already known. This is a prospective secondary-analysis design, not an outcome-blind primary discovery study or a registered confirmatory experiment.
+**Protocol v0.2 | Initial draft 2026-12-27 | Proposed, AI-assisted; awaiting human review.** No new biological matrices, supplementary workbooks or genotype effect tables were acquired or analyzed while drafting this protocol. The source paper's published conclusions and the exploratory 003B findings were already known. This is a prospective secondary-analysis design, not an outcome-blind primary discovery study or a registered confirmatory experiment.
 
 ## 1. Motivation and scope
 
@@ -12,7 +12,7 @@ Deliu et al. reported mistimed developmental gene expression during differentiat
 
 Schwarz et al. already report radial-glial progression delay and stage-specific molecular convergence across ASD mouse models. Reproducing those results is a calibration step, not novelty. The proposed extension is a quantitative decomposition of perturbation effects into WT developmental displacement and residual distortion, followed by a test of program-specific timing and cross-model specificity. These are models of molecular and developmental response, not direct tests of human clinical syndrome specificity.
 
-**Primary question.** In Setd5+/− cortex, how much of the within-lineage transcriptional perturbation is consistent with a normal developmental-state shift, and how much is inconsistent with it?
+**Primary question.** In Setd5+/− dorsal cortex, what is the signed displacement of within-state expression along a calibrated WT developmental direction? The primary endpoint is the signed coefficient a (D2). Where replication permits, estimate how much reproducible signal aligns with that direction and test whether the residual exceeds what a pure developmental shift could produce.
 
 **Secondary questions.** Do independent developmental programs shift coherently? Does the inhibitory-lineage observation from 003B have an analogue in independent animals at other stages? Are residual response patterns more genotype-associated than developmental displacement across the 11 models? Are oligodendrocyte-lineage changes distinct from neuronal changes?
 
@@ -52,7 +52,7 @@ Models can coexist; a residual need not imply a new cell fate. Pseudotime is a m
 3. Produce coverage by model × genotype × region × age × sex × animal/pool × cell state. Record shared WT controls, missingness and effective n. Verify which controls are matched and whether genotype is confounded with strain, sex, litter or preparation. A pool is one experimental unit unless independently separable; technical splits are aggregated.
 4. Inventory author methods for RG progression, pseudobulk DE, GSEA, network convergence, composition, sex and developmental analyses, and any existing trajectory decomposition. Create a novelty matrix of exact published endpoints and proposed extensions; search adjacent methodological literature (developmental age prediction, perturbation manifold projection, heterochrony, trajectory differential testing). Novelty is unestablished until this review.
 5. Freeze metadata-derived eligible strata, labels, contrasts, modules, direction metrics, gene universe, control handling, software versions, budget and stop decisions in config.yaml before examining new genotype outcomes. Known published outcomes are prior knowledge. Any subsequent change is versioned and explicitly exploratory.
-6. Verify access, licenses, checksums/ETags, expected bytes, ability to subset remotely and actual count semantics. A normalized object is not a count matrix. Do not reconstruct counts by exponentiating log values. No raw FASTQ, ATAC fragments or whole multiome archives in v0.1.
+6. Verify access, licenses, checksums/ETags, expected bytes, ability to subset remotely and actual count semantics. A normalized object is not a count matrix. Do not reconstruct counts by exponentiating log values. No raw FASTQ, ATAC fragments or whole multiome archives in v0.2.
 
 **Gate A:** If source attribution, genotype-to-unit mapping or lawful bounded acquisition fails, release metadata audit and blocker only. If supplement-level effects are available but animal-level data are not, proceed to Stage B descriptive analysis only. Do not emulate animal-level confidence intervals from genes or nuclei. If genotype is fully confounded within a stratum, no adjusted genotype estimate is identifiable.
 
@@ -86,7 +86,19 @@ Secondary lineages: cortical inhibitory neurons/precursors (separate ventral pro
 
 Prioritize Setd5 + matched WT cortex, E14.5 first for calibration, then P4 and P14 for stage-aware comparisons; secondary lineages only after the metadata gate. Expand to other genotypes only if affordable. If object partitioning is unavailable, prefer remote row/column slicing or author pseudobulk exports; verify that slicing actually bounds network transfer and preserves whole-library totals. Do not download the full object merely to subset it locally if the transfer cap would be violated.
 
-Proposed frozen coverage rules (review before use): at least 3 independently identified units per arm and 100 nuclei per unit-state for primary estimates; relaxed descriptive sensitivity at 2 units and 30 nuclei, distinctly flagged. Do not drop a unit merely because the relevant lineage fraction is zero; composition includes zero counts with a valid denominator. For trajectory fitting require at least 3 WT units per covered stage, adequate state overlap, and a held-out-unit calibration. Prefer 5+ units per arm when available. Sex-specific or interaction inference requires comparable coverage within each sex; otherwise report descriptive estimates or a justified pooled adjusted contrast. These minimums are feasibility gates, not guarantees of power.
+Proposed frozen coverage rules (review before use): at least 3 independently identified units per arm and 100 nuclei per unit-state for standard descriptive estimates; relaxed descriptive sensitivity at 2 units and 30 nuclei, distinctly flagged. Do not drop a unit merely because the relevant lineage fraction is zero; composition includes zero counts with a valid denominator. For trajectory fitting require at least 3 training WT units per covered stage in each fold, adequate state overlap, and a held-out-unit calibration. Prefer 5+ units per arm when available. Sex-specific or interaction inference requires comparable coverage within each sex; otherwise report descriptive estimates or a justified pooled adjusted contrast. These minimums are feasibility gates, not guarantees of power.
+
+**Eligibility by analysis.** At Stage A, enumerate feasible allocations for each stage and state using metadata. Freeze unit IDs or deterministic allocation rules, matching blocks, allowed permutations, minimum precision, calibration thresholds and failure actions before inspecting new genotype effects. At Stage C, verify actual coverage after QC and record each decision in the gate log. Keep litters together where they define independent clusters. Passing one gate does not imply eligibility for the next.
+
+| Analysis | Required evidence | If unavailable |
+| --- | --- | --- |
+| Descriptive pseudobulk | Coverage above and identifiable matched arms | Report coverage or flagged relaxed summaries only |
+| WT reference | Training minimum above, independent held-out WT and successful C2 calibration | Omit developmental projection |
+| Signed displacement inference | Independent test controls, estimable design, calibrated test and sufficient resolution for planned multiplicity correction | Report descriptive a only if reference and contrast are valid |
+| Signal energy and distortion | Two independent matched contrasts in a common independent reference for signal energy. Require D4 calibration for a distortion test | If splits fail, report observed geometry only. If D4 fails, omit the distortion test |
+| Cross-model reproducibility | At least four comparable models including Setd5, independent splits and matched comparisons as specified in F | Restrict to descriptive model summaries |
+
+Record the attainable p-value grid for permutation tests. For example, with three independent units per arm, all 20 unrestricted allocations and an absolute mean difference, complementary assignments tie. The smallest exact two-sided p-value is 2/20 = 0.10. Repeated folds and extra nuclei cannot improve that resolution.
 
 ### C2. Preprocessing and independent reference
 
@@ -104,6 +116,16 @@ Split by animal/litter, never by nuclei. Fit reference and feature transformatio
 
 Within each eligible lineage/state and stage, estimate the signed mutant-vs-matched-WT gene-expression contrast vector d on the frozen gene universe and compatible log-expression scale. Use animal-level pseudobulk logCPM/voom or edgeR/DESeq2 for count effects where appropriate, with design chosen from audited metadata (genotype, sex, justified batch/litter terms; check rank and residual degrees of freedom). Model age-specific effects; do not extrapolate between nonoverlapping labels. For a common displacement metric, derive both d and WT direction v on the same transform and feature order.
 
+Keep three targets separate in the analysis tables and figures.
+
+| Target | Contrast | Interpretation |
+| --- | --- | --- |
+| E14.5 progression | Project within a supported dorsal branch onto its local WT direction at E14.5 | Earlier-like or later-like differentiation within that branch |
+| Postnatal maturation | Project P4 and P14 effects separately onto the WT P14 minus P4 contrast in homologous states | Alignment with postnatal maturation |
+| Genotype-by-stage interaction | Estimate the difference of genotype effects between comparable stages on one fixed expression scale, accounting for shared controls | Change in perturbation effect across sampled ages |
+
+Do not connect embryonic radial glia and postnatal neurons on one continuous clock or subtract coefficients from separately scaled axes. An interaction requires comparable states and a joint estimable design. Report unsupported comparisons as unresolved.
+
 Estimate v independently from WT-only reference: an age-to-age contrast for comparable states, or a local derivative of a smooth within-branch WT trajectory if supported. Freeze the local window and orientation. If only an age contrast is identifiable, call the result alignment with that contrast rather than local tangent/pseudotime. Normalize v to unit length under a frozen positive diagonal metric W (primary W=I after WT-derived scaling with a variance floor; report unscaled and robustly weighted sensitivity). All scaling is fitted on reference animals; no outcome-based weighting.
 
 ### D2. Vector decomposition
@@ -118,13 +140,33 @@ Using a weighted inner product, define:
 
 Do not report a fraction for negligible or noise-dominated d, or a projection if v is near zero/unstable. A high alignment fraction does not establish a causal delay; a high residual fraction may reflect noise, state mixture, an inaccurate tangent or missing axes. The coefficient is in reference-coordinate units, not days. Report the full decomposition and WT calibration, not just a scalar ranking. For nonlinear references, compare nearest-trajectory position and out-of-manifold distance as a sensitivity; reject distant extrapolations and ambiguous branch assignments.
 
+**Signal energy.** The observed alignment fraction describes the measured contrast. Noise across many genes can inflate its denominator and the residual magnitude. Where C1 permits, construct two independent estimates d₁ and d₂ of the same adjusted contrast with disjoint mutant and WT clusters, matched covariate distributions and a common WT reference trained outside both splits. Use identical features, scaling, W and v. Conditional on the reference, independent mean-zero estimation errors give the following signal energy estimates.
+
+- Total signal T = d₁ᵀ W d₂.
+- Aligned signal P = (a₁ v)ᵀ W (a₂ v).
+- Residual signal R = r₁ᵀ W r₂ = T − P.
+
+Average energies over prespecified balanced splits before taking P/T. Refit the reference and repeat splitting in joint cluster resamples for uncertainty. Keep signed estimates, including negative values, and flag unstable or out-of-range ratios without clipping. Report a signal fraction only if T is reliably positive under the frozen precision rule and the ratio is stable. Otherwise leave the biological fraction unresolved. Cross-products address contrast noise. They can still reflect systematic error in the learned WT direction.
+
 A multiaxis fit may be considered only after the single-axis calibration and must be predeclared with cross-validation, rank checks and orthogonalized or jointly fitted reference axes. Do not select additional axes merely to minimize residuals in mutant samples.
 
 ### D3. Reliability and uncertainty
 
-Cross-fit WT directions and controls by animal/litter; preserve each original unit's role in each fold. Re-estimate the entire reference and mutant contrast under unit-level bootstrap or leave-one-unit-out sensitivity (cluster by litter where justified). If sample size is small, emphasize raw unit points, leave-one-out range and uncertainty limitations rather than unstable percentile intervals. Build WT-vs-WT sham contrasts of comparable group sizes and matched age/sex/batch, recomputing the reference without test controls. Use exact/restricted permutations only where exchangeability holds. Compare observed total and residual magnitudes to this technical/biological null. Shared controls and overlapping reference folds produce dependence; retain joint resamples across models rather than independent pairwise tests. Independent replicate splits can estimate signal reliability when n permits; do not assume noise-free d.
+Cross-fit WT directions and controls by animal/litter; preserve each original unit's role in each fold. Re-estimate the entire reference and mutant contrast under unit-level bootstrap or leave-one-unit-out sensitivity (cluster by litter where justified). If matched shams are infeasible, record this and withhold tests that require them. If sample size is small, emphasize raw unit points, leave-one-out range and uncertainty limitations rather than unstable percentile intervals. Build WT-vs-WT sham contrasts of comparable group sizes and matched age/sex/batch, recomputing the reference without test controls. Use exact/restricted permutations only where exchangeability holds. Compare observed total and residual magnitudes to this technical/biological null. Shared controls and overlapping reference folds produce dependence; retain joint resamples across models rather than independent pairwise tests. Independent replicate splits can estimate signal reliability when n permits; do not assume noise-free d.
 
-Primary target is Setd5 dorsal cortical progression; report all eligible stages and predeclared states, not the most favorable one. For inferential analyses define primary signed alignment and residual-above-control-null as two endpoint families, apply Holm across eligible primary stage/state contrasts within each family, and show raw effects and intervals. If the calibration/design does not permit valid tests, label the endpoints descriptive and omit inferential p-values. Exploratory module/cross-model tests use BH within prespecified families if valid p-values exist; otherwise report no q-values. Power is evaluated from WT variability and observed design without using mutant outcomes to set thresholds.
+Report all eligible dorsal cortical stage/state contrasts. Apply Holm correction across the prespecified primary signed displacement tests. Treat residual distortion as a separate secondary family with Holm correction across eligible D4 tests. Freeze family membership rules, significance levels and the signed test statistic before outcomes. Use BH within prespecified exploratory module and cross-model families only where valid p-values exist. Omit inferential p-values and q-values where calibration or design fails. Evaluate power from WT variability and the observed design.
+
+### D4. Can a pure shift explain the residual?
+
+WT shams measure variability at zero displacement. A genuine shift along a curved trajectory can also generate a residual against a fitted tangent. Before mutant projections, simulate the observed unit counts, matching, depth, shared controls and correlated gene variation using WT data only. Freeze the simulation generator, seeds, repetition count, shift and residual grids, error tolerances and minimum power in advance. Use held-out WT profiles or an independently estimated WT progression curve as the generating reference where supported. Refit the analysis reference, scaling, folds and contrasts in each replicate.
+
+| Condition | Construction | Check |
+| --- | --- | --- |
+| No perturbation | Generate both arms at the same WT position | False positives for displacement and distortion |
+| Pure displacement | Shift along WT progression in either direction over the supported range, including curvature where estimable | Bias in a and false distortion calls |
+| Mixed perturbation | Add a known W-orthogonal component to the shifted profile | Power and recovery of residual energy across effect sizes |
+
+Use R as the distortion statistic when independent splits are available. Compare it with the pure-shift distribution across the full prespecified plausible shift grid, using the largest upper-tail p-value across null shifts. Validate the grid resolution and false-positive control on separate simulations, and report Monte Carlo uncertainty. If only a linear age contrast is supported, restrict conclusions to deviations from that contrast. If the null cannot represent the relevant WT variation, calibration fails or independent splits are unavailable, omit the distortion test. Low power leaves absence of distortion unresolved.
 
 ## 8. Stage E — program-specific timing and cellular composition
 
@@ -150,20 +192,24 @@ Proceed only if several models share comparable states, feature sets, reliable e
 
 Build a model × stage × state table of signed displacement, calibrated residual magnitude, module asynchrony, and reliability. Compare cosine/Spearman similarities of full d vectors, parallel components and residual vectors on the same gene universe/metric. Do not infer increased convergence simply because the parallel components are projected onto the same direction: for a common one-dimensional v this is algebraically imposed. Instead compare signed displacement magnitude/direction across models and assess cross-model residual similarity relative to matched WT nulls and unreliability. Test whether residuals retain reproducible model-associated signal across independent animal splits, where available; shared reference errors and WT controls can create apparent convergence. Follow the author's split-control idea as a sensitivity if coverage supports it; preserve dependence in joint resampling. Do not treat gene pairs, model pairs or states as independent observations. Compare homologous state/stage only before any wider mapping.
 
+**Prespecified model comparison.** In each eligible state and stage, form two independent sets of matched contrasts A and B. Keep every animal or litter on one side across all models, with reference training separate from both sides. Match split sizes, precision and control-sharing patterns where possible. For each model i and vector type x (residual r or full d), subtract the mean cross-split cosine similarity to other models j from the same-model similarity between xᵢᴬ and xᵢᴮ. Average both split orientations and give each model equal weight. Call this difference Δ(x).
+
+Report Δ(r), Δ(d) and their paired difference Δ(r) − Δ(d) on the same eligible models and folds. Positive Δ(r) indicates greater within-model reproducibility than between-model similarity. A positive paired difference indicates stronger separation after projection. Also report signed a by model, split reliability, matched WT sham results and sensitivity to disjoint controls. Refit the shared reference in joint cluster resamples. If control overlap, background or unequal reliability could explain separation, report that limitation and withhold genotype-specific attribution. Omit cosines for negligible vectors.
+
 A useful result is a reproducible common early-like component with distinguishable residuals; equally useful outcomes are inconsistent signs, negligible responses, residuals dominated by uncertainty, or nonidentifiability. No claim of syndrome-specific mechanism or diagnostic prediction. ATAC-seq integration, causal GRNs, human translation and experimental validation are future separately reviewed studies, not required for 003C completion.
 
 ## 10. Resources and execution sequence
 
-Follow the lab's shared Codex Cloud contract: CPU only, 3.9 GB address-space ceiling, 30 min per acquisition invocation, cumulative 2 GB biological payload budget including failed attempts/retries. Proposed internal allocations: 150 MB metadata, paper/supplement and code inspection; 1.65 GB RNA data; 200 MB retry/reserve, all within the 2 GB total. These are ceilings, not required transfers. Meter all attempted biological payloads; conservatively reserve unknown or partial transfers, stop if a bound cannot be enforced. Inspect Content-Length/range behavior and compressed/uncompressed sizes; do not silently assume HTTP range support. Cache, hash and resume. Measure free disk and expected working set; use sparse CSR/CSC, backed AnnData or streaming summaries, one stage/partition at a time; benchmark a small subset and abort before memory/disk/time limits. Do not densify whole matrices. Do not switch to paid compute or increase limits without user approval.
+Follow the lab's shared Codex Cloud contract with CPU only, a 3.9 GB address-space ceiling, 30 min per acquisition invocation, cumulative 2 GB biological payload budget including failed attempts/retries. Proposed internal allocations: 150 MB metadata, paper/supplement and code inspection; 1.65 GB RNA data; 200 MB retry/reserve, all within the 2 GB total. These are ceilings, not required transfers. Meter all attempted biological payloads; conservatively reserve unknown or partial transfers, stop if a bound cannot be enforced. Inspect Content-Length/range behavior and compressed/uncompressed sizes; do not silently assume HTTP range support. Cache, hash and resume. Measure free disk and expected working set; use sparse CSR/CSC, backed AnnData or streaming summaries, one stage/partition at a time; benchmark a small subset and abort before memory/disk/time limits. Do not densify whole matrices. Do not switch to paid compute or increase limits without user approval.
 
 Sequence:
 - A: source inventory, design gate, literature/novelty map, resource feasibility; commit the frozen config and manifest before outcome inspection.
 - B: supplement extraction and source-result calibration, Sessa audit, descriptive findings; commit a standalone report. If blocked later, this remains a complete contribution.
-- C: conditional RNA acquisition and WT reference calibration; record resource usage and gate decision before mutant projections.
+- C: conditional RNA acquisition, allocation checks, WT reference calibration and D4 simulations. Log resource use and endpoint eligibility before mutant projections.
 - D/E: Setd5 primary estimates, competing model diagnostics, secondary lineage/composition work when supported.
 - F: conditional cross-model comparison. No need to acquire ATAC or all 11 datasets if earlier gates fail.
 
-Do not start all stages concurrently. Stop after B if the matrix budget or sample gate fails, and propose the smallest next acquisition or author request. All post-freeze amendments must record rationale, timing relative to outcome access, and which outputs are exploratory.
+Do not start all stages concurrently. Stop after B if the matrix budget fails or no unit-level analysis is eligible, and propose the smallest next acquisition or author request. All post-freeze amendments must record rationale, timing relative to outcome access, and which outputs are exploratory.
 
 ## 11. Deliverables and engineering contract
 
@@ -176,9 +222,9 @@ Use this directory, leaving prior experiments unchanged. Suggested structure (cr
     snapshot.tsv
     provenance.md
     environment.lock
-    src/{inventory,extract_supp,coverage,reference,pseudobulk,decompose,modules,composition,compare,figures}.py
+    src/{inventory,extract_supp,coverage,reference,pseudobulk,decompose,simulate,modules,composition,compare,figures}.py
     tests/
-    results/{coverage,source_reproduction,supp_effects,reference_calibration,unit_scores,projection,composition,modules,comparative,gate_log}.tsv
+    results/{coverage,source_reproduction,supp_effects,reference_calibration,unit_scores,projection,split_allocations,signal_energy,null_calibration,composition,modules,comparative,gate_log}.tsv
     figures/
     findings.md
     literature-evidence.md
@@ -187,14 +233,16 @@ Use Python/pandas/openpyxl for supplements, sparse scipy/AnnData/Scanpy for RNA 
 
 Minimum tests: schema and contrast sign; missing-versus-zero; duplicate animal/library handling; count-layer and full-library denominator semantics; synthetic known delay/advance and orthogonal perturbation; zero/unstable direction and effect handling; identity of weighted projection and orthogonality; mixed-program synthetic case; no mutant/test WT leakage into reference transforms; control-sharing and clustered resampling; composition zero handling; resource caps and partial-download accounting; deterministic replay of aggregate outputs. Include tests that fail on deliberately invalid designs. Software tests do not establish biological validity.
 
+For v0.2, also test that unavailable independent splits block signal fractions, complementary assignments give the expected permutation resolution, T = P + R, unstable denominators suppress ratios, and curved pure shifts enter the distortion null. Verify that distinct, reproducible model effects yield positive Δ(r) in a synthetic example and that shared controls never cross split boundaries.
+
 Figures: coverage/attrition grid; unit-level RG and lineage scores; WT-held-out calibration and mutant out-of-reference scores; alignment vs residual plots with WT-null calibration; module shift profiles; composition with all sample points; comparative heatmaps when eligible. Include descriptive uncertainty and annotate blocked cells instead of imputing.
 
-**Acceptance criteria:** Stage A alone is useful when access fails. A+B with reproducible tables and evidence audit is a valid independent milestone. C/D require validated reference, identified units, correct scale and actual run logs. E/F are conditional. Findings must distinguish published replication, secondary exploratory results, unresolved hypotheses and blocked tests. Report any contradictory result. Open/maintain a PR for review; do not merge without human approval.
+**Acceptance criteria:** Stage A alone is useful when access fails. A+B with reproducible tables and evidence audit is a valid independent milestone. C/D projections require a validated reference, identified units, correct scale and actual run logs. Include the C1 allocation decisions and D4 calibration results or specific reasons for omission. E/F are conditional. Findings must distinguish published replication, secondary exploratory results, unresolved hypotheses and blocked tests. Report any contradictory result. Open/maintain a PR for review; do not merge without human approval.
 
 ## 12. Decisions for human review
 
 - Approve the dorsal cortical lineage as primary and inhibitory/oligodendrocyte branches as secondary rather than assuming inhibitory vulnerability.
-- Review feasibility gates (3 units and 100 nuclei, relaxed 2 and 30), reference feature policy, inference families and resource allocations before freezing.
+- Review the analysis-specific allocation gates, calibration criteria, signed displacement endpoint, secondary distortion test and resource allocations before freezing.
 - Confirm whether Stage B alone is sufficient if matrix access fails; any budget expansion requires a separate decision.
 - Check scientific novelty against Mouseome methods and prior trajectory decomposition literature. The decomposition is a simple projection, not claimed to be a novel mathematical method.
 - Review the unresolved 003B assumptions and Sessa evidence before using them as motivation for follow-up. Neither is required as a dependency for 003C.
