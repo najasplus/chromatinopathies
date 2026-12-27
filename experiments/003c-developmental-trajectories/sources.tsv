@@ -1,0 +1,32 @@
+geo	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE328363
+pmc	https://pmc.ncbi.nlm.nih.gov/articles/PMC13441911/
+nature	https://www.nature.com/articles/s41586-026-10679-1
+xml	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13441911/fullTextXML
+code	https://git.ista.ac.at/research-software/mouseome
+zen	https://zenodo.org/api/records/17532669
+portal	https://adameykolab.hifo.meduniwien.ac.at/cellxgene_public/filecrawl/.2026_Nature_Schwarz
+geoRetry	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE328363
+supp	https://pmc.ncbi.nlm.nih.gov/articles/instance/13441911/bin/41586_2026_10679_MOESM3_ESM.zip	35000000
+source	https://pmc.ncbi.nlm.nih.gov/articles/instance/13441911/bin/41586_2026_10679_MOESM8_ESM.xlsx
+notes	https://pmc.ncbi.nlm.nih.gov/articles/instance/13441911/bin/41586_2026_10679_MOESM1_ESM.pdf
+soft	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE328nnn/GSE328363/soft/GSE328363_family.soft.gz	5000000
+geoText	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE328363&targ=self&form=text&view=full
+index	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE328nnn/GSE328363/suppl/
+cell	https://adameykolab.hifo.meduniwien.ac.at/cellxgene/filecrawl/.2026_Nature_Schwarz
+author	https://git.ista.ac.at/research-sofware/mouseome
+archive	https://zenodo.org/records/17532669
+sessa	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.neuron.2019.07.013&format=json
+samples	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE328nnn/GSE328363/suppl/GSE328363_sample_list.xlsx
+features	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE328nnn/GSE328363/suppl/GSE328363_feature_README.txt
+data	https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a0df/13441911/a1401a6947e5/41586_2026_10679_MOESM3_ESM.zip	33000000
+fig	https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a0df/13441911/6e7906880139/41586_2026_10679_MOESM8_ESM.xlsx
+info	https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a0df/13441911/b47149143db0/41586_2026_10679_MOESM1_ESM.pdf
+sessaMeta	https://api.crossref.org/works/10.1016/j.neuron.2019.07.013
+related	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SETD5%20AND%20progenitors&format=json&resultType=core
+methods	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28trajectory%20AND%20perturbation%20AND%20pseudotime%29&format=json&resultType=core
+aws	https://pmc-oa-opendata.s3.amazonaws.com/PMC13441911.1/41586_2026_10679_MOESM3_ESM.zip	33000000
+awsFig	https://pmc-oa-opendata.s3.amazonaws.com/PMC13441911.1/41586_2026_10679_MOESM8_ESM.xlsx
+awsInfo	https://pmc-oa-opendata.s3.amazonaws.com/PMC13441911.1/41586_2026_10679_MOESM1_ESM.pdf
+s4	https://ars.els-cdn.com/content/image/1-s2.0-S0896627319306397-mmc1.pdf	15000000
+context	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3ASETD5%20AND%20%28AUTH%3ANakagawa%20OR%20AUTH%3ADeliu%29&format=json&resultType=core
+archiveMeta	https://api.datacite.org/dois/10.5281/zenodo.17532669

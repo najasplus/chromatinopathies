@@ -1,0 +1,14 @@
+{
+ "protocol": "0.2",
+ "scope": "A and descriptive B, all 11 models, Setd5 focus, cortex only for interpretation",
+ "inputs": ["samples","features","soft","xml","aws","awsFig","awsInfo"],
+ "calibration": {"E14.5":66969,"P4":56260,"P14":59974,"CB_P4":17584},
+ "calibration_rule":"exact Table 1 T8-T11 totals, 251 retained samples. Quarantine discordant strata pending reconciliation",
+ "metadata":"drop explicit exclusions, verify multiplex plus tag and sample fields. Collapse repeated feature rows. Count distinct sample IDs within tissue.",
+ "batch_gate":"Require at least three distinct samples per arm from overlapping multiplexes within each stage before matrix acquisition for primary projection. No indirect matching through other models. Require independent litter allocation for inference.",
+ "summaries":"Table 1 pooled fractions for all labels. Table 2 RG1 author log2FC, median absolute and RMS over shared reported finite genes if broad coverage, report selected genes with SE. No unreported genes imputed. Tables 3 and 4 summarize reported effects only by stage, state and sex. Table 5 report up to three pathways per sign by adjusted p then ID per stratum.",
+ "genes":["Setd5","Mki67","Pax6","Eomes","Dlx1","Dlx2","Gad1","Gad2"],
+ "inference":"none. No independent compatible WT direction, no fitted modules, no power or specificity claims. No gene count ranking.",
+ "resource_limits":{"bytes":2000000000,"metadata_bytes":150000000,"address_space":3900000000,"acquisition_seconds":1800},
+ "method":"deterministic, no random draws"
+}

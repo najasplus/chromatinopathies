@@ -1,0 +1,225 @@
+table	sheet	columns	header_strings_only
+0	Figure 3a	122	
+0	3b	5	
+0	3c	11	
+0	3d	3	
+0	3e	5	
+0	3f	5	
+0	Figure 5e	19	
+0	Figure 6f	20	
+0	Extended Data Figure 2d	5	
+0	Extended Data Figure 2e	2	
+0	Extended Data Figure 2f`	2	
+0	Extended Data Figure 3i	17	
+0	Extended Data Figure 9a	23	
+0	Extended Data Figure 9b	12	
+0	Extended Data Figure 9d	11	
+1	T1, Overview		
+1	T2, CMO sequences		
+1	T3,Sequences of i5 & i7 indices		
+1	T4, Sample list		
+1	T5, Oligonucleotides used		
+1	T6, Reference datasets used		
+1	T7, cxP4 DEGs most freq. affect		
+1	T8, cxE14.5_cellcount_celltypes		
+1	T9, cxP4_cellcount_celltypes		
+1	T10, cxP14_cellcount_celltypes		
+1	T11, cbP4_cellcount_celltypes		
+2	Overview		Supplementary Table 2
+2	RG1_Ash1l		Ash1l
+2	RG1_Bckdk		Bckdk
+2	RG1_Cul3		Cul3
+2	RG1_Hnrnpu		Hnrnpu
+2	RG1_Kdm6b		Kdm6b
+2	RG1_Kmt5b		Kmt5b
+2	RG1_Ptchd1		Ptchd1
+2	RG1_Setd5		Setd5
+2	RG1_Trip12		Trip12
+2	RG1_Usp7		Usp7
+2	RG1_Wac		Wac
+3	Overview		Supplementary Table 3
+3	Ash1l vs WT		tissue | timepoint | method | sex | celltype | comparison | gene | pvalue | padj | log2FoldChange
+3	Bckdk vs WT		tissue | timepoint | method | sex | celltype | comparison | gene | pvalue | padj | log2FoldChange
+3	Cul3 vs WT		tissue | timepoint | method | sex | celltype | comparison | gene | pvalue | padj | log2FoldChange
+3	Hnrnpu vs WT		tissue | timepoint | method | sex | celltype | comparison | gene | pvalue | padj | log2FoldChange
+3	Kdm6b vs WT		tissue | timepoint | method | sex | celltype | comparison | gene | pvalue | padj | log2FoldChange
+3	Kmt5b vs WT		tissue | timepoint | method | sex | celltype | comparison | gene | pvalue | padj | log2FoldChange
+3	Ptchd1 vs WT		tissue | timepoint | method | sex | celltype | comparison | gene | pvalue | padj | log2FoldChange
+3	Setd5 vs WT		tissue | timepoint | method | sex | celltype | comparison | gene | pvalue | padj | log2FoldChange
+3	Trip12 vs WT		tissue | timepoint | method | sex | celltype | comparison | gene | pvalue | padj | log2FoldChange
+3	Usp7 vs WT		tissue | timepoint | method | sex | celltype | comparison | gene | pvalue | padj | log2FoldChange
+3	Wac vs WT		tissue | timepoint | method | sex | celltype | comparison | gene | pvalue | padj | log2FoldChange
+3	all Muts vs WT		tissue | timepoint | method | sex | celltype | comparison | gene | pvalue | padj | log2FoldChange
+4	Overview		
+4	Ash1l vs WT		
+4	Bckdk vs WT		
+4	Cul3 vs WT		
+4	Hnrnpu vs WT		
+4	Kdm6b vs WT		
+4	Kmt5b vs WT		
+4	Ptchd1 vs WT		
+4	Setd5 vs WT		
+4	Trip12 vs WT		
+4	Usp7 vs WT		
+4	Wac vs WT		
+4	all Muts vs WT		
+5	Overview		Supplementary Table 5
+5	Ash1l vs WT		tissue | timepoint | method | sex | celltype | comparison | ONTOLOGY | ID | Description | setSize | NES | pvalue | p.adjust | qvalue | core_enrichment
+5	Bckdk vs WT		tissue | timepoint | method | sex | celltype | comparison | ONTOLOGY | ID | Description | setSize | NES | pvalue | p.adjust | qvalue | core_enrichment
+5	Cul3 vs WT		tissue | timepoint | method | sex | celltype | comparison | ONTOLOGY | ID | Description | setSize | NES | pvalue | p.adjust | qvalue | core_enrichment
+5	Hnrnpu vs WT		tissue | timepoint | method | sex | celltype | comparison | ONTOLOGY | ID | Description | setSize | NES | pvalue | p.adjust | qvalue | core_enrichment
+5	Kdm6b vs WT		tissue | timepoint | method | sex | celltype | comparison | ONTOLOGY | ID | Description | setSize | NES | pvalue | p.adjust | qvalue | core_enrichment
+5	Kmt5b vs WT		tissue | timepoint | method | sex | celltype | comparison | ONTOLOGY | ID | Description | setSize | NES | pvalue | p.adjust | qvalue | core_enrichment
+5	Ptchd1 vs WT		tissue | timepoint | method | sex | celltype | comparison | ONTOLOGY | ID | Description | setSize | NES | pvalue | p.adjust | qvalue | core_enrichment
+5	Setd5 vs WT		tissue | timepoint | method | sex | celltype | comparison | ONTOLOGY | ID | Description | setSize | NES | pvalue | p.adjust | qvalue | core_enrichment
+5	Trip12 vs WT		tissue | timepoint | method | sex | celltype | comparison | ONTOLOGY | ID | Description | setSize | NES | pvalue | p.adjust | qvalue | core_enrichment
+5	Usp7 vs WT		tissue | timepoint | method | sex | celltype | comparison | ONTOLOGY | ID | Description | setSize | NES | pvalue | p.adjust | qvalue | core_enrichment
+5	Wac vs WT		tissue | timepoint | method | sex | celltype | comparison | ONTOLOGY | ID | Description | setSize | NES | pvalue | p.adjust | qvalue | core_enrichment
+6	Overview		
+6	Ash1l vs WT		
+6	Bckdk vs WT		
+6	Cul3 vs WT		
+6	Hnrnpu vs WT		
+6	Kdm6b vs WT		
+6	Kmt5b vs WT		
+6	Ptchd1 vs WT		
+6	Setd5 vs WT		
+6	Trip12 vs WT		
+6	Usp7 vs WT		
+6	Wac vs WT		
+7	Overview		
+7	Ash1l vs mutants		
+7	Bckdk vs mutants		
+7	Cul3 vs mutants		
+7	Hnrnpu vs mutants		
+7	Kdm6b vs mutants		
+7	Kmt5b vs mutants		
+7	Ptchd1 vs mutants		
+7	Setd5 vs mutants		
+7	Trip12 vs mutants		
+7	Usp7 vs mutants		
+7	Wac vs mutants		
+8	Overview		
+8	Ash1l_user_genelist		
+8	Ash1l_syngo_annotations		
+8	Ash1l_syngo_ontologies		
+8	Bckdk_user_genelist		
+8	Bckdk_syngo_annotations		
+8	Bckdk_syngo_ontologies		
+8	Cul3_user_genelist		
+8	Cul3_syngo_annotations		
+8	Cul3_syngo_ontologies		
+8	HnrnpU_user_genelist		
+8	HnrnpU_syngo_annotations		
+8	HnrnpU_syngo_ontologies		
+8	Kdm6b_user_genelist		
+8	Kdm6b_syngo_annotations		
+8	Kdm6b_syngo_ontologies		
+8	Ptchd1_user_genelist		
+8	Ptchd1_syngo_annotations		
+8	Ptchd1_syngo_ontologies		
+8	Trip12_user_genelist		
+8	Trip12_syngo_annotations		
+8	Trip12_syngo_ontologies		
+8	Usp7_user_genelist		
+8	Usp7_syngo_annotations		
+8	Usp7_syngo_ontologies		
+8	Wac_user_genelist		
+8	Wac_syngo_annotations		
+8	Wac_syngo_ontologies		
+8	Bckdk_P14_user_genelist		
+8	Bckdk_P14_syngo_annotations		
+8	Bckdk_P14_syngo_ontologies		
+8	Kdm6b_P14_user_genelist		
+8	Kdm6b_P14_syngo_annotations		
+8	Kdm6b_P14_syngo_ontologies		
+8	Trip12_P14_user_genelist		
+8	Trip12_P14_syngo_annotations		
+8	Trip12_P14_syngo_ontologies		
+9	Overview		
+9	Ash1l vs. WT		
+9	Bckdk vs. WT		
+9	Cul3 vs. WT		
+9	Hnrnpu vs. WT		
+9	Kdm6b vs. WT		
+9	Kmt5b vs. WT		
+9	Ptchd1 vs. WT		
+9	Setd5 vs. WT		
+9	Trip12 vs. WT		
+9	Usp7 vs. WT		
+9	Wac vs. WT		
+9	Mut vs. WT		
+10	Overview		
+10	WT M vs F_cx_E14.5		
+10	WT M vs F_cx_P4		
+10	WT M vs F_cx_P14		
+11	Overview		
+11	Ash1l		
+11	Bckdk		
+11	Cul3		
+11	Hnrnpu		
+11	Kdm6b		
+11	Kmt5b		
+11	Setd5		
+11	Trip12		
+11	Usp7		
+11	Wac		
+12	Overview		
+12	Ash1l		
+12	Bckdk		
+12	Cul3		
+12	Hnrnpu		
+12	Kdm6b		
+12	Kmt5b		
+12	Ptchd1		
+12	Setd5		
+12	Trip12		
+12	Usp7		
+12	Wac		
+13	Overview		
+13	Endothelial cells, Bckdk		
+13	Endothelial cells, Cul3		
+13	Endothelial cells, Trip12		
+13	Excitatory Neurons, Ash1l		
+13	Excitatory Neurons, Bckdk		
+13	Excitatory Neurons, Cul3		
+13	Excitatory Neurons, Hnrnpu		
+13	Excitatory Neurons, Kdm6b		
+13	Excitatory Neurons, Setd5		
+13	Excitatory Neurons, Trip12		
+13	Excitatory Neurons, Usp7		
+13	Excitatory Neurons, Wac		
+13	Glial cells, Ash1l		
+13	Glial cells, Bckdk		
+13	Glial cells, Cul3		
+13	Glial cells, Hnrnpu		
+13	Glial cells, Kdm6b		
+13	Glial cells, Trip12		
+13	Glial cells, Usp7		
+13	Glial cells, Wac		
+13	Hippocampus, Ash1l		
+13	Hippocampus, Bckdk		
+13	Hippocampus, Cul3		
+13	Hippocampus, Hnrnpu		
+13	Hippocampus, Kdm6b		
+13	Hippocampus, Kmt5b		
+13	Hippocampus, Setd5		
+13	Hippocampus, Trip12		
+13	Hippocampus, Usp7		
+13	Hippocampus, Wac		
+13	Inhibitory Neurons, Ash1l		
+13	Inhibitory Neurons, Bckdk		
+13	Inhibitory Neurons, Cul3		
+13	Inhibitory Neurons, Hnrnpu		
+13	Inhibitory Neurons, Kdm6b		
+13	Inhibitory Neurons, Kmt5b		
+13	Inhibitory Neurons, Setd5		
+13	Inhibitory Neurons, Trip12		
+13	Inhibitory Neurons, Usp7		
+13	Inhibitory Neurons, Wac		
+13	migrating Neurons, Ash1l		
+13	migrating Neurons, Bckdk		
+13	migrating Neurons, Cul3		
+13	migrating Neurons, Hnrnpu		
+13	migrating Neurons, Kdm6b		
+13	migrating Neurons, Trip12		
