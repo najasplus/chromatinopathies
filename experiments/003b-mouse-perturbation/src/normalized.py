@@ -34,11 +34,16 @@ def gate(settings, stats, summary):
         raise ValueError("Conditional normalized analysis unsupported")
 
 
-def annotate(values, config):
+def marker_hits(values, config):
     settings = config["conditional_normalized"]
     minimum = settings["minimum_positive"]
-    calls = [state for state, genes in config["markers"].items()
+    return [state for state, genes in config["markers"].items()
              if sum(values[g] > 0 for g in genes) >= minimum.get(state, minimum["default"])]
+
+
+def annotate(values, config):
+    calls = marker_hits(values, config)
+    settings = config["conditional_normalized"]
     fine = calls[0] if len(calls) == 1 else ("ambiguous" if calls else "unknown")
     return fine, settings["parents"].get(fine, fine)
 
@@ -129,6 +134,22 @@ def effects(header, eligible):
                 writer.writerow([row[0], level, a, b, *(f"{v:.10g}" for v in [*x, delta(x)])])
 
 
+def overlap(markers, ids, config):
+    """Post hoc diagnostic. Overlapping calls never enter the expression analysis."""
+    parents = config["conditional_normalized"]["parents"]
+    totals = Counter(ids)
+    hits = Counter()
+    for i, sample in enumerate(ids):
+        calls = marker_hits({g: vals[i] for g, vals in markers.items()}, config)
+        for state in {parents.get(c, c) for c in calls}:
+            hits[state, sample] += 1
+    rows = []
+    for state in dict.fromkeys(parents.get(c, c) for c in config["markers"]):
+        pct = [100 * hits[state, s] / totals[s] for s in SAMPLES]
+        rows.append(dict(state=state, **contrasts(pct)))
+    table(RESULTS / "posthoc_overlap.tsv", rows)
+
+
 def main():
     config = json.loads(Path("config.yaml").read_text())
     genes = {g for panel in ("markers", "modules") for group in config[panel].values() for g in group}
@@ -152,7 +173,9 @@ def main():
         labels.append((*annotate(values, config), all(values[g] > 0 for g in config["modules"]["cycling"])))
         for module, features in config["modules"].items():
             modules[module].append(fmean(values[g] for g in features))
-    eligible = describe(labels, prefixes(header), modules, config)
+    ids = prefixes(header)
+    eligible = describe(labels, ids, modules, config)
+    overlap(markers, ids, config)
     if not eligible:
         raise ValueError("No supported shared states")
     effects(header, eligible)

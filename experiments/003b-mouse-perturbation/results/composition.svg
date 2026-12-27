@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420">
+<rect width="920" height="420" fill="white"/>
+<g font-family="sans-serif" fill="#192d41" font-size="15">
+<text x="22" y="34" font-size="23" font-weight="bold">Recovered cortical cells by marker group</text>
+<text x="22" y="61" >GSE120960   /   E18.5   /   6,562 retained cells   /   two presumed fetuses per genotype</text>
+<text x="22" y="102" >Marker group</text>
+<text x="618" y="102" >Het − WT (percentage points)</text>
+<text x="230" y="102" text-anchor="middle" font-weight="bold">W1</text>
+<text x="325" y="102" text-anchor="middle" font-weight="bold">W2</text>
+<text x="420" y="102" text-anchor="middle" font-weight="bold">H1</text>
+<text x="515" y="102" text-anchor="middle" font-weight="bold">H2</text>
+<text x="22" y="136" >Progenitor</text>
+<rect x="184" y="111" width="92" height="39" fill="#006c73" opacity="0.11166666666666666"/>
+<text x="230" y="136" text-anchor="middle" font-size="13">93 · 6.4%</text>
+<rect x="279" y="111" width="92" height="39" fill="#006c73" opacity="0.18888888888888888"/>
+<text x="325" y="136" text-anchor="middle" font-size="13">232 · 11.9%</text>
+<rect x="374" y="111" width="92" height="39" fill="#bf5711" opacity="0.16777777777777778"/>
+<text x="420" y="136" text-anchor="middle" font-size="13">194 · 11.3%</text>
+<rect x="469" y="111" width="92" height="39" fill="#bf5711" opacity="0.12388888888888888"/>
+<text x="515" y="136" text-anchor="middle" font-size="13">115 · 8.0%</text>
+<rect x="719" y="124" width="8.753940080984398" height="14" fill="#495f81"/>
+<text x="820" y="136" >+0.51</text>
+<text x="22" y="178" >Excitatory</text>
+<rect x="184" y="153" width="92" height="39" fill="#006c73" opacity="0.3144444444444444"/>
+<text x="230" y="178" text-anchor="middle" font-size="13">458 · 31.5%</text>
+<rect x="279" y="153" width="92" height="39" fill="#006c73" opacity="0.30166666666666664"/>
+<text x="325" y="178" text-anchor="middle" font-size="13">435 · 22.3%</text>
+<rect x="374" y="153" width="92" height="39" fill="#bf5711" opacity="0.3244444444444444"/>
+<text x="420" y="178" text-anchor="middle" font-size="13">476 · 27.8%</text>
+<rect x="469" y="153" width="92" height="39" fill="#bf5711" opacity="0.3327777777777778"/>
+<text x="515" y="178" text-anchor="middle" font-size="13">491 · 34.0%</text>
+<rect x="719" y="166" width="68.27606639315907" height="14" fill="#495f81"/>
+<text x="820" y="178" >+4.02</text>
+<text x="22" y="220" >Inhibitory</text>
+<rect x="184" y="195" width="92" height="39" fill="#006c73" opacity="0.23722222222222222"/>
+<text x="230" y="220" text-anchor="middle" font-size="13">319 · 22.0%</text>
+<rect x="279" y="195" width="92" height="39" fill="#006c73" opacity="0.315"/>
+<text x="325" y="220" text-anchor="middle" font-size="13">459 · 23.5%</text>
+<rect x="374" y="195" width="92" height="39" fill="#bf5711" opacity="0.2238888888888889"/>
+<text x="420" y="220" text-anchor="middle" font-size="13">295 · 17.3%</text>
+<rect x="469" y="195" width="92" height="39" fill="#bf5711" opacity="0.1961111111111111"/>
+<text x="515" y="220" text-anchor="middle" font-size="13">245 · 17.0%</text>
+<rect x="623.4738226606096" y="208" width="95.5261773393904" height="14" fill="#495f81"/>
+<text x="820" y="220" >-5.62</text>
+<text x="22" y="262" >Glial candidate</text>
+<rect x="184" y="237" width="92" height="39" fill="#006c73" opacity="0.06222222222222222"/>
+<text x="230" y="262" text-anchor="middle" font-size="13">4 · 0.3%</text>
+<rect x="279" y="237" width="92" height="39" fill="#006c73" opacity="0.06388888888888888"/>
+<text x="325" y="262" text-anchor="middle" font-size="13">7 · 0.4%</text>
+<rect x="374" y="237" width="92" height="39" fill="#bf5711" opacity="0.06222222222222222"/>
+<text x="420" y="262" text-anchor="middle" font-size="13">4 · 0.2%</text>
+<rect x="469" y="237" width="92" height="39" fill="#bf5711" opacity="0.06055555555555555"/>
+<text x="515" y="262" text-anchor="middle" font-size="13">1 · 0.1%</text>
+<rect x="716.1915173283589" y="250" width="2.8084826716410576" height="14" fill="#495f81"/>
+<text x="820" y="262" >-0.17</text>
+<text x="22" y="304" >Unknown</text>
+<rect x="184" y="279" width="92" height="39" fill="#006c73" opacity="0.12833333333333333"/>
+<text x="230" y="304" text-anchor="middle" font-size="13">123 · 8.5%</text>
+<rect x="279" y="279" width="92" height="39" fill="#006c73" opacity="0.175"/>
+<text x="325" y="304" text-anchor="middle" font-size="13">207 · 10.6%</text>
+<rect x="374" y="279" width="92" height="39" fill="#bf5711" opacity="0.13333333333333333"/>
+<text x="420" y="304" text-anchor="middle" font-size="13">132 · 7.7%</text>
+<rect x="469" y="279" width="92" height="39" fill="#bf5711" opacity="0.14055555555555554"/>
+<text x="515" y="304" text-anchor="middle" font-size="13">145 · 10.0%</text>
+<rect x="707.9075166315899" y="292" width="11.092483368410077" height="14" fill="#495f81"/>
+<text x="820" y="304" >-0.65</text>
+<text x="22" y="346" >Ambiguous</text>
+<rect x="184" y="321" width="92" height="39" fill="#006c73" opacity="0.31333333333333335"/>
+<text x="230" y="346" text-anchor="middle" font-size="13">456 · 31.4%</text>
+<rect x="279" y="321" width="92" height="39" fill="#006c73" opacity="0.4011111111111111"/>
+<text x="325" y="346" text-anchor="middle" font-size="13">614 · 31.4%</text>
+<rect x="374" y="321" width="92" height="39" fill="#bf5711" opacity="0.3983333333333333"/>
+<text x="420" y="346" text-anchor="middle" font-size="13">609 · 35.6%</text>
+<rect x="469" y="321" width="92" height="39" fill="#bf5711" opacity="0.3088888888888889"/>
+<text x="515" y="346" text-anchor="middle" font-size="13">448 · 31.0%</text>
+<rect x="719" y="334" width="32.39713690529817" height="14" fill="#495f81"/>
+<text x="820" y="346" >+1.91</text>
+<path d="M719 110V362" stroke="#192d41"/>
+<text x="22" y="394" >Cells · % of sample. Darker shading indicates more cells. Differences weight each sample equally.</text>
+</g></svg>

@@ -1,12 +1,43 @@
-# 003B · Four libraries, unresolved animal identities
+# 003B · Fewer recovered cells met the inhibitory marker rule in both Setd5 heterozygous samples
 
-**Stage A stopped on 27 December 2026.** The public records reviewed do not establish which individual fetus or pool contributed to each processed sample. H1–H4 remain untested.
+**Conditional exploratory analysis · 27 December 2026 · awaiting human review**
 
-* [Design](results/sample_audit.tsv) — 48 sequencing runs resolve to four libraries. Even accepting the genotype tokens, exchanging the two prefixes within either genotype leaves four possible library assignments. Permuting labels within a group would preserve its mean. The consequential uncertainty is whether those four columns of a sample-level analysis would represent four independent animals at all.
-* [Format](results/matrix_audit.tsv) — 16,600 unique feature names and 6,562 unique sample-barcode columns passed the full scan. Every cell matches the reported common log scale. Fractional entries exclude raw UMI analysis. Upstream feature filtering precludes assuming complete library denominators.
+In the sorted E18.5 mouse cortical dataset, **22.72%** of recovered WT cells and **17.10%** of recovered heterozygous cells met the exclusive inhibitory marker rule, averaging the two samples in each group equally. Both heterozygous samples fell below both WT samples. The four comparisons reuse the same four samples.
 
-The normalized-only fallback still requires documented biological units. We therefore skipped per-sample QC, annotation, coverage, composition, signed effects and figures. Count diagnostics, ranking, baseline and program analyses and external comparisons were also skipped. There is no result about differential vulnerability or the published cluster 3.
+![Coverage and sample fractions](results/composition.svg)
 
-To reopen, obtain the Cell Ranger aggregation sheet or equivalent prefix-to-library map **and** sample preparation records showing fetal identity, pooling or splitting, litter, sex and batch where available. Review independence and confounding before using supplied-scale means. Count-based questions additionally require verified counts. No raw read acquisition was attempted.
+The v0.2 [strict audit](results/sample_audit.tsv) stopped because the records do not establish which fetus or pool contributed to each prefix. After reviewing Fig. 3, we [amended the protocol](protocol.md#13-amendment-v03--27-december-2026--before-genotype-outcomes) before calculating effects. We assumed one fetus per prefix for descriptive comparisons only. Pooling, independence, litter, sex and preparation batch remain unresolved. The exact prefix-to-GSM permutation within genotype cannot affect these group means.
 
-[Evidence and limitations](provenance.md) · [Replay](README.md)
+## How much does classification matter?
+
+| Inhibitory marker fraction | W1 | W2 | H1 | H2 | Het − WT, points |
+|---|---:|---:|---:|---:|---:|
+| All retained cells, exclusive | 21.95% | 23.49% | 17.25% | 16.96% | −5.62 |
+| Among exclusive excitatory and inhibitory calls | 41.06% | 51.34% | 38.26% | 33.29% | −10.42 |
+| All retained cells, allowing overlapping calls (post hoc) | 31.18% | 32.60% | 26.32% | 23.81% | −6.83 |
+
+The frozen rule requires at least two of Dlx1, Dlx2, Gad1 and Gad2. Competing calls affected 2,127 of 6,562 cells and 607 had no supported call. The [post hoc check](results/posthoc_overlap.tsv) counts competing cells in each group they match. The direction persists, although all definitions depend on the same markers. The excitatory fraction increased by 4.02 points among all cells, with mixed signs across sample comparisons.
+
+This is a difference in **recovered marker composition**. Genotype-related marker expression, sorting, dissociation, survival or capture could all change it. The data cannot establish loss of inhibitory neurons, mature identity or selective vulnerability. No cell-level author assignments were available to reproduce cluster 3.
+
+## Expression within marker groups
+
+[Coverage](results/state_coverage.tsv) supported excitatory and inhibitory comparisons at ≥100 cells per sample. Progenitors had 93–232 cells and qualified only at the relaxed threshold. Glial candidates had 1–7 per sample and were excluded from expression comparisons.
+
+| Mean supplied Setd5 expression | W1 | W2 | H1 | H2 | Het − WT |
+|---|---:|---:|---:|---:|---:|
+| Excitatory | 0.529 | 0.442 | 0.256 | 0.275 | −0.220 |
+| Inhibitory | 0.566 | 0.545 | 0.300 | 0.320 | −0.246 |
+| Progenitor (relaxed) | 0.645 | 0.596 | 0.327 | 0.320 | −0.297 |
+
+Setd5 was lower in both heterozygous samples in each group. The direct excitatory minus inhibitory difference in its genotype contrasts was +0.026 supplied log units. These are averages of transformed RNA values. They cannot establish protein dosage or rank the transcriptome-wide response.
+
+Across all cells, [differentiation, cycling and stress module](results/modules.tsv) shifts were −0.009, −0.026 and −0.013 respectively. Each had mixed signs across the four comparisons. Within inhibitory calls the cycling score rose by 0.083 on average, also with mixed signs. These descriptive markers cannot calibrate developmental age.
+
+[All effects](results/effects.tsv) contains 16,600 genes × three groups and three signed group differences. With a blank subtract_state, sample columns give the mean supplied expression in that group. Otherwise they give state minus subtract_state within each sample. The final column always subtracts the two-sample WT mean from the two-sample Het mean. Comparisons involving progenitors are exploratory.
+
+## Interpretation and next test
+
+The composition observation motivates an independent check of H3 using separately identified animals and an orthogonal lineage measurement. H1, H2 and H4 remain unresolved. The normalized-only design excludes count modeling, Q, response ranking, candidate selection and Stages E–F. No animal-level significance or independent replication is claimed.
+
+[Composition and all cross-comparisons](results/composition.tsv) · [QC](results/qc_summary.tsv) · [Measurement audit](results/matrix_audit.tsv) · [Evidence](provenance.md) · [Replay](README.md)
