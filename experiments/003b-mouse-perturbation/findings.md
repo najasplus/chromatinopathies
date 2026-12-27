@@ -18,7 +18,13 @@ The v0.2 [strict audit](results/sample_audit.tsv) stopped because the records do
 
 The frozen rule requires at least two of Dlx1, Dlx2, Gad1 and Gad2. Competing calls affected 2,127 of 6,562 cells and 607 had no supported call. The [post hoc check](results/posthoc_overlap.tsv) counts competing cells in each group they match. The direction persists, although all definitions depend on the same markers. The excitatory fraction increased by 4.02 points among all cells, with mixed signs across sample comparisons.
 
-This is a difference in **recovered marker composition**. Genotype-related marker expression, sorting, dissociation, survival or capture could all change it. The data cannot establish loss of inhibitory neurons, mature identity or selective vulnerability. No cell-level author assignments were available to reproduce cluster 3.
+## What the inhibitory markers tell us
+
+**Dlx1 and Dlx2** encode transcription factors involved in the development and migration of cortical interneurons. **Gad1 and Gad2** encode GAD67 and GAD65, enzymes that make the neurotransmitter GABA. A developing cell can meet our two-marker rule through Dlx1 and Dlx2 alone. The label therefore includes potential precursors and does not establish mature inhibitory function.
+
+[Moore et al., Fig. 3 and accompanying results](https://pmc.ncbi.nlm.nih.gov/articles/PMC6336863/#Fig3) reported the most differentially expressed genes by genotype in cluster 3. Their [Supplemental Sheet 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC6336863.1/41398_2018_344_MOESM3_ESM.xlsx) lists Dlx1 and Dlx2 among the top 20 markers of **both clusters 3 and 6**, and Gad2 in clusters 6 and 7. We used the same dataset and knew the published result when choosing markers. Without the authors’ cell-level assignments we cannot attribute the lower fraction to cluster 3 or treat this analysis as independent replication.
+
+The key question is whether fewer cells of this lineage reached or survived in the sampled cortex, or whether similar numbers of cells expressed the markers differently. Altered maturation could shift cells below the classification threshold. Sorting, dissociation and capture could also change the recovered fraction. Both our exclusive and overlapping rules rely on the same RNA markers. Comparing lineage counts measured independently of these four genes with marker expression in the same tissue would help distinguish these explanations.
 
 ## Expression within marker groups
 
