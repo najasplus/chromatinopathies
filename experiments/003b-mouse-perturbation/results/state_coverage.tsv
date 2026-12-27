@@ -1,0 +1,14 @@
+resolution	state	W1	W2	H1	H2	coverage
+broad	progenitor	93	232	194	115	relaxed
+broad	excitatory	458	435	476	491	primary
+broad	inhibitory	319	459	295	245	primary
+broad	glial_candidate	4	7	4	1	insufficient
+broad	unknown	123	207	132	145	unassigned
+broad	ambiguous	456	614	609	448	unassigned
+fine	radial	49	155	136	65	relaxed
+fine	intermediate	44	77	58	50	relaxed
+fine	excitatory	458	435	476	491	primary
+fine	inhibitory	319	459	295	245	primary
+fine	glial_candidate	4	7	4	1	insufficient
+fine	unknown	123	207	132	145	unassigned
+fine	ambiguous	456	614	609	448	unassigned
