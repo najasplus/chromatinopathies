@@ -1,0 +1,2 @@
+features	cells	prefixes	missing	minimum	maximum	fractional	min_scale	max_scale	lognormalize_compatible	setd5_present
+16600	6562	4	0	0.0	8.32853100362618	14848520	9999.99999999941	10000.000000000606	True	True
