@@ -63,6 +63,10 @@ IDs 001C, 001D, 001E, 003A/B and 004A are provisional; 002 is already used by th
 
 **Outputs.** Sample/feature audit, composition and within-state tables, descriptive expression–response analysis, candidate cell states and programs. PERT-001/006 can provide context but verify independence and compatibility before validation. Mouse E18.5 is not a direct match to a human PCW.
 
+## 003C — Developmental trajectories
+
+**27 December 2026 · [Exploratory findings](003c-developmental-trajectories/findings.md).** The Mouseome metadata and supplementary analyses ran. Pooled E14.5 Setd5 forebrain nuclei show a greater radial-glia share and a smaller cortical-plate share. Setd5 and WT have no shared E14.5 multiplex. No cortical stage passed the prespecified overlap gate. Reconcile P4 totals and obtain per-sample counts, litter keys and WT batch coverage before revisiting developmental inference. The Sessa S4C audit remains incomplete.
+
 ## 001D — Independent validation of the 001B heart contrast
 
 **Question.** Does higher SETD5 RNA abundance in vascular endothelial versus endocardial cells recur in an independent human fetal heart cohort?

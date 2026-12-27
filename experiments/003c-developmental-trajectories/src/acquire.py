@@ -2,7 +2,7 @@
 import csv, datetime, hashlib, pathlib, resource, sys, time, urllib.request, urllib.error
 
 P = pathlib.Path
-ledger = P('snapshot.tsv')
+ledger = P('reacquisition.tsv')
 cache = P('../cache')
 cap = 150_000_000
 

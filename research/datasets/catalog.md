@@ -26,7 +26,9 @@ Search date: 2026-12-15. Status: candidate inventory, not an acquisition or qual
 | PERT-003 | [GSE222188](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE222188) | Mouse NSCs, high oxygen, 3 samples/genotype; DESeq2 table 2 MB | Related to PERT-001; not independent by default; processed results not raw counts |
 | PERT-004 | [GSE127004](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE127004) | Chromatin-bound RNA time series after DRB release | Related to Sessa study; mechanistic assay |
 | PERT-005 | [GSE278070](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE278070) | Human iPSC-derived astrocyte multiome, SETD5 missense variant | Non-isogenic comparison; variant mechanism uncertain; do not assume haploinsufficiency |
-| PERT-006 | Deliu et al. 2018, [GSE119498](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE119498), DOI 10.1038/s41593-018-0266-2 | 35 samples; differentiation and dosage-associated expression | Audit exact factorial design, biological replicates and stages |
+| PERT-006 | Deliu et al. 2018, [GSE119498](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE119498), DOI 10.1038/s41593-018-0266-2 | 35 samples, E9.5 embryos and home-cage or fear-conditioning conditions (003C metadata audit) | Audit exact factorial design, biological replicates and stages |
+
+**[003C audit](../../experiments/003c-developmental-trajectories/provenance.md), 27 December 2026.** MOUSEOME · Schwarz et al., [GSE328363](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE328363), [Nature 2026](https://doi.org/10.1038/s41586-026-10679-1). Mouse forebrain and cerebellum multiome, 251 retained tissue samples across 45 multiplexes. Metadata and published tables audited. Setd5 and WT share no E14.5 multiplex. P4 cortical total unresolved. RNA matrix layers and reuse terms remain unchecked.
 
 ## Comparative perturbation and regulatory resources
 

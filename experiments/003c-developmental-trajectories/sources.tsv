@@ -30,3 +30,16 @@ awsInfo	https://pmc-oa-opendata.s3.amazonaws.com/PMC13441911.1/41586_2026_10679_
 s4	https://ars.els-cdn.com/content/image/1-s2.0-S0896627319306397-mmc1.pdf	15000000
 context	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3ASETD5%20AND%20%28AUTH%3ANakagawa%20OR%20AUTH%3ADeliu%29&format=json&resultType=core
 archiveMeta	https://api.datacite.org/dois/10.5281/zenodo.17532669
+deliu	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE119498&targ=self&form=text&view=full
+sessaOA	https://api.openalex.org/works/https://doi.org/10.1016/j.neuron.2019.07.013
+sessaPub	https://www.cell.com/neuron/fulltext/S0896-6273(19)30639-7
+sessaPMC	https://www.ebi.ac.uk/europepmc/webservices/rest/MED/31515109/supplementaryFiles	5000000
+sessaData	https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier:10.1016/j.neuron.2019.07.013
+deliuSoft	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE119nnn/GSE119498/soft/GSE119498_family.soft.gz	2000000
+sessaRecord	https://api.datacite.org/dois/10.5281/zenodo.14475272
+sessaRepo	https://arpi.unipi.it/handle/11568/1005272
+sessaRepo2	https://iris.unitn.it/handle/11572/416710
+sessaZen	https://zenodo.org/api/records/14475272
+sessaGEO	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103912&targ=self&form=text&view=full
+sessaFull	https://www.cell.com/article/S0896627319306397/pdf	12000000
+sessaSupp	https://www.cell.com/cms/10.1016/j.neuron.2019.07.013/attachment/1-s2.0-S0896627319306397-mmc1.pdf	12000000

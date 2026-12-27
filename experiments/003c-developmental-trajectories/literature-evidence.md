@@ -1,0 +1,14 @@
+# 003C · Evidence and novelty audit
+
+AI-assisted, pending human review. Access level and limitations apply separately to each claim.
+
+| Evidence | What was verified | What remains unresolved |
+| --- | --- | --- |
+| [Schwarz et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC13441911/), Methods and Fig. 1 | Harmony, Palantir, SimplePPT and scFates ordered E14.5 RG through progenitors and migrating cells toward cortical plate. Authors report greater retention in RG1. | The pooled Table 1 label cannot reproduce the individual pseudotime distributions. WT-only held-out displacement would be a different endpoint. |
+| Same study, DE and abundance methods | Libra pseudobulk, DESeq2 with sex adjustment in cortex, apeglm ranking, GO GSEA, scCODA aggregate and edgeR individual abundance analyses. Author split controls address overlap of top genes. | Our summaries reuse those data. Independent split residual similarity and developmental distortion remain untested. |
+| [Genes2Genes, PMID 39300283](https://pubmed.ncbi.nlm.nih.gov/39300283/), abstract | Gene-level alignment already addresses differences in progression and divergence. | The targeted Europe PMC search was limited. No priority claim for projection, timing or trajectory comparisons. |
+| [Sessa et al., PMID 31515109](https://pubmed.ncbi.nlm.nih.gov/31515109/) and [GSE103912](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103912), abstract and GEO design | The record describes three WT and three heterozygous edited neural stem cell clones. Sessa reports altered transcriptional fidelity. | Publisher, repository and supplemental retrieval attempts did not yield Fig. S4C. Its allele, duration, culture conditions, markers, denominators, independent cultures, estimates, statistics and apoptosis or tracing controls are unverified. The GEO clone counts cannot be assigned to that figure. No digitization. |
+| [Deliu et al., PMID 30455454](https://pubmed.ncbi.nlm.nih.gov/30455454/) and [GSE119498](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE119498), abstract, design and SOFT titles | The series covers E9.5 whole embryos and home-cage or fear-conditioning samples. Six embryo records and 29 behavioral-context records. | The protocol's ESC/EB/NPC description does not match this accession. Do not use it as an in vitro trajectory. |
+| [Nakagawa et al., PMID 32299058](https://pubmed.ncbi.nlm.nih.gov/32299058/), abstract | SETD5 depletion reduced translation and neural cell proliferation in the reported system. | These perturbation and proliferation endpoints cannot settle a difference with the unverified Sessa differentiation assay or establish an in vivo delay. |
+
+The Sessa panel needs the original supplementary PDF and associated methods or source table. No external requests were sent. The incomplete panel limits the evidence audit independently of the Mouseome results.
