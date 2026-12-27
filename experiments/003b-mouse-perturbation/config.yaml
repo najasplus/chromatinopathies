@@ -1,0 +1,25 @@
+{
+  "base": "5da54c13d1cf66f8caed1c21cf49e11ac064d9f8eae6e70e7dc078ba0143440d",
+  "protocol": "9cec7da",
+  "libraries": 4,
+  "per_genotype": 2,
+  "probe_rows": 100,
+  "units": "require explicit export semantics or independently validated common scale",
+  "primary": {"cells": 100, "umi": 50000},
+  "relaxed": {"cells": 30, "umi": 15000},
+  "qc": {"minimal_genes": 200, "source_open_genes": [600,5000], "source_open_umi": [500,15000], "source_mt_lt": 0.06, "mt_sensitivity": [0.05,0.10,0.20], "upper_flag_mad": 5},
+  "markers": {
+    "radial": ["Pax6","Sox2","Hes1"],
+    "intermediate": ["Eomes"],
+    "excitatory": ["Slc17a7","Neurod2","Neurod6","Tbr1","Bcl11b","Satb2"],
+    "inhibitory": ["Dlx1","Dlx2","Gad1","Gad2"],
+    "glial_candidate": ["Pdgfra","Olig1","Olig2","Sox10"]
+  },
+  "assignment": "For zero-preserving units require two distinct positive markers (Eomes alone for intermediate), competing calls ambiguous, none unknown. Identity parents except radial and intermediate to progenitor. Cycling separate, both markers positive.",
+  "modules": {"cycling":["Mki67","Top2a"],"differentiation":["Dcx","Tubb3","Map2"],"stress":["Fos","Jun","Hspa1a"]},
+  "score": "mean log1p per 10000 for counts or mean supplied compatible values",
+  "panel": {"min_cpm":1,"min_samples":2,"min_genes":1000,"exclude":["Setd5","MT","X","Y"],"baseline_bins":5},
+  "pseudocounts": [1,0.5,2],
+  "seeds": [301,302,303,304,305,306,307,308,309,310],
+  "primary_endpoint": "protocol 7.3 direct Q_st, verified counts only"
+}

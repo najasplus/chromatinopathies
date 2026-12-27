@@ -1,0 +1,10 @@
+id	url	max_bytes
+series	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120960&targ=self&view=full&form=text	1000000
+samples	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120960&targ=gsm&view=full&form=text	1000000
+runs	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=SRP164669&result=read_run&fields=run_accession,sample_accession,experiment_accession,sample_title,library_name&format=tsv	1000000
+paper	https://www.nature.com/articles/s41398-018-0344-y	2000000
+pubmed	https://pubmed.ncbi.nlm.nih.gov/30655503/	1000000
+matrix	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE120nnn/GSE120960/suppl/GSE120960_processed_singleCell.csv.gz	150000000
+epmc	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30655503&format=json	1000000
+article	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6336863/fullTextXML	2000000
+supplements	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6336863/supplementaryFiles	40000000
