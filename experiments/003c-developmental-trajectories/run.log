@@ -1,0 +1,30 @@
+2026-12-27T21:58:15.850666+00:00
+extracted 1
+extracted 2
+extracted 3
+extracted 4
+extracted 5
+retained 251 distinct IDs 221
+test_allocation (test_results.Checks.test_allocation) ... ok
+test_budget (test_results.Checks.test_budget) ... ok
+test_denominators (test_results.Checks.test_denominators) ... ok
+test_gene_keys (test_results.Checks.test_gene_keys) ... ok
+test_quarantine (test_results.Checks.test_quarantine) ... ok
+test_paper_controls (test_results.SourceChecks.test_paper_controls) ... ok
+test_selected_row (test_results.SourceChecks.test_selected_row) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.157s
+
+OK
+seconds 65.23 peak_child_KiB 184108
+results/composition.tsv: OK
+results/coverage.tsv: OK
+results/gate_log.tsv: OK
+results/pathways.tsv: OK
+results/reported_de.tsv: OK
+results/rg1.tsv: OK
+results/rg1_panel.tsv: OK
+results/schema.tsv: OK
+results/source_reproduction.tsv: OK
+figures/e14.svg: OK

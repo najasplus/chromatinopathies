@@ -1,0 +1,222 @@
+table	model	stage	sex	label	sign	GO	term	NES	padj
+5	Ash1l	e14	female + male	Ganglionic eminences	negative	GO:0003735	structural constituent of ribosome	-2.593134080422244	2.009254130689716e-07
+5	Ash1l	e14	female + male	Ganglionic eminences	negative	GO:0044391	ribosomal subunit	-2.568188454761418	2.009254130689716e-07
+5	Ash1l	e14	female + male	Ganglionic eminences	negative	GO:0005840	ribosome	-2.496776199329224	7.271690440385713e-07
+5	Ash1l	e14	female + male	Ganglionic eminences	positive	GO:0030424	axon	1.850521053079433	0.02292226005122308
+5	Ash1l	e14	female + male	Ganglionic eminences	positive	GO:0007018	microtubule-based movement	1.906974934001687	0.04023142061931216
+5	Ash1l	p14	female + male	Endothelial cells	negative	GO:0002181	cytoplasmic translation	-2.365772610620542	8.42e-08
+5	Ash1l	p14	female + male	Endothelial cells	negative	GO:0005198	structural molecule activity	-2.029806633838168	8.438337716794738e-07
+5	Ash1l	p14	female + male	Endothelial cells	negative	GO:0005576	extracellular region	-1.745630308068159	3.160967161708195e-06
+5	Ash1l	p14	female + male	Glial cells	negative	GO:0005743	mitochondrial inner membrane	-1.735307885618536	5.93717204524632e-06
+5	Ash1l	p14	female + male	Glial cells	negative	GO:0006119	oxidative phosphorylation	-2.255480921134499	5.93717204524632e-06
+5	Ash1l	p14	female + male	Glial cells	negative	GO:0019866	organelle inner membrane	-1.682869698397947	1.387583965033891e-05
+5	Bckdk	e14	female + male	Excitatory Neurons	negative	GO:0044282	small molecule catabolic process	-3.891651368014016	0.003547967688295614
+5	Bckdk	e14	female + male	Excitatory Neurons	negative	GO:0016054	organic acid catabolic process	-3.784070947876423	0.04912072580989504
+5	Bckdk	e14	female + male	Excitatory Neurons	negative	GO:0046395	carboxylic acid catabolic process	-3.784070947876423	0.04912072580989504
+5	Bckdk	e14	female + male	Ganglionic eminences	negative	GO:0002181	cytoplasmic translation	-2.407532759179499	0.003006299990082251
+5	Bckdk	e14	female + male	Ganglionic eminences	negative	GO:0003735	structural constituent of ribosome	-2.422102217307518	0.003006299990082251
+5	Bckdk	e14	female + male	Ganglionic eminences	negative	GO:0005840	ribosome	-2.324180179546311	0.003006299990082251
+5	Bckdk	e14	female + male	Inhibitory Neurons	negative	GO:0002181	cytoplasmic translation	-2.493108812774577	2.515e-08
+5	Bckdk	e14	female + male	Inhibitory Neurons	negative	GO:0003735	structural constituent of ribosome	-2.457779093890521	2.515e-08
+5	Bckdk	e14	female + male	Inhibitory Neurons	negative	GO:0005840	ribosome	-2.420618779493341	2.515e-08
+5	Bckdk	e14	female + male	migrating Neurons	negative	GO:0005840	ribosome	-1.675630432626811	0.04890982784112099
+5	Bckdk	e14	female + male	migrating Neurons	negative	GO:0022618	ribonucleoprotein complex assembly	-1.747826046381481	0.04890982784112099
+5	Bckdk	e14	female + male	migrating Neurons	negative	GO:0044391	ribosomal subunit	-1.746041898645917	0.04890982784112099
+5	Bckdk	p14	female + male	Endothelial cells	negative	GO:0030334	regulation of cell migration	-1.58431466338398	0.001901848303296031
+5	Bckdk	p14	female + male	Endothelial cells	negative	GO:0040012	regulation of locomotion	-1.591159224200399	0.001901848303296031
+5	Bckdk	p14	female + male	Endothelial cells	negative	GO:2000145	regulation of cell motility	-1.566828994613823	0.003021792511815048
+5	Bckdk	p14	female + male	Excitatory Neurons	negative	GO:0004674	protein serine/threonine kinase activity	-1.859996670613522	3.483804475252849e-05
+5	Bckdk	p14	female + male	Excitatory Neurons	negative	GO:0034329	cell junction assembly	-1.634416628696424	0.003657826240615406
+5	Bckdk	p14	female + male	Excitatory Neurons	negative	GO:0030695	GTPase regulator activity	-1.592899773449805	0.005155366475088661
+5	Bckdk	p14	female + male	Excitatory Neurons	positive	GO:0003735	structural constituent of ribosome	2.184856002436706	3.202183765383251e-06
+5	Bckdk	p14	female + male	Excitatory Neurons	positive	GO:0034976	response to endoplasmic reticulum stress	2.110454763921918	3.202183765383251e-06
+5	Bckdk	p14	female + male	Excitatory Neurons	positive	GO:0044391	ribosomal subunit	2.167983233781556	3.202183765383251e-06
+5	Bckdk	p14	female + male	Glial cells	positive	GO:0003018	vascular process in circulatory system	2.182954896046945	0.01592152420083746
+5	Bckdk	p14	female + male	Hippocampus	negative	GO:0022836	gated channel activity	-2.009320940332174	0.0001571398841797108
+5	Bckdk	p14	female + male	Hippocampus	negative	GO:0022839	monoatomic ion gated channel activity	-2.006191442157375	0.0001571398841797108
+5	Bckdk	p14	female + male	Hippocampus	negative	GO:0032279	asymmetric synapse	-1.727375157837988	0.0001571398841797108
+5	Bckdk	p14	female + male	Hippocampus	positive	GO:0006520	amino acid metabolic process	2.299174396646553	6.341817751364731e-07
+5	Bckdk	p14	female + male	Hippocampus	positive	GO:0006082	organic acid metabolic process	1.888186769838166	0.0001571398841797108
+5	Bckdk	p14	female + male	Hippocampus	positive	GO:0015711	organic anion transport	2.10090944736882	0.0001571398841797108
+5	Bckdk	p14	female + male	Inhibitory Neurons	negative	GO:0031644	regulation of nervous system process	-1.82668598895586	0.01746293006171287
+5	Bckdk	p14	female + male	Inhibitory Neurons	positive	GO:0006520	amino acid metabolic process	2.221798035133598	1.578687001124273e-06
+5	Bckdk	p14	female + male	Inhibitory Neurons	positive	GO:0098657	import into cell	2.150123557603887	0.000168911914321836
+5	Bckdk	p14	female + male	Inhibitory Neurons	positive	GO:0006082	organic acid metabolic process	1.887738018572638	0.0002557248450260455
+5	Cul3	e14	female + male	Excitatory Neurons	negative	GO:0097060	synaptic membrane	-2.041510065991671	7.494117647058823e-09
+5	Cul3	e14	female + male	Excitatory Neurons	negative	GO:0070382	exocytic vesicle	-2.039271099679041	5.263295551571156e-07
+5	Cul3	e14	female + male	Excitatory Neurons	negative	GO:0061564	axon development	-1.8482850263302	5.555879022814239e-07
+5	Cul3	e14	female + male	Excitatory Neurons	positive	GO:0000070	mitotic sister chromatid segregation	2.288607747359701	7.494117647058823e-09
+5	Cul3	e14	female + male	Excitatory Neurons	positive	GO:0000280	nuclear division	2.309805241920317	7.494117647058823e-09
+5	Cul3	e14	female + male	Excitatory Neurons	positive	GO:0000775	chromosome, centromeric region	2.260685034603685	7.494117647058823e-09
+5	Cul3	e14	female + male	Ganglionic eminences	negative	GO:0003735	structural constituent of ribosome	-2.151989008379166	0.007950704376408959
+5	Cul3	e14	female + male	Ganglionic eminences	negative	GO:0005576	extracellular region	-1.788531858871681	0.01174079933074485
+5	Cul3	e14	female + male	Ganglionic eminences	negative	GO:0005615	extracellular space	-1.898549367153523	0.01174079933074485
+5	Cul3	e14	female + male	migrating Neurons	negative	GO:0005516	calmodulin binding	-2.484851011507441	0.04662874059649458
+5	Cul3	p14	female + male	Glial cells	negative	GO:0005743	mitochondrial inner membrane	-1.785097641913824	0.001840863228209955
+5	Cul3	p14	female + male	Glial cells	negative	GO:0019866	organelle inner membrane	-1.779201265027701	0.001840863228209955
+5	Cul3	p14	female + male	Glial cells	positive	GO:0004672	protein kinase activity	1.766701340889163	0.04327686276812362
+5	Cul3	p14	female + male	Glial cells	positive	GO:0016773	phosphotransferase activity, alcohol group as acceptor	1.710363402073071	0.04504631997951411
+5	Cul3	p14	female + male	Inhibitory Neurons	negative	GO:0005743	mitochondrial inner membrane	-2.094000079818279	5.54e-08
+5	Cul3	p14	female + male	Inhibitory Neurons	negative	GO:0019866	organelle inner membrane	-2.024532560499454	5.54e-08
+5	Cul3	p14	female + male	Inhibitory Neurons	negative	GO:0045333	cellular respiration	-2.27654472298132	4.718725612296679e-05
+5	Cul3	p14	female + male	Inhibitory Neurons	positive	GO:0040017	positive regulation of locomotion	1.862057413373516	0.005721474310480655
+5	Cul3	p14	female + male	Inhibitory Neurons	positive	GO:2000147	positive regulation of cell motility	1.86931508311566	0.005721474310480655
+5	Cul3	p14	female + male	Inhibitory Neurons	positive	GO:0030335	positive regulation of cell migration	1.883784871935004	0.008819456929306023
+5	Hnrnpu	e14	female + male	Excitatory Neurons	negative	GO:0005216	monoatomic ion channel activity	-2.253061484965433	1.612658227848101e-09
+5	Hnrnpu	e14	female + male	Excitatory Neurons	negative	GO:0005261	monoatomic cation channel activity	-2.19492795400402	1.612658227848101e-09
+5	Hnrnpu	e14	female + male	Excitatory Neurons	negative	GO:0015267	channel activity	-2.172853228402181	1.612658227848101e-09
+5	Hnrnpu	e14	female + male	Excitatory Neurons	positive	GO:0000070	mitotic sister chromatid segregation	2.711863138085815	1.612658227848101e-09
+5	Hnrnpu	e14	female + male	Excitatory Neurons	positive	GO:0000075	cell cycle checkpoint signaling	2.471704648135492	1.612658227848101e-09
+5	Hnrnpu	e14	female + male	Excitatory Neurons	positive	GO:0000228	nuclear chromosome	2.414090834596673	1.612658227848101e-09
+5	Hnrnpu	e14	female + male	migrating Neurons	negative	GO:0007268	chemical synaptic transmission	-1.983654783744393	4.230769230769231e-09
+5	Hnrnpu	e14	female + male	migrating Neurons	negative	GO:0098916	anterograde trans-synaptic signaling	-1.983654783744393	4.230769230769231e-09
+5	Hnrnpu	e14	female + male	migrating Neurons	negative	GO:0099537	trans-synaptic signaling	-1.970157469896781	4.230769230769231e-09
+5	Hnrnpu	e14	female + male	migrating Neurons	positive	GO:0000070	mitotic sister chromatid segregation	2.41908577373682	4.230769230769231e-09
+5	Hnrnpu	e14	female + male	migrating Neurons	positive	GO:0000228	nuclear chromosome	2.32210825789448	4.230769230769231e-09
+5	Hnrnpu	e14	female + male	migrating Neurons	positive	GO:0000280	nuclear division	2.29904216612134	4.230769230769231e-09
+5	Hnrnpu	p14	female + male	Excitatory Neurons	negative	GO:0022839	monoatomic ion gated channel activity	-1.884058031244554	3.031986306015007e-05
+5	Hnrnpu	p14	female + male	Excitatory Neurons	negative	GO:0042734	presynaptic membrane	-1.827734603261965	0.0001370792663135958
+5	Hnrnpu	p14	female + male	Excitatory Neurons	negative	GO:0030695	GTPase regulator activity	-1.665681772468608	0.0001881445004889606
+5	Hnrnpu	p14	female + male	Excitatory Neurons	positive	GO:0003735	structural constituent of ribosome	2.596835084914902	1.844285714285714e-08
+5	Hnrnpu	p14	female + male	Excitatory Neurons	positive	GO:0005743	mitochondrial inner membrane	2.051126281397326	1.844285714285714e-08
+5	Hnrnpu	p14	female + male	Excitatory Neurons	positive	GO:0005840	ribosome	2.424824152649769	1.844285714285714e-08
+5	Hnrnpu	p14	female + male	Hippocampus	negative	GO:0099177	regulation of trans-synaptic signaling	-1.667453965855905	0.006744119534584066
+5	Hnrnpu	p14	female + male	Hippocampus	negative	GO:0050804	modulation of chemical synaptic transmission	-1.672540909435896	0.007623430094092342
+5	Hnrnpu	p14	female + male	Hippocampus	negative	GO:0098984	neuron to neuron synapse	-1.6417452223862	0.009678170645583193
+5	Hnrnpu	p14	female + male	Hippocampus	positive	GO:0002181	cytoplasmic translation	2.13377007526644	0.0001144317873358138
+5	Hnrnpu	p14	female + male	Hippocampus	positive	GO:0044391	ribosomal subunit	2.144533345012795	0.0001144317873358138
+5	Hnrnpu	p14	female + male	Hippocampus	positive	GO:0003735	structural constituent of ribosome	2.160708877699483	0.0001659920309843258
+5	Hnrnpu	p14	female + male	Inhibitory Neurons	negative	GO:0048786	presynaptic active zone	-1.967949008892983	0.003310414305919001
+5	Hnrnpu	p14	female + male	Inhibitory Neurons	negative	GO:1901702	salt transmembrane transporter activity	-1.717971479744471	0.003396759009643508
+5	Hnrnpu	p14	female + male	Inhibitory Neurons	negative	GO:0060078	regulation of postsynaptic membrane potential	-1.894432387528572	0.005229523422083821
+5	Hnrnpu	p14	female + male	Inhibitory Neurons	positive	GO:0003735	structural constituent of ribosome	2.326367255629789	3.693333333333333e-08
+5	Hnrnpu	p14	female + male	Inhibitory Neurons	positive	GO:0005840	ribosome	2.290399716062895	3.693333333333333e-08
+5	Hnrnpu	p14	female + male	Inhibitory Neurons	positive	GO:0044391	ribosomal subunit	2.361258086903317	3.693333333333333e-08
+5	Kdm6b	e14	female + male	Excitatory Neurons	negative	GO:0005216	monoatomic ion channel activity	-2.355557302546731	9.725190839694657e-10
+5	Kdm6b	e14	female + male	Excitatory Neurons	negative	GO:0005244	voltage-gated monoatomic ion channel activity	-2.30839887075174	9.725190839694657e-10
+5	Kdm6b	e14	female + male	Excitatory Neurons	negative	GO:0005261	monoatomic cation channel activity	-2.410880687302187	9.725190839694657e-10
+5	Kdm6b	e14	female + male	Excitatory Neurons	positive	GO:0000070	mitotic sister chromatid segregation	2.858649047253315	9.725190839694657e-10
+5	Kdm6b	e14	female + male	Excitatory Neurons	positive	GO:0000075	cell cycle checkpoint signaling	2.72322396896361	9.725190839694657e-10
+5	Kdm6b	e14	female + male	Excitatory Neurons	positive	GO:0000086	G2/M transition of mitotic cell cycle	2.359136170911148	9.725190839694657e-10
+5	Kdm6b	e14	female + male	Ganglionic eminences	negative	GO:0003013	circulatory system process	-1.988497562664179	0.000964178067809688
+5	Kdm6b	e14	female + male	Ganglionic eminences	negative	GO:0050839	cell adhesion molecule binding	-1.967430176971497	0.002602031051838862
+5	Kdm6b	e14	female + male	Ganglionic eminences	negative	GO:0140677	molecular function activator activity	-1.739312485991852	0.002602031051838862
+5	Kdm6b	e14	female + male	Ganglionic eminences	positive	GO:0005819	spindle	2.021388694071281	0.0008619988245833741
+5	Kdm6b	e14	female + male	Ganglionic eminences	positive	GO:0007059	chromosome segregation	1.972198508651074	0.0008619988245833741
+5	Kdm6b	e14	female + male	Ganglionic eminences	positive	GO:0098813	nuclear chromosome segregation	1.973916244158483	0.000964178067809688
+5	Kdm6b	e14	female + male	migrating Neurons	negative	GO:0007268	chemical synaptic transmission	-1.961341615989617	1.833333333333334e-08
+5	Kdm6b	e14	female + male	migrating Neurons	negative	GO:0050808	synapse organization	-2.034684273695025	1.833333333333334e-08
+5	Kdm6b	e14	female + male	migrating Neurons	negative	GO:0098916	anterograde trans-synaptic signaling	-1.961341615989617	1.833333333333334e-08
+5	Kdm6b	e14	female + male	migrating Neurons	positive	GO:0007059	chromosome segregation	2.095833380314724	1.833333333333334e-08
+5	Kdm6b	e14	female + male	migrating Neurons	positive	GO:0002181	cytoplasmic translation	2.320114120124354	2.06556969632646e-08
+5	Kdm6b	e14	female + male	migrating Neurons	positive	GO:0051276	chromosome organization	1.96200678186386	3.651370756431486e-08
+5	Kdm6b	p14	female + male	Endothelial cells	negative	GO:0005576	extracellular region	-1.73813578003744	5.132455127075653e-05
+5	Kdm6b	p14	female + male	Endothelial cells	negative	GO:0009986	cell surface	-1.81137846104019	0.0002260957147805301
+5	Kdm6b	p14	female + male	Endothelial cells	negative	GO:0045785	positive regulation of cell adhesion	-1.891909522932328	0.0002260957147805301
+5	Kdm6b	p14	female + male	Endothelial cells	positive	GO:0016772	transferase activity, transferring phosphorus-containing groups	1.50435513973823	0.007501460342007236
+5	Kdm6b	p14	female + male	Endothelial cells	positive	GO:0004674	protein serine/threonine kinase activity	1.677396265167449	0.009702191475618432
+5	Kdm6b	p14	female + male	Endothelial cells	positive	GO:0004672	protein kinase activity	1.553746123557332	0.02175270778352238
+5	Kdm6b	p14	female + male	Excitatory Neurons	negative	GO:0043209	myelin sheath	-1.63917359649666	0.01971813283603611
+5	Kdm6b	p14	female + male	Excitatory Neurons	negative	GO:0005741	mitochondrial outer membrane	-1.587608259409859	0.0446232570836129
+5	Kdm6b	p14	female + male	Excitatory Neurons	positive	GO:0014069	postsynaptic density	1.663095814781177	0.001326204988985955
+5	Kdm6b	p14	female + male	Excitatory Neurons	positive	GO:0032279	asymmetric synapse	1.657948423992347	0.001326204988985955
+5	Kdm6b	p14	female + male	Excitatory Neurons	positive	GO:0050808	synapse organization	1.694968400073482	0.001326204988985955
+5	Kdm6b	p14	female + male	Glial cells	negative	GO:0043209	myelin sheath	-1.926809648145728	0.008289342328354784
+5	Kdm6b	p14	female + male	Glial cells	negative	GO:0061448	connective tissue development	-1.952302758520992	0.008660158662511215
+5	Kdm6b	p14	female + male	Glial cells	negative	GO:0048736	appendage development	-1.942117047452468	0.009621180727673474
+5	Kdm6b	p14	female + male	Glial cells	positive	GO:0140640	catalytic activity, acting on a nucleic acid	1.742828239480263	0.002140898843988426
+5	Kdm6b	p14	female + male	Glial cells	positive	GO:0016358	dendrite development	1.812630512145228	0.005246383819604191
+5	Kdm6b	p14	female + male	Glial cells	positive	GO:0018209	peptidyl-serine modification	1.790567731735799	0.008289342328354784
+5	Kdm6b	p14	female + male	Inhibitory Neurons	negative	GO:0044282	small molecule catabolic process	-2.00811948302256	0.0006989424702780245
+5	Kdm6b	p14	female + male	Inhibitory Neurons	negative	GO:0016051	carbohydrate biosynthetic process	-1.927834760586041	0.007757627568584982
+5	Kdm6b	p14	female + male	Inhibitory Neurons	negative	GO:0019752	carboxylic acid metabolic process	-1.565690171347528	0.008916117320007834
+5	Kdm6b	p14	female + male	Inhibitory Neurons	positive	GO:0050803	regulation of synapse structure or activity	2.012313735232779	2.852430285254918e-05
+5	Kdm6b	p14	female + male	Inhibitory Neurons	positive	GO:0050807	regulation of synapse organization	2.015936466941914	2.852430285254918e-05
+5	Kdm6b	p14	female + male	Inhibitory Neurons	positive	GO:0050808	synapse organization	1.843391742412209	3.667409553638755e-05
+5	Kmt5b	e14	female + male	Excitatory Neurons	negative	GO:0006897	endocytosis	-1.841413142987861	0.01992978963879899
+5	Kmt5b	e14	female + male	Excitatory Neurons	negative	GO:0007409	axonogenesis	-1.736211962029459	0.01992978963879899
+5	Kmt5b	e14	female + male	Excitatory Neurons	negative	GO:0010975	regulation of neuron projection development	-1.794585337944678	0.01992978963879899
+5	Kmt5b	e14	female + male	Ganglionic eminences	negative	GO:0003735	structural constituent of ribosome	-2.197178407736059	0.004665529890111409
+5	Kmt5b	e14	female + male	Ganglionic eminences	negative	GO:0005789	endoplasmic reticulum membrane	-1.951650943035459	0.004665529890111409
+5	Kmt5b	e14	female + male	Ganglionic eminences	negative	GO:0044391	ribosomal subunit	-2.159005019980909	0.004665529890111409
+5	Kmt5b	e14	female + male	Ganglionic eminences	positive	GO:0007059	chromosome segregation	1.755258127267912	0.04145240623688536
+5	Kmt5b	e14	female + male	Inhibitory Neurons	negative	GO:0043021	ribonucleoprotein complex binding	-2.295929335080014	0.01880086708800958
+5	Kmt5b	e14	female + male	Inhibitory Neurons	negative	GO:0000375	RNA splicing, via transesterification reactions	-2.073390720238589	0.03263991115393691
+5	Kmt5b	e14	female + male	Inhibitory Neurons	negative	GO:0000377	RNA splicing, via transesterification reactions with bulged adenosine as nucleophile	-2.073390720238589	0.03263991115393691
+5	Kmt5b	p14	female + male	Endothelial cells	negative	GO:0002181	cytoplasmic translation	-2.056083472708593	0.0001221201652256872
+5	Kmt5b	p14	female + male	Endothelial cells	negative	GO:0005198	structural molecule activity	-1.86872200681365	0.0001221201652256872
+5	Kmt5b	p14	female + male	Endothelial cells	negative	GO:0005840	ribosome	-2.063111330700456	0.0001221201652256872
+5	Ptchd1	e14	female + male	Inhibitory Neurons	negative	GO:1903311	regulation of mRNA metabolic process	-1.838886103282537	0.01214033137356502
+5	Ptchd1	e14	female + male	Inhibitory Neurons	negative	GO:0002181	cytoplasmic translation	-1.870007947387241	0.03311928298429716
+5	Ptchd1	e14	female + male	Inhibitory Neurons	negative	GO:0006397	mRNA processing	-1.601171568413652	0.03311928298429716
+5	Ptchd1	p14	female + male	Endothelial cells	negative	GO:0030312	external encapsulating structure	-1.947395723904793	0.0001785430397658692
+5	Ptchd1	p14	female + male	Endothelial cells	negative	GO:0031012	extracellular matrix	-1.947395723904793	0.0001785430397658692
+5	Ptchd1	p14	female + male	Endothelial cells	negative	GO:0005576	extracellular region	-1.56695686415588	0.003285590481639176
+5	Ptchd1	p14	female + male	Endothelial cells	positive	GO:0005198	structural molecule activity	2.542139443445613	0.02355166952161333
+5	Ptchd1	p14	female + male	Endothelial cells	positive	GO:0043209	myelin sheath	2.953641830878133	0.03898750096336547
+5	Ptchd1	p14	female + male	Glial cells	negative	GO:0043209	myelin sheath	-2.015388720738692	0.0001070830743503614
+5	Ptchd1	p14	female + male	Glial cells	negative	GO:0099504	synaptic vesicle cycle	-1.759996259850388	0.016162546447076
+5	Ptchd1	p14	female + male	Glial cells	negative	GO:0032279	asymmetric synapse	-1.488728616105356	0.02411141163048024
+5	Ptchd1	p14	female + male	Glial cells	positive	GO:0004930	G protein-coupled receptor activity	2.403621890891119	0.02411141163048024
+5	Setd5	e14	female + male	Excitatory Neurons	negative	GO:0045211	postsynaptic membrane	-2.378525358327564	2.123333333333333e-08
+5	Setd5	e14	female + male	Excitatory Neurons	negative	GO:0050804	modulation of chemical synaptic transmission	-2.107694918423902	2.123333333333333e-08
+5	Setd5	e14	female + male	Excitatory Neurons	negative	GO:0050808	synapse organization	-2.120506418586197	2.123333333333333e-08
+5	Setd5	e14	female + male	Excitatory Neurons	positive	GO:0051276	chromosome organization	2.021488895594664	3.957666928794254e-07
+5	Setd5	e14	female + male	Excitatory Neurons	positive	GO:0007059	chromosome segregation	1.977760614600646	1.251963908459708e-05
+5	Setd5	e14	female + male	Excitatory Neurons	positive	GO:0098687	chromosomal region	2.069179410935823	1.955645299549797e-05
+5	Setd5	e14	female + male	Inhibitory Neurons	negative	GO:0005215	transporter activity	-1.565622809924599	0.002727588327107669
+5	Setd5	e14	female + male	Inhibitory Neurons	negative	GO:0022836	gated channel activity	-1.898970414932608	0.002727588327107669
+5	Setd5	e14	female + male	Inhibitory Neurons	negative	GO:0022839	monoatomic ion gated channel activity	-1.90073523218322	0.002727588327107669
+5	Setd5	e14	female + male	migrating Neurons	negative	GO:0034329	cell junction assembly	-2.490257145897259	0.03406770903878677
+5	Setd5	e14	female + male	migrating Neurons	negative	GO:0097060	synaptic membrane	-2.400241887451382	0.03406770903878677
+5	Setd5	p14	female + male	Excitatory Neurons	negative	GO:0016054	organic acid catabolic process	-1.831310655673561	0.02510500002421267
+5	Setd5	p14	female + male	Excitatory Neurons	negative	GO:0044282	small molecule catabolic process	-1.696291270446775	0.02510500002421267
+5	Setd5	p14	female + male	Excitatory Neurons	negative	GO:0046395	carboxylic acid catabolic process	-1.831310655673561	0.02510500002421267
+5	Setd5	p14	female + male	Excitatory Neurons	positive	GO:0014069	postsynaptic density	1.902783778079818	1.946469678511219e-05
+5	Setd5	p14	female + male	Excitatory Neurons	positive	GO:0050808	synapse organization	1.880283927545355	1.946469678511219e-05
+5	Setd5	p14	female + male	Excitatory Neurons	positive	GO:0061564	axon development	1.874993832079852	1.946469678511219e-05
+5	Setd5	p14	female + male	Glial cells	positive	GO:0062023	collagen-containing extracellular matrix	2.087927037302397	0.01230424840932128
+5	Setd5	p14	female + male	Glial cells	positive	GO:0009986	cell surface	1.836661596892883	0.01925607590518861
+5	Setd5	p14	female + male	Glial cells	positive	GO:0030312	external encapsulating structure	1.994419851210552	0.01925607590518861
+5	Setd5	p14	female + male	Inhibitory Neurons	negative	GO:0005743	mitochondrial inner membrane	-1.780401285233674	0.002648349834803858
+5	Setd5	p14	female + male	Inhibitory Neurons	negative	GO:0019866	organelle inner membrane	-1.742942299389053	0.004372079958225257
+5	Setd5	p14	female + male	Inhibitory Neurons	negative	GO:1901137	carbohydrate derivative biosynthetic process	-1.632678244123298	0.0096060607463781
+5	Setd5	p14	female + male	Inhibitory Neurons	positive	GO:0050808	synapse organization	1.945297709237227	0.0003039169725968747
+5	Setd5	p14	female + male	Inhibitory Neurons	positive	GO:0097060	synaptic membrane	2.000111481279613	0.0003039169725968747
+5	Setd5	p14	female + male	Inhibitory Neurons	positive	GO:0098984	neuron to neuron synapse	1.943734043186626	0.0004515506244267931
+5	Trip12	p14	female + male	Endothelial cells	negative	GO:0005840	ribosome	-2.23801630579184	0.0005224387222857251
+5	Trip12	p14	female + male	Endothelial cells	negative	GO:0002181	cytoplasmic translation	-2.065926529554926	0.01018164435917786
+5	Trip12	p14	female + male	Endothelial cells	negative	GO:0005198	structural molecule activity	-1.865929955419797	0.01018164435917786
+5	Trip12	p14	female + male	Excitatory Neurons	negative	GO:0004672	protein kinase activity	-1.847461172026565	2.151666666666667e-08
+5	Trip12	p14	female + male	Excitatory Neurons	negative	GO:0004674	protein serine/threonine kinase activity	-1.963840841659716	2.151666666666667e-08
+5	Trip12	p14	female + male	Excitatory Neurons	negative	GO:0030695	GTPase regulator activity	-1.941188763725411	2.151666666666667e-08
+5	Trip12	p14	female + male	Excitatory Neurons	positive	GO:0006457	protein folding	2.201282059162273	2.151666666666667e-08
+5	Trip12	p14	female + male	Excitatory Neurons	positive	GO:0044391	ribosomal subunit	2.189252179536937	2.151666666666667e-08
+5	Trip12	p14	female + male	Excitatory Neurons	positive	GO:0003735	structural constituent of ribosome	2.131375910624334	2.369715545353e-08
+5	Trip12	p14	female + male	Hippocampus	negative	GO:0016301	kinase activity	-1.659175883303958	0.002223664241190824
+5	Trip12	p14	female + male	Hippocampus	negative	GO:0016773	phosphotransferase activity, alcohol group as acceptor	-1.680316278238508	0.002223664241190824
+5	Trip12	p14	female + male	Hippocampus	negative	GO:0004672	protein kinase activity	-1.683276947626694	0.003311069189393104
+5	Trip12	p14	female + male	Hippocampus	positive	GO:0043209	myelin sheath	2.162470063497472	2.607512253975632e-06
+5	Trip12	p14	female + male	Hippocampus	positive	GO:0003735	structural constituent of ribosome	1.994807340591509	0.001540423672784019
+5	Trip12	p14	female + male	Hippocampus	positive	GO:0044391	ribosomal subunit	1.95220813088869	0.001540423672784019
+5	Trip12	p14	female + male	Inhibitory Neurons	negative	GO:0022839	monoatomic ion gated channel activity	-1.977282980423736	0.000328976731286875
+5	Trip12	p14	female + male	Inhibitory Neurons	negative	GO:0046873	metal ion transmembrane transporter activity	-1.931032856275542	0.000381473547429705
+5	Trip12	p14	female + male	Inhibitory Neurons	negative	GO:0022836	gated channel activity	-1.977588292022455	0.0004903498540329771
+5	Trip12	p14	female + male	Inhibitory Neurons	positive	GO:0005840	ribosome	2.225637046109612	5.54e-08
+5	Trip12	p14	female + male	Inhibitory Neurons	positive	GO:0044391	ribosomal subunit	2.270437086968408	5.54e-08
+5	Trip12	p14	female + male	Inhibitory Neurons	positive	GO:0003735	structural constituent of ribosome	2.212636522088243	1.222132917947568e-07
+5	Usp7	p14	female + male	Endothelial cells	negative	GO:0033218	amide binding	-1.874835394805925	0.01207761520263817
+5	Usp7	p14	female + male	Endothelial cells	negative	GO:0005740	mitochondrial envelope	-1.631808999524779	0.02133945034985324
+5	Usp7	p14	female + male	Endothelial cells	negative	GO:0005743	mitochondrial inner membrane	-1.694718642594086	0.03422604930139621
+5	Usp7	p14	female + male	Excitatory Neurons	positive	GO:0003735	structural constituent of ribosome	1.975087507397354	0.004518823817221783
+5	Usp7	p14	female + male	Excitatory Neurons	positive	GO:0044391	ribosomal subunit	1.893842768159053	0.004518823817221783
+5	Usp7	p14	female + male	Excitatory Neurons	positive	GO:0005840	ribosome	1.743382790550287	0.03696724825429205
+5	Wac	e14	female + male	Inhibitory Neurons	negative	GO:0006325	chromatin organization	-1.675764291573173	0.001295234145168337
+5	Wac	e14	female + male	Inhibitory Neurons	negative	GO:0042393	histone binding	-1.850996048169441	0.004132433480939755
+5	Wac	e14	female + male	Inhibitory Neurons	negative	GO:0005667	transcription regulator complex	-1.664252140428179	0.004947532887427897
+5	Wac	p14	female + male	Endothelial cells	negative	GO:0005576	extracellular region	-1.758227327756496	0.007312042321920938
+5	Wac	p14	female + male	Endothelial cells	negative	GO:0001944	vasculature development	-1.70214366944841	0.01250387764553014
+5	Wac	p14	female + male	Endothelial cells	negative	GO:0005615	extracellular space	-1.778136220558673	0.01250387764553014
+5	Wac	p14	female + male	Glial cells	negative	GO:0005743	mitochondrial inner membrane	-1.54707022767323	0.004781564343397385
+5	Wac	p14	female + male	Glial cells	negative	GO:0032787	monocarboxylic acid metabolic process	-1.610705059777589	0.004781564343397385
+5	Wac	p14	female + male	Glial cells	negative	GO:0019866	organelle inner membrane	-1.51824894627697	0.006826855956322399
