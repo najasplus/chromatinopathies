@@ -8,3 +8,17 @@ matrix	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE120nnn/GSE120960/suppl/GSE1209
 epmc	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30655503&format=json	1000000
 article	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6336863/fullTextXML	2000000
 supplements	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6336863/supplementaryFiles	40000000
+pmc	https://pmc-oa-opendata.s3.amazonaws.com/PMC6336863.1/PMC6336863.1.xml	2000000
+pmc_html	https://pmc.ncbi.nlm.nih.gov/articles/PMC6336863/	2000000
+files	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=SRP164669&result=read_run&fields=experiment_accession,submitted_ftp,run_alias,experiment_alias,sample_alias&format=tsv	1000000
+methods	https://pmc-oa-opendata.s3.amazonaws.com/PMC6336863.1/41398_2018_344_MOESM1_ESM.pdf	15000000
+sheet2	https://pmc-oa-opendata.s3.amazonaws.com/PMC6336863.1/41398_2018_344_MOESM2_ESM.xlsx	12000000
+sheet3	https://pmc-oa-opendata.s3.amazonaws.com/PMC6336863.1/41398_2018_344_MOESM3_ESM.xlsx	12000000
+sheet4	https://pmc-oa-opendata.s3.amazonaws.com/PMC6336863.1/41398_2018_344_MOESM4_ESM.xlsx	12000000
+sra	https://trace.ncbi.nlm.nih.gov/Traces/sra-db-be/runinfo?acc=SRP164669	1000000
+xmlruns	https://www.ebi.ac.uk/ena/browser/api/xml/SRP164669?includeLinks=true	2000000
+xmlsra	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=sra&term=SRP164669&retmode=json	1000000
+srx5	https://www.ncbi.nlm.nih.gov/sra/SRX4815305	1000000
+srx6	https://www.ncbi.nlm.nih.gov/sra/SRX4815306	1000000
+srx7	https://www.ncbi.nlm.nih.gov/sra/SRX4815307	1000000
+srx8	https://www.ncbi.nlm.nih.gov/sra/SRX4815308	1000000

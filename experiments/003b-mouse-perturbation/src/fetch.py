@@ -1,11 +1,11 @@
 """Bounded acquisition and hash-checked replay. Run from the experiment directory."""
+import argparse
 import csv
 import hashlib
 from pathlib import Path
 import resource
 import signal
 import subprocess
-import sys
 import time
 
 CACHE = Path("data")
@@ -27,12 +27,16 @@ def acquire(names, online):
     start = time.monotonic()
     with open("sources.tsv") as f:
         sources = {r["id"]: r for r in csv.DictReader(f, delimiter="\t")}
+    with open("snapshot.tsv") as f:
+        pinned = {r["id"]: r["sha256"] for r in csv.DictReader(f, delimiter="\t")}
     for name in names:
         url = sources[name]["url"]
         cap = int(sources[name]["max_bytes"])
         path = CACHE / name
         if path.exists():
-            if not any(r[1] == name and r[3] == url and r[4:] == [digest(path)] for r in records):
+            actual = digest(path)
+            if actual != pinned.get(name, actual) or not any(
+                    r[1] == name and r[3] == url and r[4:] == [actual] for r in records):
                 raise ValueError(f"Unverified cache for {name}")
             print(name, "verified", path.stat().st_size)
             continue
@@ -55,12 +59,19 @@ def acquire(names, online):
         sha = digest(tmp) if not proc.returncode else "failed"
         with LOG.open("a") as log:
             print(stamp, name, 0, url, sha, sep="\t", file=log)
-        if not proc.returncode:
-            tmp.replace(path)
+        if proc.returncode or not proc.stdout.startswith("200 "):
+            raise RuntimeError(f"{name} download failed: {proc.stdout}")
+        if sha != pinned.get(name, sha):
+            raise ValueError(f"{name} changed upstream. Review {tmp} before updating snapshot.")
+        tmp.replace(path)
         print(stamp, name, proc.stdout, sha, flush=True)
     print("reserved", reserved, "peak KiB (parent, child)",
           *(resource.getrusage(k).ru_maxrss for k in (0, -1)))
 
 
 if __name__ == "__main__":
-    acquire(sys.argv[2:], sys.argv[1] == "--fetch")
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--fetch", action="store_true")
+    parser.add_argument("names", nargs="+")
+    args = parser.parse_args()
+    acquire(args.names, args.fetch)
