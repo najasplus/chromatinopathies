@@ -67,9 +67,11 @@ def header_counts(header, expected):
     return counts
 
 
-def scan(rows, probe, expected):
+def scan(rows, probe, expected, capture=None):
     header = next(rows)
     counts = header_counts(header, expected)
+    if capture:
+        capture(header)
     sums = [0.] * (len(header) - 1)
     genes = set()
     lo, hi = math.inf, -math.inf
@@ -79,6 +81,8 @@ def scan(rows, probe, expected):
         if len(row) != len(header) or not row[0] or row[0] in genes:
             raise ValueError("Invalid width, duplicate or missing gene")
         genes.add(row[0])
+        if capture:
+            capture(row)
         for i, value in enumerate(map(float, row[1:])):
             if not math.isfinite(value):
                 raise ValueError("Nonfinite value")
@@ -121,14 +125,14 @@ def design_summary(counts, records):
                 documented_animal_links=len(linked), decision=decision)
 
 
-def main():
+def main(capture=None):
     config = json.loads(Path("config.yaml").read_text())
     acquire("series samples runs files sra pmc methods sheet2 sheet3 sheet4 matrix".split(), False)
     records = libraries()
     if Counter(r["genotype"] for r in records) != dict.fromkeys(["WT", "Het"], config["per_genotype"]):
         raise ValueError("Unexpected design")
     with gzip.open(CACHE / "matrix", "rt", newline="") as f:
-        counts, stats = scan(csv.reader(f, strict=True), config["probe_rows"], config["libraries"])
+        counts, stats = scan(csv.reader(f, strict=True), config["probe_rows"], config["libraries"], capture)
     summary = design_summary(counts, records)
     for record in records:
         record["candidate_prefixes"] = ",".join(sorted(
@@ -139,6 +143,7 @@ def main():
     table(RESULTS / "matrix_audit.tsv", [stats])
     table(RESULTS / "sample_audit.tsv", [summary])
     print(stats, summary, "peak KiB", resource.getrusage(0).ru_maxrss)
+    return stats, summary
 
 
 if __name__ == "__main__":
