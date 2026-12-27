@@ -22,7 +22,7 @@ Search date: 2026-12-15. Status: candidate inventory, not an acquisition or qual
 | ID | Resource | Use | Main limitation |
 |---|---|---|---|
 | PERT-001 | [GSE103912](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103912) | Mouse neural progenitors, 3 WT and 3 heterozygous clones | Clone independence and count availability |
-| PERT-002 | [GSE120960](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120960) | E18.5 mouse neuronal scRNA-seq, 2 samples/genotype, processed CSV 121.9 MB | [003B audit](../../experiments/003b-mouse-perturbation/findings.md) found LogNormalize-compatible values. Prefix mapping and pooling unresolved |
+| PERT-002 | [GSE120960](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120960) | E18.5 mouse neuronal scRNA-seq, 2 samples/genotype, processed CSV 121.9 MB | [003B](../../experiments/003b-mouse-perturbation/findings.md) analyzed LogNormalize-compatible values assuming one fetus per prefix. Pooling and exact mapping unresolved |
 | PERT-003 | [GSE222188](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE222188) | Mouse NSCs, high oxygen, 3 samples/genotype; DESeq2 table 2 MB | Related to PERT-001; not independent by default; processed results not raw counts |
 | PERT-004 | [GSE127004](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE127004) | Chromatin-bound RNA time series after DRB release | Related to Sessa study; mechanistic assay |
 | PERT-005 | [GSE278070](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE278070) | Human iPSC-derived astrocyte multiome, SETD5 missense variant | Non-isogenic comparison; variant mechanism uncertain; do not assume haploinsufficiency |
