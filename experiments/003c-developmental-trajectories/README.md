@@ -2,6 +2,8 @@
 
 [Findings](findings.md) · [Protocol](protocol.md) · [Source audit](provenance.md) · [Literature](literature-evidence.md) · [Results](results/) · [Run log](run.log)
 
+[Sample-level follow-up](followup/README.md) · E14.5 sensitivity to sample weighting and batch, plus P4 count reconciliation.
+
 Stage A and the descriptive Mouseome component of Stage B ran on 27 December 2026. Sessa S4C was inaccessible. Cortical P4 failed total reconciliation. The shared-multiplex rule blocked C–F. No animal-level genotype inference was attempted.
 
 ## Reproduce the numerical results

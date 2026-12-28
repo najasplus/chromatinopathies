@@ -1,0 +1,7 @@
+stage	model	samples	estimable	batches	batch_deletions_lost	other_models	model_deletions_lost
+E14	direct	12	False	6	6	0	0
+E14	all	72	True	13	0	10	0
+P4	direct	12	True	5	1	0	0
+P4	all	69	True	12	0	10	0
+P14	direct	13	True	7	0	0	0
+P14	all	74	True	14	0	10	0

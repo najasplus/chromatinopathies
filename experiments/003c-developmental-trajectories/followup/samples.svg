@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="570" viewBox="0 0 920 570">
+<rect width="100%" height="100%" fill="#fafbfc"/>
+<g font-family="Arial, sans-serif" fill="#16293b">
+<text x="30" y="40" text-anchor="start" font-size="26" font-weight="700">E14.5 forebrain · share of recovered nuclei</text>
+<text x="30" y="70" text-anchor="start" font-size="15" font-weight="400">Each dot represents one sample. Vertical bars mark group means. Each panel has its own percentage scale.</text>
+<text x="30" y="114" text-anchor="start" font-size="18" font-weight="700">Radial glia</text>
+<path d="M112 133v107" stroke="#d3dde6"/>
+<text x="112" y="260" text-anchor="middle" font-size="13" font-weight="400">0%</text>
+<path d="M180 133v107" stroke="#d3dde6"/>
+<text x="180" y="260" text-anchor="middle" font-size="13" font-weight="400">10%</text>
+<path d="M248 133v107" stroke="#d3dde6"/>
+<text x="248" y="260" text-anchor="middle" font-size="13" font-weight="400">20%</text>
+<path d="M316 133v107" stroke="#d3dde6"/>
+<text x="316" y="260" text-anchor="middle" font-size="13" font-weight="400">30%</text>
+<path d="M384 133v107" stroke="#d3dde6"/>
+<text x="384" y="260" text-anchor="middle" font-size="13" font-weight="400">40%</text>
+<text x="30" y="163" text-anchor="start" font-size="15" font-weight="400">WT</text>
+<path d="M226.653 137v42" stroke="#3e5874" stroke-width="3"/>
+<circle cx="184.250" cy="152" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="198.667" cy="164" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="211.826" cy="152" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="215.608" cy="164" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="245.890" cy="152" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="303.678" cy="164" r="5" fill="#3e5874" stroke="white"/>
+<text x="453" y="163" text-anchor="end" font-size="15" font-weight="700">16.86%</text>
+<text x="30" y="217" text-anchor="start" font-size="15" font-weight="400">Setd5+/−</text>
+<path d="M270.568 191v42" stroke="#08786d" stroke-width="3"/>
+<circle cx="224.000" cy="206" r="5" fill="#08786d" stroke="white"/>
+<circle cx="246.045" cy="218" r="5" fill="#08786d" stroke="white"/>
+<circle cx="252.450" cy="206" r="5" fill="#08786d" stroke="white"/>
+<circle cx="277.704" cy="218" r="5" fill="#08786d" stroke="white"/>
+<circle cx="282.863" cy="206" r="5" fill="#08786d" stroke="white"/>
+<circle cx="340.349" cy="218" r="5" fill="#08786d" stroke="white"/>
+<text x="453" y="217" text-anchor="end" font-size="15" font-weight="700">23.32%</text>
+<text x="482" y="114" text-anchor="start" font-size="18" font-weight="700">Cortical plate</text>
+<path d="M564 133v107" stroke="#d3dde6"/>
+<text x="564" y="260" text-anchor="middle" font-size="13" font-weight="400">0%</text>
+<path d="M632 133v107" stroke="#d3dde6"/>
+<text x="632" y="260" text-anchor="middle" font-size="13" font-weight="400">15%</text>
+<path d="M700 133v107" stroke="#d3dde6"/>
+<text x="700" y="260" text-anchor="middle" font-size="13" font-weight="400">30%</text>
+<path d="M768 133v107" stroke="#d3dde6"/>
+<text x="768" y="260" text-anchor="middle" font-size="13" font-weight="400">45%</text>
+<path d="M836 133v107" stroke="#d3dde6"/>
+<text x="836" y="260" text-anchor="middle" font-size="13" font-weight="400">60%</text>
+<text x="482" y="163" text-anchor="start" font-size="15" font-weight="400">WT</text>
+<path d="M784.896 137v42" stroke="#3e5874" stroke-width="3"/>
+<circle cx="722.971" cy="152" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="774.391" cy="164" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="779.847" cy="152" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="782.760" cy="164" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="824.667" cy="152" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="824.741" cy="164" r="5" fill="#3e5874" stroke="white"/>
+<text x="905" y="163" text-anchor="end" font-size="15" font-weight="700">48.73%</text>
+<text x="482" y="217" text-anchor="start" font-size="15" font-weight="400">Setd5+/−</text>
+<path d="M752.836 191v42" stroke="#08786d" stroke-width="3"/>
+<circle cx="715.812" cy="206" r="5" fill="#08786d" stroke="white"/>
+<circle cx="742.387" cy="218" r="5" fill="#08786d" stroke="white"/>
+<circle cx="759.601" cy="206" r="5" fill="#08786d" stroke="white"/>
+<circle cx="760.537" cy="218" r="5" fill="#08786d" stroke="white"/>
+<circle cx="761.344" cy="206" r="5" fill="#08786d" stroke="white"/>
+<circle cx="777.333" cy="218" r="5" fill="#08786d" stroke="white"/>
+<text x="905" y="217" text-anchor="end" font-size="15" font-weight="700">41.65%</text>
+<text x="30" y="319" text-anchor="start" font-size="18" font-weight="700">Intermediate progenitors</text>
+<path d="M112 338v107" stroke="#d3dde6"/>
+<text x="112" y="465" text-anchor="middle" font-size="13" font-weight="400">0%</text>
+<path d="M180 338v107" stroke="#d3dde6"/>
+<text x="180" y="465" text-anchor="middle" font-size="13" font-weight="400">3%</text>
+<path d="M248 338v107" stroke="#d3dde6"/>
+<text x="248" y="465" text-anchor="middle" font-size="13" font-weight="400">6%</text>
+<path d="M316 338v107" stroke="#d3dde6"/>
+<text x="316" y="465" text-anchor="middle" font-size="13" font-weight="400">9%</text>
+<path d="M384 338v107" stroke="#d3dde6"/>
+<text x="384" y="465" text-anchor="middle" font-size="13" font-weight="400">12%</text>
+<text x="30" y="368" text-anchor="start" font-size="15" font-weight="400">WT</text>
+<path d="M243.309 342v42" stroke="#3e5874" stroke-width="3"/>
+<circle cx="207.543" cy="357" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="218.250" cy="369" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="247.243" cy="357" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="250.938" cy="369" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="252.741" cy="357" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="283.141" cy="369" r="5" fill="#3e5874" stroke="white"/>
+<text x="453" y="368" text-anchor="end" font-size="15" font-weight="700">5.79%</text>
+<text x="30" y="422" text-anchor="start" font-size="15" font-weight="400">Setd5+/−</text>
+<path d="M282.910 396v42" stroke="#08786d" stroke-width="3"/>
+<circle cx="241.789" cy="411" r="5" fill="#08786d" stroke="white"/>
+<circle cx="245.333" cy="423" r="5" fill="#08786d" stroke="white"/>
+<circle cx="296.116" cy="411" r="5" fill="#08786d" stroke="white"/>
+<circle cx="299.137" cy="423" r="5" fill="#08786d" stroke="white"/>
+<circle cx="307.483" cy="411" r="5" fill="#08786d" stroke="white"/>
+<circle cx="307.601" cy="423" r="5" fill="#08786d" stroke="white"/>
+<text x="453" y="422" text-anchor="end" font-size="15" font-weight="700">7.54%</text>
+<text x="482" y="319" text-anchor="start" font-size="18" font-weight="700">MGE interneurons</text>
+<path d="M564 338v107" stroke="#d3dde6"/>
+<text x="564" y="465" text-anchor="middle" font-size="13" font-weight="400">0%</text>
+<path d="M632 338v107" stroke="#d3dde6"/>
+<text x="632" y="465" text-anchor="middle" font-size="13" font-weight="400">4%</text>
+<path d="M700 338v107" stroke="#d3dde6"/>
+<text x="700" y="465" text-anchor="middle" font-size="13" font-weight="400">8%</text>
+<path d="M768 338v107" stroke="#d3dde6"/>
+<text x="768" y="465" text-anchor="middle" font-size="13" font-weight="400">12%</text>
+<path d="M836 338v107" stroke="#d3dde6"/>
+<text x="836" y="465" text-anchor="middle" font-size="13" font-weight="400">16%</text>
+<text x="482" y="368" text-anchor="start" font-size="15" font-weight="400">WT</text>
+<path d="M702.212 342v42" stroke="#3e5874" stroke-width="3"/>
+<circle cx="635.309" cy="357" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="661.375" cy="369" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="680.875" cy="357" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="719.556" cy="369" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="739.657" cy="357" r="5" fill="#3e5874" stroke="white"/>
+<circle cx="776.500" cy="369" r="5" fill="#3e5874" stroke="white"/>
+<text x="905" y="368" text-anchor="end" font-size="15" font-weight="700">8.13%</text>
+<text x="482" y="422" text-anchor="start" font-size="15" font-weight="400">Setd5+/−</text>
+<path d="M663.457 396v42" stroke="#08786d" stroke-width="3"/>
+<circle cx="622.349" cy="411" r="5" fill="#08786d" stroke="white"/>
+<circle cx="624.406" cy="423" r="5" fill="#08786d" stroke="white"/>
+<circle cx="637.646" cy="411" r="5" fill="#08786d" stroke="white"/>
+<circle cx="682.200" cy="423" r="5" fill="#08786d" stroke="white"/>
+<circle cx="700.140" cy="411" r="5" fill="#08786d" stroke="white"/>
+<circle cx="714.000" cy="423" r="5" fill="#08786d" stroke="white"/>
+<text x="905" y="422" text-anchor="end" font-size="15" font-weight="700">5.85%</text>
+<text x="30" y="516" text-anchor="start" font-size="15" font-weight="400">Six samples per group. No multiplex contains both groups. These data cannot isolate a genotype effect.</text>
+<text x="30" y="545" text-anchor="start" font-size="13" font-weight="400">Schwarz et al. (2026) · CELLxGENE observation labels matched to GSE328363 · 003C exploratory follow-up</text>
+</g></svg>
