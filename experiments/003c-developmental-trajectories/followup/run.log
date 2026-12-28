@@ -1,0 +1,22 @@
+2026-12-28T23:30:01.742558+00:00
+E14.5 72 samples 66969 nuclei 143 cells in table, discordant groups []
+P4 unique pair, same multiplex, counts [np.int64(1413), np.int64(2573)]
+P4 69 samples 56260 nuclei 264 cells in table, discordant groups [np.str_('Kmt5b+/-')]
+P14 74 samples 59974 nuclei 312 cells in table, discordant groups []
+E14.5 72 samples 66969 nuclei 143 cells in table, discordant groups []
+test_bridge (test_followup.Checks.test_bridge) ... ok
+test_confounded (test_followup.Checks.test_confounded) ... ok
+test_direct_and_all (test_followup.Checks.test_direct_and_all) ... ok
+test_summaries (test_followup.Checks.test_summaries) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.386s
+
+OK
+E14.5 72 samples 66969 nuclei 143 cells in table, discordant groups []
+elapsed_s 5.875 peak_child_KiB 83504
+study_charged_bytes 73394533
+composition.tsv: OK
+adjusted.tsv: OK
+design.tsv: OK
+samples.svg: OK
