@@ -1,0 +1,17 @@
+2026-12-29T08:49:58.974008+00:00
+E14.5 72 samples 66969 nuclei 143 cells in table, discordant groups []
+P4 unique pair, same multiplex, counts [np.int64(1413), np.int64(2573)]
+P4 69 samples 56260 nuclei 264 cells in table, discordant groups [np.str_('Kmt5b+/-')]
+P14 74 samples 59974 nuclei 312 cells in table, discordant groups []
+E14.5 72 samples 66969 nuclei 143 cells in table, discordant groups []
+P14 74 samples 59974 nuclei 312 cells in table, discordant groups []
+Independent SVD check passed for 418 means, 418 all-model fits and 294 direct fits, plus 124 nonestimable results.
+Setd5 replay matched every prior output field.
+Sex, compositional sums, P4 exclusion, design dimensions and SVG checks passed.
+elapsed_s 4.74 peak_child_KiB 82792
+adjusted.tsv: OK
+composition.tsv: OK
+design.tsv: OK
+comparison.svg: OK
+samples_E14.svg: OK
+samples_P14.svg: OK
