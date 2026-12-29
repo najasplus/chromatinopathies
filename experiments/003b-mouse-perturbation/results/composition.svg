@@ -2,7 +2,7 @@
 <rect width="920" height="420" fill="white"/>
 <g font-family="sans-serif" fill="#192d41" font-size="15">
 <text x="22" y="34" font-size="23" font-weight="bold">Recovered cortical cells by marker group</text>
-<text x="22" y="61" >GSE120960   /   E18.5   /   6,562 retained cells   /   two presumed fetuses per genotype</text>
+<text x="22" y="61" >GSE120960   /   E18.5   /   6,562 retained cells   /   four prefix groups; fetal mapping unverified</text>
 <text x="22" y="102" >Marker group</text>
 <text x="618" y="102" >Het − WT (percentage points)</text>
 <text x="230" y="102" text-anchor="middle" font-weight="bold">W1</text>
@@ -76,5 +76,5 @@
 <rect x="719" y="334" width="32.39713690529817" height="14" fill="#495f81"/>
 <text x="820" y="346" >+1.91</text>
 <path d="M719 110V362" stroke="#192d41"/>
-<text x="22" y="394" >Cells · % of sample. Darker shading indicates more cells. Differences weight each sample equally.</text>
+<text x="22" y="394" >Cells · % of prefix group. Darker shading indicates more cells. Differences weight each prefix equally.</text>
 </g></svg>

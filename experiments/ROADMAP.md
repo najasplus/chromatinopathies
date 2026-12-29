@@ -17,7 +17,7 @@ Candidate data sources are tracked in [the dataset catalog](../research/datasets
 | 001C | Expression background and neural reference | Exploratory neural analysis executed; matching gate failed | Coverage report, donor-level neural expression map |
 | 001E | Oligodendrocyte-lineage SETD5 enrichment and specificity | Stage A stopped for insufficient paired donors | [Coverage and findings](001-developmental-expression/001e/findings.md) |
 | 003A | Comparative perturbation response in human neural states | Start independently of 001C | Reproducible effect matrix and convergence analysis from public processed results |
-| 003B | Cell-state response to heterozygous Setd5 loss in mouse | [Conditional normalized pilot](003b-mouse-perturbation/findings.md) executed 2026-12-27 | Verify animal independence and marker-based composition in an independent cohort |
+| 003B | Cell-state response to heterozygous Setd5 loss in mouse | [Strict unit audit STOP; historical prefix-level pilot](003b-mouse-perturbation/findings.md) | Explicit approved crosswalk and independent verification of units, or independent cohort |
 | 001D | Independent heart contrast | After independent donor and annotation check | Replication or documented nonreplication/insufficient coverage |
 | 004A | Regulatory context and expression–response prediction | Conditional on interpretable reference and perturbation results | Held-out model comparison or explicit non-identifiability |
 

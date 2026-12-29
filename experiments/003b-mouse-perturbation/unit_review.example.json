@@ -1,0 +1,20 @@
+{
+  "human_approved": false,
+  "approved_by": "",
+  "approved_on": "",
+  "independence_verified": false,
+  "independence_verified_by": "",
+  "independence_verified_on": "",
+  "matrix_sha256": "",
+  "mapping_evidence": {
+    "path": "",
+    "sha256": "",
+    "reference": ""
+  },
+  "independence_evidence": {
+    "path": "",
+    "sha256": "",
+    "reference": ""
+  },
+  "mapping": []
+}
