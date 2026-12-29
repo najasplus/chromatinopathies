@@ -63,14 +63,14 @@ def load(age):
     print(stage,len(keys),'samples',total,'nuclei',len(data),'cells in table, discordant groups',mismatch)
     return group,sex,batch,labels,tab
 
-def weights(g,s,b):
+def weights(g,s,b,target=MUT):
     # Solve X.T w = c. If this has no solution, c is not estimable.
     groups=sorted(set(g))
-    if not {MUT,'WT'}<=set(groups):
+    if not {target,'WT'}<=set(groups):
         return None
     X=np.column_stack([g==v for v in groups]+[s=='m']+[b==v for v in sorted(set(b))]).astype(float)
     c=np.zeros(X.shape[1])
-    c[groups.index(MUT)]=1
+    c[groups.index(target)]=1
     c[groups.index('WT')]=-1
     w=np.linalg.lstsq(X.T,c,rcond=None)[0]
     if np.max(np.abs(X.T@w-c))>1e-9:

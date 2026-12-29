@@ -1,0 +1,713 @@
+stage	genotype	model	label	delta	drop_batch_min	drop_batch_max	drop_model_min	drop_model_max
+E14	Setd5+/-	all	Cortical Plate	-7.97739	-12.63484	-2.10046	-11.93676	-4.42798
+E14	Setd5+/-	all	Cortical hem	-0.00238	-0.17579	0.16176	-0.2059	0.17617
+E14	Setd5+/-	all	Ganglionic eminences	-0.74622	-2.28956	0.26374	-1.6327	-0.04231
+E14	Setd5+/-	all	Interneurons MGE	-1.8276	-2.55445	-0.82123	-2.35238	-1.22877
+E14	Setd5+/-	all	Layer I (Cajal-Retzius)	-0.3962	-0.68638	-0.09092	-0.63289	-0.26789
+E14	Setd5+/-	all	Microglia	-0.14407	-0.23602	-0.05852	-0.19966	-0.11425
+E14	Setd5+/-	all	Pericytes	0.09791	0.0137	0.15849	0.04979	0.17696
+E14	Setd5+/-	all	Polydendrocytes	-0.296	-0.36267	-0.22862	-0.34446	-0.25671
+E14	Setd5+/-	all	RG	7.40976	4.74837	10.77392	4.45923	9.89416
+E14	Setd5+/-	all	SVZ (migrating)	2.27812	0.62881	3.06172	1.38216	2.99101
+E14	Setd5+/-	all	SVZ (proliferating)	0.63685	0.31174	0.95699	-0.05789	1.31408
+E14	Setd5+/-	all	int Progenitors	0.96722	0.32337	2.00801	0.67562	1.33448
+E14	Ash1l+/-	all	Cortical Plate	-7.44091	-13.86569	2.06056	-13.34151	-2.25606
+E14	Ash1l+/-	all	Cortical hem	0.32922	0.18169	0.5017	0.06805	0.59121
+E14	Ash1l+/-	all	Ganglionic eminences	1.79749	-0.87645	2.98833	0.55645	2.6359
+E14	Ash1l+/-	all	Interneurons MGE	0.0548	-0.52632	1.321	-0.86021	0.51936
+E14	Ash1l+/-	all	Layer I (Cajal-Retzius)	0.40249	0.0328	0.75883	0.06661	0.5779
+E14	Ash1l+/-	all	Microglia	0.03767	-0.06956	0.13032	-0.03129	0.0929
+E14	Ash1l+/-	all	Pericytes	0.35282	0.28485	0.433	0.28966	0.44007
+E14	Ash1l+/-	all	Polydendrocytes	-0.19145	-0.25232	-0.12322	-0.22345	-0.16805
+E14	Ash1l+/-	all	RG	4.74046	-2.51949	9.3615	0.65089	9.1476
+E14	Ash1l+/-	all	SVZ (migrating)	-0.30844	-1.96631	0.53868	-0.81578	0.49978
+E14	Ash1l+/-	all	SVZ (proliferating)	-0.12815	-1.35699	0.47872	-0.61689	0.42725
+E14	Ash1l+/-	all	int Progenitors	0.35401	-0.52728	1.05499	-0.46293	0.89777
+E14	Kdm6b+/-	all	Cortical Plate	-14.61034	-19.74565	-7.35293	-21.09916	-10.41603
+E14	Kdm6b+/-	all	Cortical hem	0.36398	0.24252	0.52252	0.13818	0.57147
+E14	Kdm6b+/-	all	Ganglionic eminences	1.25344	-1.12009	2.89307	-0.69648	2.7967
+E14	Kdm6b+/-	all	Interneurons MGE	-3.24454	-4.74287	-2.08983	-4.06327	-2.68902
+E14	Kdm6b+/-	all	Layer I (Cajal-Retzius)	-0.12822	-0.45055	0.27171	-0.5169	0.01717
+E14	Kdm6b+/-	all	Microglia	0.026	-0.07312	0.12324	-0.06809	0.07178
+E14	Kdm6b+/-	all	Pericytes	0.27201	0.21603	0.31629	0.20704	0.31175
+E14	Kdm6b+/-	all	Polydendrocytes	-0.25522	-0.31631	-0.17874	-0.28686	-0.23543
+E14	Kdm6b+/-	all	RG	13.53779	9.80743	17.08659	11.22403	17.38421
+E14	Kdm6b+/-	all	SVZ (migrating)	0.12741	-1.55017	1.0827	-0.22401	1.00651
+E14	Kdm6b+/-	all	SVZ (proliferating)	0.96619	0.48648	1.90653	0.51408	1.44167
+E14	Kdm6b+/-	all	int Progenitors	1.69151	0.80346	2.35518	1.43182	2.18197
+E14	Kmt5b+/-	all	Cortical Plate	-8.20055	-24.15758	2.09002	-15.34722	-2.9642
+E14	Kmt5b+/-	all	Cortical hem	0.42483	0.17122	0.64638	0.17241	0.67736
+E14	Kmt5b+/-	all	Ganglionic eminences	-2.78743	-4.57477	-0.51866	-4.16139	-1.10244
+E14	Kmt5b+/-	all	Interneurons MGE	-4.49842	-5.93582	-3.11016	-5.45017	-3.93739
+E14	Kmt5b+/-	all	Layer I (Cajal-Retzius)	-0.10899	-0.4827	0.25918	-0.54371	0.06593
+E14	Kmt5b+/-	all	Microglia	0.06676	-0.04678	0.16798	-0.03901	0.12452
+E14	Kmt5b+/-	all	Pericytes	0.09979	-0.03428	0.16517	0.03453	0.14687
+E14	Kmt5b+/-	all	Polydendrocytes	-0.23342	-0.29359	-0.16405	-0.26331	-0.21025
+E14	Kmt5b+/-	all	RG	11.00177	2.80142	22.5657	6.90766	15.24817
+E14	Kmt5b+/-	all	SVZ (migrating)	1.85587	0.19446	3.55581	1.33781	2.81998
+E14	Kmt5b+/-	all	SVZ (proliferating)	1.00561	-0.06093	2.51379	0.4646	1.3238
+E14	Kmt5b+/-	all	int Progenitors	1.37417	0.08137	2.58449	0.57342	1.88751
+E14	Wac+/-	direct	Cortical Plate	-4.4701	-4.4701	-4.4701	NA	NA
+E14	Wac+/-	direct	Cortical hem	0.00063	0.00063	0.00063	NA	NA
+E14	Wac+/-	direct	Ganglionic eminences	2.22653	2.22653	2.22653	NA	NA
+E14	Wac+/-	direct	Interneurons MGE	1.27875	1.27875	1.27875	NA	NA
+E14	Wac+/-	direct	Layer I (Cajal-Retzius)	-0.07032	-0.07032	-0.07032	NA	NA
+E14	Wac+/-	direct	Microglia	0.09599	0.09599	0.09599	NA	NA
+E14	Wac+/-	direct	Pericytes	0.22845	0.22845	0.22845	NA	NA
+E14	Wac+/-	direct	Polydendrocytes	-0.25424	-0.25424	-0.25424	NA	NA
+E14	Wac+/-	direct	RG	0.94191	0.94191	0.94191	NA	NA
+E14	Wac+/-	direct	SVZ (migrating)	-0.97256	-0.97256	-0.97256	NA	NA
+E14	Wac+/-	direct	SVZ (proliferating)	0.20551	0.20551	0.20551	NA	NA
+E14	Wac+/-	direct	int Progenitors	0.78945	0.78945	0.78945	NA	NA
+E14	Wac+/-	all	Cortical Plate	-12.31421	-20.67659	-6.89419	-15.11538	-9.10407
+E14	Wac+/-	all	Cortical hem	-0.1898	-0.49346	-0.06396	-0.36922	-0.06643
+E14	Wac+/-	all	Ganglionic eminences	3.54781	1.79455	5.04073	2.57302	4.09989
+E14	Wac+/-	all	Interneurons MGE	1.39552	0.95409	1.95722	0.61774	1.75619
+E14	Wac+/-	all	Layer I (Cajal-Retzius)	-0.58737	-1.18411	-0.31814	-0.62032	-0.47349
+E14	Wac+/-	all	Microglia	-0.0564	-0.21505	0.01417	-0.08552	-0.02608
+E14	Wac+/-	all	Pericytes	0.21816	0.14635	0.27084	0.17343	0.25713
+E14	Wac+/-	all	Polydendrocytes	-0.21747	-0.27355	-0.1627	-0.24253	-0.19493
+E14	Wac+/-	all	RG	6.38232	3.32491	11.84372	3.98331	8.12737
+E14	Wac+/-	all	SVZ (migrating)	0.21659	-1.07384	1.58537	-0.19586	0.69467
+E14	Wac+/-	all	SVZ (proliferating)	0.56586	0.05421	1.06865	0.08814	0.89035
+E14	Wac+/-	all	int Progenitors	1.03899	0.63862	1.42959	0.70459	1.6154
+E14	Hnrnpu+/-	direct	Cortical Plate	-13.61785	-16.31741	-10.9183	NA	NA
+E14	Hnrnpu+/-	direct	Cortical hem	-0.12845	-0.61996	0.36306	NA	NA
+E14	Hnrnpu+/-	direct	Ganglionic eminences	2.89329	2.68088	3.1057	NA	NA
+E14	Hnrnpu+/-	direct	Interneurons MGE	-0.6969	-1.58209	0.18828	NA	NA
+E14	Hnrnpu+/-	direct	Layer I (Cajal-Retzius)	-0.38863	-0.48857	-0.28869	NA	NA
+E14	Hnrnpu+/-	direct	Microglia	-0.00805	-0.01103	-0.00508	NA	NA
+E14	Hnrnpu+/-	direct	Pericytes	0.26386	0.0581	0.46962	NA	NA
+E14	Hnrnpu+/-	direct	Polydendrocytes	-0.16094	-0.23799	-0.08389	NA	NA
+E14	Hnrnpu+/-	direct	RG	10.35293	6.32812	14.37773	NA	NA
+E14	Hnrnpu+/-	direct	SVZ (migrating)	-2.52037	-3.67776	-1.36297	NA	NA
+E14	Hnrnpu+/-	direct	SVZ (proliferating)	3.00118	1.73578	4.26657	NA	NA
+E14	Hnrnpu+/-	direct	int Progenitors	1.00995	0.21454	1.80537	NA	NA
+E14	Hnrnpu+/-	all	Cortical Plate	-14.05822	-17.60617	-10.451	-15.96851	-12.67045
+E14	Hnrnpu+/-	all	Cortical hem	-0.28263	-0.67821	-0.08353	-0.30408	-0.17682
+E14	Hnrnpu+/-	all	Ganglionic eminences	3.33878	2.38142	3.82941	2.94143	3.72037
+E14	Hnrnpu+/-	all	Interneurons MGE	-0.69914	-1.23936	-0.13629	-0.9338	-0.42595
+E14	Hnrnpu+/-	all	Layer I (Cajal-Retzius)	-0.49165	-0.61801	-0.30592	-0.54896	-0.41593
+E14	Hnrnpu+/-	all	Microglia	-0.08169	-0.13288	-0.0269	-0.08412	-0.05019
+E14	Hnrnpu+/-	all	Pericytes	0.23916	0.09833	0.35201	0.21226	0.29473
+E14	Hnrnpu+/-	all	Polydendrocytes	-0.22376	-0.31144	-0.17657	-0.22434	-0.19164
+E14	Hnrnpu+/-	all	RG	9.76026	6.95859	12.45555	8.70288	11.32341
+E14	Hnrnpu+/-	all	SVZ (migrating)	-1.37144	-2.46783	0.06065	-2.19719	-1.18291
+E14	Hnrnpu+/-	all	SVZ (proliferating)	2.44945	1.329	3.1261	2.30171	3.04619
+E14	Hnrnpu+/-	all	int Progenitors	1.4209	1.13141	2.16519	1.23197	1.57498
+E14	Cul3+/-	all	Cortical Plate	-9.83976	-15.1214	-2.13059	-14.53668	-5.32332
+E14	Cul3+/-	all	Cortical hem	0.30247	0.05164	0.81205	0.08994	0.49854
+E14	Cul3+/-	all	Ganglionic eminences	1.79789	-0.23004	3.10183	-0.21142	2.85019
+E14	Cul3+/-	all	Interneurons MGE	-0.08052	-0.57994	0.66117	-1.07039	0.43146
+E14	Cul3+/-	all	Layer I (Cajal-Retzius)	0.36475	0.0725	0.79212	0.03785	0.53161
+E14	Cul3+/-	all	Microglia	0.16409	0.07168	0.26656	0.08956	0.24599
+E14	Cul3+/-	all	Pericytes	0.31792	0.26174	0.36771	0.24604	0.36763
+E14	Cul3+/-	all	Polydendrocytes	-0.23758	-0.29816	-0.15632	-0.26801	-0.22078
+E14	Cul3+/-	all	RG	6.97029	2.97515	10.28785	4.3624	9.81928
+E14	Cul3+/-	all	SVZ (migrating)	0.11876	-1.63177	0.80054	-0.41371	0.889
+E14	Cul3+/-	all	SVZ (proliferating)	-0.4125	-0.8775	0.10812	-0.83428	-0.07229
+E14	Cul3+/-	all	int Progenitors	0.5342	-0.09728	1.11106	0.16395	0.91007
+E14	Trip12+/-	all	Cortical Plate	-5.04181	-10.45981	3.32752	-10.75059	-0.88321
+E14	Trip12+/-	all	Cortical hem	0.16805	-0.10841	0.34464	-0.03123	0.35217
+E14	Trip12+/-	all	Ganglionic eminences	0.14332	-1.87721	1.31981	-0.89674	1.14887
+E14	Trip12+/-	all	Interneurons MGE	-2.28922	-2.64053	-1.57241	-3.72416	-1.34162
+E14	Trip12+/-	all	Layer I (Cajal-Retzius)	0.25059	-0.02365	0.66983	-0.04978	0.48643
+E14	Trip12+/-	all	Microglia	0.09351	0.00572	0.19768	0.02578	0.17377
+E14	Trip12+/-	all	Pericytes	0.3454	0.27677	0.42723	0.26437	0.38786
+E14	Trip12+/-	all	Polydendrocytes	-0.264	-0.3235	-0.17791	-0.29588	-0.24548
+E14	Trip12+/-	all	RG	4.37335	-0.91999	7.92261	1.09389	8.76466
+E14	Trip12+/-	all	SVZ (migrating)	0.78577	-1.07428	1.46145	0.44854	1.49655
+E14	Trip12+/-	all	SVZ (proliferating)	-0.22078	-0.89039	0.3098	-0.76752	0.35169
+E14	Trip12+/-	all	int Progenitors	1.65582	0.6295	2.32586	1.36103	2.25491
+E14	Usp7+/-	direct	Cortical Plate	-16.02546	-16.02546	-16.02546	NA	NA
+E14	Usp7+/-	direct	Cortical hem	-0.45555	-0.45555	-0.45555	NA	NA
+E14	Usp7+/-	direct	Ganglionic eminences	4.13369	4.13369	4.13369	NA	NA
+E14	Usp7+/-	direct	Interneurons MGE	2.19153	2.19153	2.19153	NA	NA
+E14	Usp7+/-	direct	Layer I (Cajal-Retzius)	-0.58329	-0.58329	-0.58329	NA	NA
+E14	Usp7+/-	direct	Microglia	-0.02753	-0.02753	-0.02753	NA	NA
+E14	Usp7+/-	direct	Pericytes	0.28111	0.28111	0.28111	NA	NA
+E14	Usp7+/-	direct	Polydendrocytes	-0.46875	-0.46875	-0.46875	NA	NA
+E14	Usp7+/-	direct	RG	6.6948	6.6948	6.6948	NA	NA
+E14	Usp7+/-	direct	SVZ (migrating)	3.1373	3.1373	3.1373	NA	NA
+E14	Usp7+/-	direct	SVZ (proliferating)	-0.04856	-0.04856	-0.04856	NA	NA
+E14	Usp7+/-	direct	int Progenitors	1.1707	1.1707	1.1707	NA	NA
+E14	Usp7+/-	all	Cortical Plate	-11.27036	-14.31355	-4.48245	-13.96115	-7.87199
+E14	Usp7+/-	all	Cortical hem	-0.18333	-0.41174	0.08012	-0.32157	-0.07741
+E14	Usp7+/-	all	Ganglionic eminences	2.76006	0.91543	3.46136	2.36499	3.26418
+E14	Usp7+/-	all	Interneurons MGE	-0.19112	-1.79781	1.17424	-0.53718	0.53399
+E14	Usp7+/-	all	Layer I (Cajal-Retzius)	-0.37528	-0.54444	-0.04441	-0.53843	-0.25495
+E14	Usp7+/-	all	Microglia	0.06581	-0.01677	0.17748	0.01295	0.09765
+E14	Usp7+/-	all	Pericytes	0.39386	0.30333	0.45152	0.36025	0.42828
+E14	Usp7+/-	all	Polydendrocytes	-0.33586	-0.39592	-0.21832	-0.3821	-0.3263
+E14	Usp7+/-	all	RG	6.75029	3.257	9.00007	3.96513	8.60644
+E14	Usp7+/-	all	SVZ (migrating)	0.46259	-2.14592	2.03428	0.16093	1.12063
+E14	Usp7+/-	all	SVZ (proliferating)	1.19739	0.05235	2.08235	0.55249	1.41948
+E14	Usp7+/-	all	int Progenitors	0.72595	0.16096	1.05332	0.54799	1.08199
+E14	Bckdk-/-	direct	Cortical Plate	-14.29077	-14.29077	-14.29077	NA	NA
+E14	Bckdk-/-	direct	Cortical hem	-0.95808	-0.95808	-0.95808	NA	NA
+E14	Bckdk-/-	direct	Ganglionic eminences	2.34875	2.34875	2.34875	NA	NA
+E14	Bckdk-/-	direct	Interneurons MGE	-2.14612	-2.14612	-2.14612	NA	NA
+E14	Bckdk-/-	direct	Layer I (Cajal-Retzius)	-0.54533	-0.54533	-0.54533	NA	NA
+E14	Bckdk-/-	direct	Microglia	-0.03964	-0.03964	-0.03964	NA	NA
+E14	Bckdk-/-	direct	Pericytes	0.19096	0.19096	0.19096	NA	NA
+E14	Bckdk-/-	direct	Polydendrocytes	-0.36191	-0.36191	-0.36191	NA	NA
+E14	Bckdk-/-	direct	RG	10.10242	10.10242	10.10242	NA	NA
+E14	Bckdk-/-	direct	SVZ (migrating)	3.05208	3.05208	3.05208	NA	NA
+E14	Bckdk-/-	direct	SVZ (proliferating)	0.26085	0.26085	0.26085	NA	NA
+E14	Bckdk-/-	direct	int Progenitors	2.38679	2.38679	2.38679	NA	NA
+E14	Bckdk-/-	all	Cortical Plate	-2.85293	-6.19964	9.0411	-6.07544	-0.4627
+E14	Bckdk-/-	all	Cortical hem	-0.78541	-0.90143	-0.57177	-0.93613	-0.65208
+E14	Bckdk-/-	all	Ganglionic eminences	-0.54855	-3.59432	1.20369	-1.0821	0.4674
+E14	Bckdk-/-	all	Interneurons MGE	-1.16981	-2.83356	-0.38393	-2.0857	-0.40498
+E14	Bckdk-/-	all	Layer I (Cajal-Retzius)	0.09629	-0.1626	0.7546	-0.12649	0.1287
+E14	Bckdk-/-	all	Microglia	0.10101	0.03512	0.25311	0.04916	0.14592
+E14	Bckdk-/-	all	Pericytes	0.06345	-0.04105	0.12862	0.04748	0.09692
+E14	Bckdk-/-	all	Polydendrocytes	-0.30227	-0.35011	-0.22004	-0.33273	-0.29004
+E14	Bckdk-/-	all	RG	2.75269	-4.33538	5.54031	0.91398	4.66589
+E14	Bckdk-/-	all	SVZ (migrating)	1.21354	-1.02975	1.84638	0.63353	1.71942
+E14	Bckdk-/-	all	SVZ (proliferating)	-0.10844	-0.58958	0.16949	-0.53928	0.2453
+E14	Bckdk-/-	all	int Progenitors	1.54043	0.63986	1.81087	1.06319	1.88326
+E14	Ptchd1-/y	direct	Cortical Plate	-2.29464	-2.29464	-2.29464	NA	NA
+E14	Ptchd1-/y	direct	Cortical hem	-0.65585	-0.65585	-0.65585	NA	NA
+E14	Ptchd1-/y	direct	Ganglionic eminences	1.08254	1.08254	1.08254	NA	NA
+E14	Ptchd1-/y	direct	Interneurons MGE	2.1406	2.1406	2.1406	NA	NA
+E14	Ptchd1-/y	direct	Layer I (Cajal-Retzius)	0.02258	0.02258	0.02258	NA	NA
+E14	Ptchd1-/y	direct	Microglia	0.07987	0.07987	0.07987	NA	NA
+E14	Ptchd1-/y	direct	Pericytes	0.25934	0.25934	0.25934	NA	NA
+E14	Ptchd1-/y	direct	Polydendrocytes	0.0	-0.0	0.0	NA	NA
+E14	Ptchd1-/y	direct	RG	-0.56623	-0.56623	-0.56623	NA	NA
+E14	Ptchd1-/y	direct	SVZ (migrating)	0.27646	0.27646	0.27646	NA	NA
+E14	Ptchd1-/y	direct	SVZ (proliferating)	-1.25061	-1.25061	-1.25061	NA	NA
+E14	Ptchd1-/y	direct	int Progenitors	0.90592	0.90592	0.90592	NA	NA
+E14	Ptchd1-/y	all	Cortical Plate	-10.12319	-21.00818	-4.71742	-12.91544	-7.43036
+E14	Ptchd1-/y	all	Cortical hem	-0.21895	-0.42431	0.12296	-0.34344	-0.12946
+E14	Ptchd1-/y	all	Ganglionic eminences	5.02687	3.66231	7.61364	4.22744	5.61511
+E14	Ptchd1-/y	all	Interneurons MGE	4.75091	3.47849	6.20974	4.01048	5.20339
+E14	Ptchd1-/y	all	Layer I (Cajal-Retzius)	-0.05508	-0.27486	0.21184	-0.25771	0.08704
+E14	Ptchd1-/y	all	Microglia	0.10075	-0.00179	0.20965	0.05149	0.12936
+E14	Ptchd1-/y	all	Pericytes	0.33557	0.22022	0.47076	0.28365	0.38405
+E14	Ptchd1-/y	all	Polydendrocytes	-0.19782	-0.29044	-0.14486	-0.20356	-0.1749
+E14	Ptchd1-/y	all	RG	2.40046	-0.39472	8.14054	0.45385	4.08448
+E14	Ptchd1-/y	all	SVZ (migrating)	-1.07991	-2.50534	-0.53145	-1.36703	-0.67217
+E14	Ptchd1-/y	all	SVZ (proliferating)	-0.78899	-1.56822	-0.30425	-1.17992	-0.48043
+E14	Ptchd1-/y	all	int Progenitors	-0.15062	-0.56956	0.52916	-0.58966	0.36299
+P14	Setd5+/-	direct	Astrocytes	1.6075	1.21633	4.4458	NA	NA
+P14	Setd5+/-	direct	CA1-Subiculum PN	-0.29653	-2.10683	0.86522	NA	NA
+P14	Setd5+/-	direct	Choroid Plexus	-0.15909	-0.52252	0.24961	NA	NA
+P14	Setd5+/-	direct	Claustrum	0.08694	-0.0843	0.09648	NA	NA
+P14	Setd5+/-	direct	Ependyma	0.02596	0.00743	0.07707	NA	NA
+P14	Setd5+/-	direct	Hippocampus	0.14881	-2.6185	1.92475	NA	NA
+P14	Setd5+/-	direct	Int Lamp5	0.30636	0.21882	0.57018	NA	NA
+P14	Setd5+/-	direct	Int Pvalb	0.25513	-0.39757	0.80369	NA	NA
+P14	Setd5+/-	direct	Int Sncg (Vip)	-0.06181	-0.26707	0.64625	NA	NA
+P14	Setd5+/-	direct	Int Sst	-0.40025	-0.60426	-0.27405	NA	NA
+P14	Setd5+/-	direct	Int Vip	0.18819	0.17035	0.54248	NA	NA
+P14	Setd5+/-	direct	Layer I (Cajal-Retzius)	-0.36143	-0.5947	0.18642	NA	NA
+P14	Setd5+/-	direct	Layer II/III	1.37838	0.75553	2.78498	NA	NA
+P14	Setd5+/-	direct	Layer IV	2.06791	0.53617	3.20539	NA	NA
+P14	Setd5+/-	direct	Layer V	-0.28903	-1.32019	-0.18928	NA	NA
+P14	Setd5+/-	direct	Layer V/VI ET	-0.13613	-0.89088	-0.05093	NA	NA
+P14	Setd5+/-	direct	Layer V/VI NP	-0.33691	-1.2047	0.38971	NA	NA
+P14	Setd5+/-	direct	Layer VI	0.03611	-0.82843	0.47101	NA	NA
+P14	Setd5+/-	direct	Layer VI CThPN	0.46333	0.11262	0.54079	NA	NA
+P14	Setd5+/-	direct	Microglia	1.14673	-0.08776	2.34359	NA	NA
+P14	Setd5+/-	direct	OPCs	-2.40892	-2.86377	-1.64641	NA	NA
+P14	Setd5+/-	direct	Oligo post-mitotic	-1.17154	-2.3847	-0.36326	NA	NA
+P14	Setd5+/-	direct	Oligo pre-myelinated	-1.7225	-3.29788	-0.99046	NA	NA
+P14	Setd5+/-	direct	Pericytes	-0.6956	-0.7321	-0.15899	NA	NA
+P14	Setd5+/-	direct	VLMC	0.64756	0.19162	1.10131	NA	NA
+P14	Setd5+/-	direct	Vend	-0.31916	-0.53256	0.41932	NA	NA
+P14	Setd5+/-	all	Astrocytes	-0.32819	-1.12492	0.53272	-0.7576	0.81593
+P14	Setd5+/-	all	CA1-Subiculum PN	0.78412	0.41733	1.26493	0.54672	0.90288
+P14	Setd5+/-	all	Choroid Plexus	-0.00033	-0.15462	0.1584	-0.07313	0.06822
+P14	Setd5+/-	all	Claustrum	0.83396	0.57344	1.22357	0.6704	0.92352
+P14	Setd5+/-	all	Ependyma	0.07095	-0.04579	0.19418	-0.01661	0.14861
+P14	Setd5+/-	all	Hippocampus	1.16281	0.2566	1.79205	0.17207	1.57695
+P14	Setd5+/-	all	Int Lamp5	0.32085	0.11182	0.51943	0.17442	0.41244
+P14	Setd5+/-	all	Int Pvalb	0.34761	0.08188	0.62798	0.16558	0.48645
+P14	Setd5+/-	all	Int Sncg (Vip)	-0.2606	-0.39939	-0.15039	-0.33975	-0.13918
+P14	Setd5+/-	all	Int Sst	0.01162	-0.29452	0.28465	-0.10635	0.09367
+P14	Setd5+/-	all	Int Vip	0.13259	-0.00755	0.26472	0.05598	0.23449
+P14	Setd5+/-	all	Layer I (Cajal-Retzius)	-0.508	-0.61157	-0.29711	-0.646	-0.32697
+P14	Setd5+/-	all	Layer II/III	-1.20074	-2.39281	-0.20028	-1.81357	-0.75623
+P14	Setd5+/-	all	Layer IV	0.70671	-0.04572	1.88811	0.40755	1.08942
+P14	Setd5+/-	all	Layer V	-0.00487	-0.5783	0.62703	-0.23385	0.19316
+P14	Setd5+/-	all	Layer V/VI ET	-0.54441	-0.82915	-0.16309	-0.8855	-0.29617
+P14	Setd5+/-	all	Layer V/VI NP	0.75617	-0.03736	1.29036	0.45407	1.07982
+P14	Setd5+/-	all	Layer VI	0.56365	0.10147	0.96878	0.38982	0.7377
+P14	Setd5+/-	all	Layer VI CThPN	1.33197	0.5552	1.69955	0.9622	1.5042
+P14	Setd5+/-	all	Microglia	-0.15368	-1.19847	0.61007	-0.34616	0.12768
+P14	Setd5+/-	all	OPCs	-2.05269	-2.67738	-0.89163	-2.45395	-1.71208
+P14	Setd5+/-	all	Oligo post-mitotic	-0.96514	-1.2582	-0.76762	-1.15638	-0.77582
+P14	Setd5+/-	all	Oligo pre-myelinated	-0.97318	-1.33527	-0.57425	-1.27674	-0.73355
+P14	Setd5+/-	all	Pericytes	-0.47433	-0.73494	-0.2351	-0.54375	-0.35487
+P14	Setd5+/-	all	VLMC	0.85566	0.62141	0.96974	0.55614	1.17294
+P14	Setd5+/-	all	Vend	-0.4125	-0.62642	-0.21626	-0.60689	-0.29813
+P14	Ash1l+/-	direct	Astrocytes	1.45949	0.66925	2.25665	NA	NA
+P14	Ash1l+/-	direct	CA1-Subiculum PN	1.98698	1.91158	2.04478	NA	NA
+P14	Ash1l+/-	direct	Choroid Plexus	0.55187	0.46919	0.59701	NA	NA
+P14	Ash1l+/-	direct	Claustrum	0.49322	0.39574	0.57923	NA	NA
+P14	Ash1l+/-	direct	Ependyma	-0.35038	-0.4396	-0.1892	NA	NA
+P14	Ash1l+/-	direct	Hippocampus	2.69944	2.36481	2.93816	NA	NA
+P14	Ash1l+/-	direct	Int Lamp5	-0.72238	-0.84563	-0.66238	NA	NA
+P14	Ash1l+/-	direct	Int Pvalb	-0.43709	-0.56843	-0.28291	NA	NA
+P14	Ash1l+/-	direct	Int Sncg (Vip)	0.11002	0.0489	0.18332	NA	NA
+P14	Ash1l+/-	direct	Int Sst	-0.57851	-0.67648	-0.33595	NA	NA
+P14	Ash1l+/-	direct	Int Vip	0.31012	0.20011	0.41712	NA	NA
+P14	Ash1l+/-	direct	Layer I (Cajal-Retzius)	-0.35086	-0.38851	-0.26044	NA	NA
+P14	Ash1l+/-	direct	Layer II/III	-5.05471	-5.38114	-4.71976	NA	NA
+P14	Ash1l+/-	direct	Layer IV	-2.39317	-2.63483	-2.11759	NA	NA
+P14	Ash1l+/-	direct	Layer V	1.09532	0.86458	1.31632	NA	NA
+P14	Ash1l+/-	direct	Layer V/VI ET	0.46409	0.34457	0.70576	NA	NA
+P14	Ash1l+/-	direct	Layer V/VI NP	3.18747	2.94338	3.38526	NA	NA
+P14	Ash1l+/-	direct	Layer VI	-1.23958	-1.47263	-1.06905	NA	NA
+P14	Ash1l+/-	direct	Layer VI CThPN	-2.68983	-3.00579	-2.5283	NA	NA
+P14	Ash1l+/-	direct	Microglia	0.43195	0.116	0.56076	NA	NA
+P14	Ash1l+/-	direct	OPCs	2.32114	1.98351	2.53813	NA	NA
+P14	Ash1l+/-	direct	Oligo post-mitotic	0.19388	0.1204	0.28742	NA	NA
+P14	Ash1l+/-	direct	Oligo pre-myelinated	-1.33294	-1.47137	-1.25144	NA	NA
+P14	Ash1l+/-	direct	Pericytes	0.24332	0.16439	0.4166	NA	NA
+P14	Ash1l+/-	direct	VLMC	-0.55485	-0.69612	-0.44095	NA	NA
+P14	Ash1l+/-	direct	Vend	0.15598	0.05085	0.26984	NA	NA
+P14	Ash1l+/-	all	Astrocytes	0.71061	-0.1438	1.72083	0.34107	1.40128
+P14	Ash1l+/-	all	CA1-Subiculum PN	0.91384	0.33336	1.17992	0.86209	1.06842
+P14	Ash1l+/-	all	Choroid Plexus	0.09978	-0.05593	0.29315	-0.01734	0.27654
+P14	Ash1l+/-	all	Claustrum	0.38046	0.20862	0.47047	0.24231	0.52707
+P14	Ash1l+/-	all	Ependyma	-0.23937	-0.33077	-0.14972	-0.34397	-0.0909
+P14	Ash1l+/-	all	Hippocampus	1.30046	-0.24053	2.30781	0.57532	1.6687
+P14	Ash1l+/-	all	Int Lamp5	0.10887	-0.09144	0.42754	-0.01546	0.15743
+P14	Ash1l+/-	all	Int Pvalb	0.58139	0.38597	0.90405	0.19428	0.90823
+P14	Ash1l+/-	all	Int Sncg (Vip)	0.02251	-0.17499	0.18782	-0.10276	0.15258
+P14	Ash1l+/-	all	Int Sst	-0.89445	-1.04488	-0.65088	-1.07977	-0.69663
+P14	Ash1l+/-	all	Int Vip	0.37489	0.27253	0.60506	0.26179	0.46721
+P14	Ash1l+/-	all	Layer I (Cajal-Retzius)	-0.38965	-0.47769	-0.21217	-0.47866	-0.28938
+P14	Ash1l+/-	all	Layer II/III	-1.91038	-2.92193	-0.75146	-2.84671	-1.09254
+P14	Ash1l+/-	all	Layer IV	0.78764	0.21011	2.1156	0.25009	1.50203
+P14	Ash1l+/-	all	Layer V	-0.04265	-0.33512	0.30323	-0.39036	0.23321
+P14	Ash1l+/-	all	Layer V/VI ET	-0.54966	-0.92422	-0.09706	-0.77484	-0.15131
+P14	Ash1l+/-	all	Layer V/VI NP	0.96111	0.10092	1.36561	0.57467	1.31328
+P14	Ash1l+/-	all	Layer VI	-1.07159	-1.48923	-0.86531	-1.21937	-0.87724
+P14	Ash1l+/-	all	Layer VI CThPN	-0.77655	-1.85666	-0.0035	-1.23692	-0.30096
+P14	Ash1l+/-	all	Microglia	0.63452	0.3647	0.85637	0.26901	1.24469
+P14	Ash1l+/-	all	OPCs	-0.12873	-1.02958	0.92115	-0.6439	0.31715
+P14	Ash1l+/-	all	Oligo post-mitotic	0.0894	-0.04858	0.34049	-0.08108	0.32464
+P14	Ash1l+/-	all	Oligo pre-myelinated	-0.38493	-0.86787	0.03584	-0.6305	-0.27716
+P14	Ash1l+/-	all	Pericytes	0.03109	-0.0801	0.16189	-0.06953	0.14095
+P14	Ash1l+/-	all	VLMC	-0.48867	-0.7649	0.01339	-0.81266	-0.05503
+P14	Ash1l+/-	all	Vend	-0.11993	-0.32093	0.0525	-0.32078	0.11266
+P14	Kdm6b+/-	all	Astrocytes	0.5359	-0.67738	2.37808	-0.54454	1.7835
+P14	Kdm6b+/-	all	CA1-Subiculum PN	1.20056	1.05859	1.42635	0.91951	1.5316
+P14	Kdm6b+/-	all	Choroid Plexus	0.12851	-0.05376	0.27864	0.05159	0.20308
+P14	Kdm6b+/-	all	Claustrum	0.6823	0.48089	0.81962	0.5039	0.99303
+P14	Kdm6b+/-	all	Ependyma	-0.41794	-0.65801	-0.25228	-0.51807	-0.29945
+P14	Kdm6b+/-	all	Hippocampus	1.26632	-0.08781	2.44092	0.12311	1.79804
+P14	Kdm6b+/-	all	Int Lamp5	-0.38737	-0.63917	-0.1409	-0.61582	-0.1684
+P14	Kdm6b+/-	all	Int Pvalb	-0.21903	-0.51958	0.35522	-0.32419	-0.1467
+P14	Kdm6b+/-	all	Int Sncg (Vip)	0.19288	-0.02822	0.32026	0.07295	0.32167
+P14	Kdm6b+/-	all	Int Sst	-0.08138	-0.73551	0.33997	-0.34936	0.16526
+P14	Kdm6b+/-	all	Int Vip	0.62774	0.47304	0.68283	0.46725	0.77589
+P14	Kdm6b+/-	all	Layer I (Cajal-Retzius)	0.32684	-0.00329	0.68399	0.14575	0.47149
+P14	Kdm6b+/-	all	Layer II/III	-2.41967	-3.17928	-1.20673	-3.16734	-1.39867
+P14	Kdm6b+/-	all	Layer IV	-1.51045	-2.23321	0.06573	-2.14067	-0.97463
+P14	Kdm6b+/-	all	Layer V	-0.45676	-1.06262	0.27398	-0.69041	-0.24402
+P14	Kdm6b+/-	all	Layer V/VI ET	-1.30318	-1.61326	-1.06835	-1.47574	-1.00057
+P14	Kdm6b+/-	all	Layer V/VI NP	2.03906	1.11372	2.72161	1.55616	2.40374
+P14	Kdm6b+/-	all	Layer VI	-1.34992	-1.9301	-0.96127	-1.54307	-1.15322
+P14	Kdm6b+/-	all	Layer VI CThPN	-0.05561	-0.43589	0.42824	-0.78408	0.5016
+P14	Kdm6b+/-	all	Microglia	0.31937	-0.09089	1.05579	-0.16369	0.6263
+P14	Kdm6b+/-	all	OPCs	0.61097	-1.48787	1.93011	-0.06301	0.94046
+P14	Kdm6b+/-	all	Oligo post-mitotic	-0.07018	-0.90197	0.47381	-0.32498	0.1335
+P14	Kdm6b+/-	all	Oligo pre-myelinated	-0.32675	-1.38816	0.38954	-0.8152	0.07673
+P14	Kdm6b+/-	all	Pericytes	-0.01662	-0.11772	0.14179	-0.10331	0.10133
+P14	Kdm6b+/-	all	VLMC	0.89967	0.44095	1.68403	0.75328	1.13359
+P14	Kdm6b+/-	all	Vend	-0.21524	-0.52512	0.07844	-0.45226	-0.02532
+P14	Kmt5b+/-	direct	Astrocytes	0.22165	0.22165	0.22165	NA	NA
+P14	Kmt5b+/-	direct	CA1-Subiculum PN	0.60467	0.60467	0.60467	NA	NA
+P14	Kmt5b+/-	direct	Choroid Plexus	0.38108	0.38108	0.38108	NA	NA
+P14	Kmt5b+/-	direct	Claustrum	0.60398	0.60398	0.60398	NA	NA
+P14	Kmt5b+/-	direct	Ependyma	-0.21327	-0.21327	-0.21327	NA	NA
+P14	Kmt5b+/-	direct	Hippocampus	-0.15158	-0.15158	-0.15158	NA	NA
+P14	Kmt5b+/-	direct	Int Lamp5	0.40063	0.40063	0.40063	NA	NA
+P14	Kmt5b+/-	direct	Int Pvalb	-0.40068	-0.40068	-0.40068	NA	NA
+P14	Kmt5b+/-	direct	Int Sncg (Vip)	0.2903	0.2903	0.2903	NA	NA
+P14	Kmt5b+/-	direct	Int Sst	-0.86321	-0.86321	-0.86321	NA	NA
+P14	Kmt5b+/-	direct	Int Vip	0.65879	0.65879	0.65879	NA	NA
+P14	Kmt5b+/-	direct	Layer I (Cajal-Retzius)	0.05197	0.05197	0.05197	NA	NA
+P14	Kmt5b+/-	direct	Layer II/III	-2.38745	-2.38745	-2.38745	NA	NA
+P14	Kmt5b+/-	direct	Layer IV	-0.76272	-0.76272	-0.76272	NA	NA
+P14	Kmt5b+/-	direct	Layer V	0.63569	0.63569	0.63569	NA	NA
+P14	Kmt5b+/-	direct	Layer V/VI ET	-0.95514	-0.95514	-0.95514	NA	NA
+P14	Kmt5b+/-	direct	Layer V/VI NP	2.53894	2.53894	2.53894	NA	NA
+P14	Kmt5b+/-	direct	Layer VI	0.35001	0.35001	0.35001	NA	NA
+P14	Kmt5b+/-	direct	Layer VI CThPN	0.85045	0.85045	0.85045	NA	NA
+P14	Kmt5b+/-	direct	Microglia	1.05586	1.05586	1.05586	NA	NA
+P14	Kmt5b+/-	direct	OPCs	-3.62906	-3.62906	-3.62906	NA	NA
+P14	Kmt5b+/-	direct	Oligo post-mitotic	0.00842	0.00842	0.00842	NA	NA
+P14	Kmt5b+/-	direct	Oligo pre-myelinated	0.85928	0.85928	0.85928	NA	NA
+P14	Kmt5b+/-	direct	Pericytes	-0.20746	-0.20746	-0.20746	NA	NA
+P14	Kmt5b+/-	direct	VLMC	0.60738	0.60738	0.60738	NA	NA
+P14	Kmt5b+/-	direct	Vend	-0.5485	-0.5485	-0.5485	NA	NA
+P14	Kmt5b+/-	all	Astrocytes	0.701	-0.42731	2.40019	0.05264	1.11158
+P14	Kmt5b+/-	all	CA1-Subiculum PN	0.38708	-0.02106	0.82432	0.30504	0.64519
+P14	Kmt5b+/-	all	Choroid Plexus	-0.03603	-0.3527	0.09494	-0.07317	0.10471
+P14	Kmt5b+/-	all	Claustrum	0.2948	0.08548	0.41511	0.1541	0.531
+P14	Kmt5b+/-	all	Ependyma	0.15187	0.02872	0.43851	0.00758	0.23794
+P14	Kmt5b+/-	all	Hippocampus	-0.27216	-0.5988	0.18651	-0.6862	0.63965
+P14	Kmt5b+/-	all	Int Lamp5	-0.06416	-0.39745	0.16893	-0.18244	0.10944
+P14	Kmt5b+/-	all	Int Pvalb	-0.61908	-0.87265	-0.29394	-0.93645	-0.42356
+P14	Kmt5b+/-	all	Int Sncg (Vip)	0.10385	-0.06131	0.16018	0.01313	0.30137
+P14	Kmt5b+/-	all	Int Sst	-0.39014	-0.57537	-0.05673	-0.61443	-0.15429
+P14	Kmt5b+/-	all	Int Vip	0.22292	-0.12319	0.38965	0.17808	0.4154
+P14	Kmt5b+/-	all	Layer I (Cajal-Retzius)	0.61772	0.1254	1.0494	0.53618	0.66333
+P14	Kmt5b+/-	all	Layer II/III	-1.65414	-2.32606	-0.9611	-2.82599	-1.15887
+P14	Kmt5b+/-	all	Layer IV	-1.06003	-1.48184	-0.27506	-1.94576	-0.60965
+P14	Kmt5b+/-	all	Layer V	0.5757	0.35979	0.8538	0.2651	0.7399
+P14	Kmt5b+/-	all	Layer V/VI ET	-0.43326	-0.64815	-0.03517	-0.89534	-0.31514
+P14	Kmt5b+/-	all	Layer V/VI NP	0.62319	-0.79818	1.18618	0.51843	1.18612
+P14	Kmt5b+/-	all	Layer VI	-0.56744	-1.21932	-0.24692	-0.68781	-0.21867
+P14	Kmt5b+/-	all	Layer VI CThPN	0.82974	-0.12046	1.74517	0.01024	1.33071
+P14	Kmt5b+/-	all	Microglia	1.53159	0.91598	1.88123	0.74597	1.84307
+P14	Kmt5b+/-	all	OPCs	-1.09004	-1.87061	0.76178	-1.75147	-0.60555
+P14	Kmt5b+/-	all	Oligo post-mitotic	0.5011	0.265	0.88863	0.21769	0.77799
+P14	Kmt5b+/-	all	Oligo pre-myelinated	-0.52479	-1.6456	-0.0021	-0.75129	-0.12419
+P14	Kmt5b+/-	all	Pericytes	-0.16596	-0.23946	-0.07502	-0.25315	-0.06965
+P14	Kmt5b+/-	all	VLMC	0.34095	-0.12547	1.04105	0.03357	0.82978
+P14	Kmt5b+/-	all	Vend	-0.00431	-0.27468	0.40805	-0.1045	0.09495
+P14	Wac+/-	direct	Astrocytes	-3.9505	-3.9505	-3.9505	NA	NA
+P14	Wac+/-	direct	CA1-Subiculum PN	0.53238	0.53238	0.53238	NA	NA
+P14	Wac+/-	direct	Choroid Plexus	0.62207	0.62207	0.62207	NA	NA
+P14	Wac+/-	direct	Claustrum	0.64772	0.64772	0.64772	NA	NA
+P14	Wac+/-	direct	Ependyma	-0.04976	-0.04976	-0.04976	NA	NA
+P14	Wac+/-	direct	Hippocampus	1.44231	1.44231	1.44231	NA	NA
+P14	Wac+/-	direct	Int Lamp5	0.66791	0.66791	0.66791	NA	NA
+P14	Wac+/-	direct	Int Pvalb	0.40718	0.40718	0.40718	NA	NA
+P14	Wac+/-	direct	Int Sncg (Vip)	-0.29578	-0.29578	-0.29578	NA	NA
+P14	Wac+/-	direct	Int Sst	-1.20529	-1.20529	-1.20529	NA	NA
+P14	Wac+/-	direct	Int Vip	0.0468	0.0468	0.0468	NA	NA
+P14	Wac+/-	direct	Layer I (Cajal-Retzius)	-0.1025	-0.1025	-0.1025	NA	NA
+P14	Wac+/-	direct	Layer II/III	-0.25402	-0.25402	-0.25402	NA	NA
+P14	Wac+/-	direct	Layer IV	-0.16692	-0.16692	-0.16692	NA	NA
+P14	Wac+/-	direct	Layer V	0.44901	0.44901	0.44901	NA	NA
+P14	Wac+/-	direct	Layer V/VI ET	-0.8399	-0.8399	-0.8399	NA	NA
+P14	Wac+/-	direct	Layer V/VI NP	3.63074	3.63074	3.63074	NA	NA
+P14	Wac+/-	direct	Layer VI	1.495	1.495	1.495	NA	NA
+P14	Wac+/-	direct	Layer VI CThPN	0.20201	0.20201	0.20201	NA	NA
+P14	Wac+/-	direct	Microglia	-0.29438	-0.29438	-0.29438	NA	NA
+P14	Wac+/-	direct	OPCs	-3.35807	-3.35807	-3.35807	NA	NA
+P14	Wac+/-	direct	Oligo post-mitotic	0.13581	0.13581	0.13581	NA	NA
+P14	Wac+/-	direct	Oligo pre-myelinated	0.27615	0.27615	0.27615	NA	NA
+P14	Wac+/-	direct	Pericytes	-0.20932	-0.20932	-0.20932	NA	NA
+P14	Wac+/-	direct	VLMC	1.07439	1.07439	1.07439	NA	NA
+P14	Wac+/-	direct	Vend	-0.90304	-0.90304	-0.90304	NA	NA
+P14	Wac+/-	all	Astrocytes	-0.01622	-1.54293	2.80828	-0.54567	0.15514
+P14	Wac+/-	all	CA1-Subiculum PN	0.17516	-0.19756	0.63615	0.08358	0.46129
+P14	Wac+/-	all	Choroid Plexus	0.35214	0.17531	0.51388	0.32323	0.40568
+P14	Wac+/-	all	Claustrum	0.14279	-0.21004	0.40098	0.08729	0.39997
+P14	Wac+/-	all	Ependyma	0.07305	-0.08093	0.22719	-0.03428	0.15699
+P14	Wac+/-	all	Hippocampus	0.04193	-1.155	1.80936	-0.48659	0.41406
+P14	Wac+/-	all	Int Lamp5	0.13001	-0.23405	0.38316	0.02099	0.21033
+P14	Wac+/-	all	Int Pvalb	-0.16532	-0.57615	0.09476	-0.28614	-0.02148
+P14	Wac+/-	all	Int Sncg (Vip)	-0.12967	-0.30674	-0.00807	-0.23398	-0.05995
+P14	Wac+/-	all	Int Sst	-0.59997	-0.98899	-0.15847	-0.85559	-0.3843
+P14	Wac+/-	all	Int Vip	-0.04906	-0.21867	0.04934	-0.17898	0.02485
+P14	Wac+/-	all	Layer I (Cajal-Retzius)	0.23584	0.00522	0.48093	0.10778	0.33836
+P14	Wac+/-	all	Layer II/III	-1.40769	-2.30092	0.19979	-2.09101	-0.97884
+P14	Wac+/-	all	Layer IV	-0.24159	-1.03665	0.5262	-0.86921	0.13172
+P14	Wac+/-	all	Layer V	-0.33237	-0.88935	-0.07761	-0.48367	-0.10214
+P14	Wac+/-	all	Layer V/VI ET	-0.52784	-1.0558	0.027	-0.70051	-0.43406
+P14	Wac+/-	all	Layer V/VI NP	1.99651	0.89281	2.48023	1.71737	2.39502
+P14	Wac+/-	all	Layer VI	0.36358	-0.41186	0.58314	0.30361	0.56013
+P14	Wac+/-	all	Layer VI CThPN	-0.88001	-1.66361	-0.19346	-1.09996	-0.18367
+P14	Wac+/-	all	Microglia	0.1517	-0.30378	0.58815	-0.18579	0.62918
+P14	Wac+/-	all	OPCs	-0.81696	-1.43001	0.93996	-1.26014	-0.60763
+P14	Wac+/-	all	Oligo post-mitotic	0.29618	0.08729	0.43873	0.12084	0.45762
+P14	Wac+/-	all	Oligo pre-myelinated	0.22525	-0.06493	0.41886	0.06267	0.39669
+P14	Wac+/-	all	Pericytes	-0.16554	-0.36243	0.00478	-0.2172	-0.04305
+P14	Wac+/-	all	VLMC	1.68782	0.83067	2.14483	1.27311	1.79115
+P14	Wac+/-	all	Vend	-0.53973	-1.0897	-0.11056	-0.71093	-0.43478
+P14	Hnrnpu+/-	direct	Astrocytes	0.88837	-0.09847	1.88578	NA	NA
+P14	Hnrnpu+/-	direct	CA1-Subiculum PN	0.85475	0.78278	0.9668	NA	NA
+P14	Hnrnpu+/-	direct	Choroid Plexus	0.36611	0.27947	0.48123	NA	NA
+P14	Hnrnpu+/-	direct	Claustrum	0.24041	0.14887	0.34598	NA	NA
+P14	Hnrnpu+/-	direct	Ependyma	-0.07272	-0.09063	-0.06844	NA	NA
+P14	Hnrnpu+/-	direct	Hippocampus	-0.1108	-0.19239	0.15419	NA	NA
+P14	Hnrnpu+/-	direct	Int Lamp5	-0.69669	-0.76875	-0.64312	NA	NA
+P14	Hnrnpu+/-	direct	Int Pvalb	-0.0383	-0.13914	0.12791	NA	NA
+P14	Hnrnpu+/-	direct	Int Sncg (Vip)	0.08115	0.00175	0.15719	NA	NA
+P14	Hnrnpu+/-	direct	Int Sst	0.77371	0.52951	0.97622	NA	NA
+P14	Hnrnpu+/-	direct	Int Vip	-0.01303	-0.11972	0.09553	NA	NA
+P14	Hnrnpu+/-	direct	Layer I (Cajal-Retzius)	-0.07481	-0.13092	0.00177	NA	NA
+P14	Hnrnpu+/-	direct	Layer II/III	-4.04601	-4.41728	-3.77412	NA	NA
+P14	Hnrnpu+/-	direct	Layer IV	-0.99572	-1.30341	-0.73326	NA	NA
+P14	Hnrnpu+/-	direct	Layer V	-1.19665	-1.40726	-0.89117	NA	NA
+P14	Hnrnpu+/-	direct	Layer V/VI ET	-1.3726	-1.64705	-1.19557	NA	NA
+P14	Hnrnpu+/-	direct	Layer V/VI NP	0.06207	-0.27421	0.42576	NA	NA
+P14	Hnrnpu+/-	direct	Layer VI	-1.25332	-1.52799	-1.02351	NA	NA
+P14	Hnrnpu+/-	direct	Layer VI CThPN	0.42797	0.18927	0.64823	NA	NA
+P14	Hnrnpu+/-	direct	Microglia	1.96566	1.88898	2.12678	NA	NA
+P14	Hnrnpu+/-	direct	OPCs	3.02153	2.71511	3.26196	NA	NA
+P14	Hnrnpu+/-	direct	Oligo post-mitotic	0.58022	0.50519	0.64019	NA	NA
+P14	Hnrnpu+/-	direct	Oligo pre-myelinated	0.11712	-0.00098	0.21923	NA	NA
+P14	Hnrnpu+/-	direct	Pericytes	0.89382	0.71439	0.99717	NA	NA
+P14	Hnrnpu+/-	direct	VLMC	-1.44359	-1.60482	-1.26808	NA	NA
+P14	Hnrnpu+/-	direct	Vend	1.04133	0.96225	1.24872	NA	NA
+P14	Hnrnpu+/-	all	Astrocytes	1.14189	0.49262	1.85022	0.84111	1.67242
+P14	Hnrnpu+/-	all	CA1-Subiculum PN	0.66729	0.37137	0.84572	0.53698	0.83282
+P14	Hnrnpu+/-	all	Choroid Plexus	0.11284	-0.11509	0.26677	-0.01467	0.3162
+P14	Hnrnpu+/-	all	Claustrum	0.34533	0.12981	0.56971	0.18587	0.47526
+P14	Hnrnpu+/-	all	Ependyma	-0.30977	-0.45462	-0.23137	-0.37396	-0.2351
+P14	Hnrnpu+/-	all	Hippocampus	1.77873	1.06846	3.93721	0.23132	2.27075
+P14	Hnrnpu+/-	all	Int Lamp5	-0.7718	-1.02819	-0.49004	-0.84989	-0.57906
+P14	Hnrnpu+/-	all	Int Pvalb	-0.15415	-0.63476	0.25043	-0.46861	0.14725
+P14	Hnrnpu+/-	all	Int Sncg (Vip)	-0.07238	-0.11002	-0.03142	-0.14086	0.03051
+P14	Hnrnpu+/-	all	Int Sst	-0.09376	-0.40359	0.11195	-0.17737	0.10698
+P14	Hnrnpu+/-	all	Int Vip	0.24853	0.01385	0.49231	0.10978	0.32394
+P14	Hnrnpu+/-	all	Layer I (Cajal-Retzius)	-0.47196	-0.75605	-0.25907	-0.85241	-0.3479
+P14	Hnrnpu+/-	all	Layer II/III	-2.33248	-3.11849	-1.01224	-3.24137	-1.28899
+P14	Hnrnpu+/-	all	Layer IV	-0.3967	-1.49747	0.67203	-0.89434	0.14396
+P14	Hnrnpu+/-	all	Layer V	0.51185	0.05408	1.61611	-0.35888	0.86081
+P14	Hnrnpu+/-	all	Layer V/VI ET	-0.4267	-0.8244	0.17697	-0.55001	-0.19417
+P14	Hnrnpu+/-	all	Layer V/VI NP	0.72791	0.13958	1.4593	-0.41085	1.65886
+P14	Hnrnpu+/-	all	Layer VI	-0.38755	-0.90565	-0.05359	-0.87554	0.40354
+P14	Hnrnpu+/-	all	Layer VI CThPN	-0.32007	-1.14607	0.33261	-0.5283	0.10608
+P14	Hnrnpu+/-	all	Microglia	0.54026	-0.30073	0.73513	0.29691	0.89868
+P14	Hnrnpu+/-	all	OPCs	0.28885	-1.39081	1.29619	-0.06553	0.92786
+P14	Hnrnpu+/-	all	Oligo post-mitotic	-0.15806	-0.71641	0.23931	-0.29192	0.12124
+P14	Hnrnpu+/-	all	Oligo pre-myelinated	-0.04185	-0.44697	0.35657	-0.27903	0.05806
+P14	Hnrnpu+/-	all	Pericytes	0.25868	-0.04669	0.38643	0.18733	0.46075
+P14	Hnrnpu+/-	all	VLMC	-1.02443	-1.3671	-0.60526	-1.18998	-0.84002
+P14	Hnrnpu+/-	all	Vend	0.33948	-0.27047	0.72913	0.16942	0.91147
+P14	Cul3+/-	direct	Astrocytes	1.75482	1.05517	2.64257	NA	NA
+P14	Cul3+/-	direct	CA1-Subiculum PN	0.67503	0.58497	0.79064	NA	NA
+P14	Cul3+/-	direct	Choroid Plexus	0.66222	0.60185	0.72509	NA	NA
+P14	Cul3+/-	direct	Claustrum	1.24125	1.1724	1.30565	NA	NA
+P14	Cul3+/-	direct	Ependyma	-0.42676	-0.47813	-0.25062	NA	NA
+P14	Cul3+/-	direct	Hippocampus	2.04321	1.92691	2.27413	NA	NA
+P14	Cul3+/-	direct	Int Lamp5	-1.20174	-1.281	-1.12995	NA	NA
+P14	Cul3+/-	direct	Int Pvalb	-2.339	-2.49245	-2.1192	NA	NA
+P14	Cul3+/-	direct	Int Sncg (Vip)	-0.1934	-0.25814	-0.04284	NA	NA
+P14	Cul3+/-	direct	Int Sst	-0.14459	-0.26474	0.12244	NA	NA
+P14	Cul3+/-	direct	Int Vip	0.05079	-0.03775	0.13437	NA	NA
+P14	Cul3+/-	direct	Layer I (Cajal-Retzius)	0.0905	0.012	0.11164	NA	NA
+P14	Cul3+/-	direct	Layer II/III	-3.96662	-4.3281	-3.7238	NA	NA
+P14	Cul3+/-	direct	Layer IV	-4.35231	-4.85703	-4.03207	NA	NA
+P14	Cul3+/-	direct	Layer V	0.52128	0.24559	0.75737	NA	NA
+P14	Cul3+/-	direct	Layer V/VI ET	-0.49794	-0.71469	-0.29621	NA	NA
+P14	Cul3+/-	direct	Layer V/VI NP	1.90219	1.66267	2.48416	NA	NA
+P14	Cul3+/-	direct	Layer VI	0.35089	0.17107	0.65814	NA	NA
+P14	Cul3+/-	direct	Layer VI CThPN	1.2842	1.1187	1.48587	NA	NA
+P14	Cul3+/-	direct	Microglia	0.31298	0.05597	0.55134	NA	NA
+P14	Cul3+/-	direct	OPCs	2.29378	1.91336	2.62146	NA	NA
+P14	Cul3+/-	direct	Oligo post-mitotic	-0.0496	-0.17528	0.07263	NA	NA
+P14	Cul3+/-	direct	Oligo pre-myelinated	-0.04835	-0.12477	0.0291	NA	NA
+P14	Cul3+/-	direct	Pericytes	-0.08254	-0.1655	0.06073	NA	NA
+P14	Cul3+/-	direct	VLMC	0.22947	0.07843	0.43413	NA	NA
+P14	Cul3+/-	direct	Vend	-0.10976	-0.2708	-0.00236	NA	NA
+P14	Cul3+/-	all	Astrocytes	1.21887	0.57546	1.8626	0.5686	1.80094
+P14	Cul3+/-	all	CA1-Subiculum PN	0.26756	0.05753	0.45776	0.19863	0.48512
+P14	Cul3+/-	all	Choroid Plexus	0.15244	-0.02597	0.3424	0.05418	0.31972
+P14	Cul3+/-	all	Claustrum	0.88412	0.70833	0.99473	0.79486	1.10306
+P14	Cul3+/-	all	Ependyma	0.00755	-0.24563	0.15001	-0.08612	0.12
+P14	Cul3+/-	all	Hippocampus	0.1297	-0.49329	0.91399	-0.34401	1.02066
+P14	Cul3+/-	all	Int Lamp5	-0.32288	-0.54821	0.04252	-0.46283	-0.24071
+P14	Cul3+/-	all	Int Pvalb	-0.70967	-1.38407	-0.18617	-1.07876	-0.53217
+P14	Cul3+/-	all	Int Sncg (Vip)	0.09002	-0.02437	0.19595	-0.00739	0.24005
+P14	Cul3+/-	all	Int Sst	-0.54613	-0.76723	-0.25726	-0.66111	-0.45362
+P14	Cul3+/-	all	Int Vip	0.36427	0.19639	0.48969	0.21822	0.45402
+P14	Cul3+/-	all	Layer I (Cajal-Retzius)	-0.2805	-0.5063	-0.03994	-0.35568	-0.1746
+P14	Cul3+/-	all	Layer II/III	-1.75722	-2.54027	-1.03887	-2.50991	-1.24142
+P14	Cul3+/-	all	Layer IV	-0.40595	-1.50687	0.50447	-0.94179	-0.20321
+P14	Cul3+/-	all	Layer V	-0.05662	-0.36133	0.24045	-0.22688	0.13037
+P14	Cul3+/-	all	Layer V/VI ET	-0.79578	-1.33681	-0.31425	-1.01922	-0.68061
+P14	Cul3+/-	all	Layer V/VI NP	0.57055	-0.29957	1.09872	0.15582	0.93055
+P14	Cul3+/-	all	Layer VI	-0.4137	-0.87002	-0.16391	-0.54039	-0.09552
+P14	Cul3+/-	all	Layer VI CThPN	0.49914	-0.08914	1.3065	0.20174	0.94407
+P14	Cul3+/-	all	Microglia	0.9881	0.54601	1.21817	0.25534	1.31106
+P14	Cul3+/-	all	OPCs	-0.53681	-1.81994	0.70893	-0.84993	-0.09737
+P14	Cul3+/-	all	Oligo post-mitotic	0.64974	0.43276	0.96653	0.49384	0.84516
+P14	Cul3+/-	all	Oligo pre-myelinated	-0.49217	-0.98457	-0.26464	-0.98947	-0.17214
+P14	Cul3+/-	all	Pericytes	-0.13788	-0.3937	0.01442	-0.21807	-0.07121
+P14	Cul3+/-	all	VLMC	0.47338	0.17157	0.85951	0.23464	0.66038
+P14	Cul3+/-	all	Vend	0.15988	0.0018	0.39195	0.07291	0.30197
+P14	Trip12+/-	direct	Astrocytes	1.67362	1.67362	1.67362	NA	NA
+P14	Trip12+/-	direct	CA1-Subiculum PN	2.52955	2.52955	2.52955	NA	NA
+P14	Trip12+/-	direct	Choroid Plexus	0.50036	0.50036	0.50036	NA	NA
+P14	Trip12+/-	direct	Claustrum	0.24694	0.24694	0.24694	NA	NA
+P14	Trip12+/-	direct	Ependyma	-0.16363	-0.16363	-0.16363	NA	NA
+P14	Trip12+/-	direct	Hippocampus	4.84291	4.84291	4.84291	NA	NA
+P14	Trip12+/-	direct	Int Lamp5	-1.02315	-1.02315	-1.02315	NA	NA
+P14	Trip12+/-	direct	Int Pvalb	-1.86198	-1.86198	-1.86198	NA	NA
+P14	Trip12+/-	direct	Int Sncg (Vip)	0.03013	0.03013	0.03013	NA	NA
+P14	Trip12+/-	direct	Int Sst	0.26585	0.26585	0.26585	NA	NA
+P14	Trip12+/-	direct	Int Vip	0.55589	0.55589	0.55589	NA	NA
+P14	Trip12+/-	direct	Layer I (Cajal-Retzius)	-0.02067	-0.02067	-0.02067	NA	NA
+P14	Trip12+/-	direct	Layer II/III	-6.87022	-6.87022	-6.87022	NA	NA
+P14	Trip12+/-	direct	Layer IV	-4.73353	-4.73353	-4.73353	NA	NA
+P14	Trip12+/-	direct	Layer V	1.25772	1.25772	1.25772	NA	NA
+P14	Trip12+/-	direct	Layer V/VI ET	-0.866	-0.866	-0.866	NA	NA
+P14	Trip12+/-	direct	Layer V/VI NP	3.39326	3.39326	3.39326	NA	NA
+P14	Trip12+/-	direct	Layer VI	-2.45213	-2.45213	-2.45213	NA	NA
+P14	Trip12+/-	direct	Layer VI CThPN	-0.14586	-0.14586	-0.14586	NA	NA
+P14	Trip12+/-	direct	Microglia	0.61379	0.61379	0.61379	NA	NA
+P14	Trip12+/-	direct	OPCs	2.45395	2.45395	2.45395	NA	NA
+P14	Trip12+/-	direct	Oligo post-mitotic	0.0904	0.0904	0.0904	NA	NA
+P14	Trip12+/-	direct	Oligo pre-myelinated	-0.69115	-0.69115	-0.69115	NA	NA
+P14	Trip12+/-	direct	Pericytes	0.28592	0.28592	0.28592	NA	NA
+P14	Trip12+/-	direct	VLMC	-0.1081	-0.1081	-0.1081	NA	NA
+P14	Trip12+/-	direct	Vend	0.19613	0.19613	0.19613	NA	NA
+P14	Trip12+/-	all	Astrocytes	-1.06427	-2.1462	-0.25582	-1.39656	-0.42026
+P14	Trip12+/-	all	CA1-Subiculum PN	1.51325	1.06939	1.82322	1.36539	1.8421
+P14	Trip12+/-	all	Choroid Plexus	0.1127	-0.01985	0.3881	-0.01677	0.33822
+P14	Trip12+/-	all	Claustrum	0.3325	0.18802	0.41982	0.13773	0.44871
+P14	Trip12+/-	all	Ependyma	-0.2062	-0.31184	-0.07767	-0.25111	-0.1355
+P14	Trip12+/-	all	Hippocampus	2.19609	1.2349	3.15337	1.75247	3.35588
+P14	Trip12+/-	all	Int Lamp5	-0.03235	-0.20744	0.25727	-0.13691	0.12144
+P14	Trip12+/-	all	Int Pvalb	-0.03127	-0.65677	0.52487	-0.47742	0.35259
+P14	Trip12+/-	all	Int Sncg (Vip)	0.10389	0.05713	0.17038	-0.01165	0.27361
+P14	Trip12+/-	all	Int Sst	-0.31818	-0.51741	-0.00537	-0.44708	-0.18804
+P14	Trip12+/-	all	Int Vip	0.81646	0.72598	0.92955	0.71974	0.87918
+P14	Trip12+/-	all	Layer I (Cajal-Retzius)	-0.3859	-0.66968	-0.17642	-0.49962	-0.19491
+P14	Trip12+/-	all	Layer II/III	-1.24988	-2.56711	0.86977	-2.80847	-0.53794
+P14	Trip12+/-	all	Layer IV	-0.29147	-0.79021	1.21663	-0.91954	0.09371
+P14	Trip12+/-	all	Layer V	0.65591	-0.2448	1.27587	0.27018	1.07248
+P14	Trip12+/-	all	Layer V/VI ET	-1.0676	-1.49722	-0.70105	-1.22405	-0.83242
+P14	Trip12+/-	all	Layer V/VI NP	0.96597	0.06388	1.62732	0.71067	1.60539
+P14	Trip12+/-	all	Layer VI	-0.95034	-1.32034	-0.32706	-1.29022	-0.85533
+P14	Trip12+/-	all	Layer VI CThPN	-0.84335	-1.308	0.34036	-1.15558	-0.19186
+P14	Trip12+/-	all	Microglia	0.96283	0.48688	1.18895	0.62975	1.46642
+P14	Trip12+/-	all	OPCs	0.06915	-0.87799	0.9612	-0.34176	0.65263
+P14	Trip12+/-	all	Oligo post-mitotic	-0.17441	-0.46017	0.13803	-0.31273	-0.04765
+P14	Trip12+/-	all	Oligo pre-myelinated	-0.67904	-0.91583	-0.52644	-0.91985	-0.56833
+P14	Trip12+/-	all	Pericytes	0.18266	0.00291	0.37559	0.04055	0.39424
+P14	Trip12+/-	all	VLMC	-0.64991	-0.969	-0.27369	-1.01119	-0.26324
+P14	Trip12+/-	all	Vend	0.03276	-0.24529	0.7507	-0.24685	0.25726
+P14	Usp7+/-	direct	Astrocytes	1.20994	0.22807	2.21231	NA	NA
+P14	Usp7+/-	direct	CA1-Subiculum PN	0.504	0.4485	0.54693	NA	NA
+P14	Usp7+/-	direct	Choroid Plexus	-0.11403	-0.15362	-0.05454	NA	NA
+P14	Usp7+/-	direct	Claustrum	-0.1063	-0.20145	-0.05218	NA	NA
+P14	Usp7+/-	direct	Ependyma	-0.3074	-0.33713	-0.27317	NA	NA
+P14	Usp7+/-	direct	Hippocampus	0.32787	0.25434	0.56047	NA	NA
+P14	Usp7+/-	direct	Int Lamp5	0.14464	0.02648	0.15338	NA	NA
+P14	Usp7+/-	direct	Int Pvalb	0.54986	0.43374	0.7517	NA	NA
+P14	Usp7+/-	direct	Int Sncg (Vip)	-0.18238	-0.27329	-0.11239	NA	NA
+P14	Usp7+/-	direct	Int Sst	-0.01689	-0.30958	0.26128	NA	NA
+P14	Usp7+/-	direct	Int Vip	0.51034	0.44475	0.60864	NA	NA
+P14	Usp7+/-	direct	Layer I (Cajal-Retzius)	-0.35205	-0.43156	-0.33126	NA	NA
+P14	Usp7+/-	direct	Layer II/III	-5.28829	-5.40325	-5.08061	NA	NA
+P14	Usp7+/-	direct	Layer IV	-0.59135	-1.02488	-0.22321	NA	NA
+P14	Usp7+/-	direct	Layer V	-1.43474	-1.64598	-1.12989	NA	NA
+P14	Usp7+/-	direct	Layer V/VI ET	-1.36744	-1.59709	-1.1456	NA	NA
+P14	Usp7+/-	direct	Layer V/VI NP	-1.12154	-1.38109	-0.85989	NA	NA
+P14	Usp7+/-	direct	Layer VI	-0.86968	-1.03212	-0.52764	NA	NA
+P14	Usp7+/-	direct	Layer VI CThPN	1.15665	0.76102	1.55157	NA	NA
+P14	Usp7+/-	direct	Microglia	2.44535	2.19075	2.52353	NA	NA
+P14	Usp7+/-	direct	OPCs	3.49648	3.20583	3.89039	NA	NA
+P14	Usp7+/-	direct	Oligo post-mitotic	0.80091	0.44831	0.96653	NA	NA
+P14	Usp7+/-	direct	Oligo pre-myelinated	0.17067	0.02023	0.31835	NA	NA
+P14	Usp7+/-	direct	Pericytes	0.73419	0.54055	0.82334	NA	NA
+P14	Usp7+/-	direct	VLMC	-0.0943	-0.17899	0.18093	NA	NA
+P14	Usp7+/-	direct	Vend	-0.20452	-0.33915	-0.06542	NA	NA
+P14	Usp7+/-	all	Astrocytes	1.17573	0.26275	1.97004	0.67096	1.8494
+P14	Usp7+/-	all	CA1-Subiculum PN	0.28308	0.07314	0.42205	0.1253	0.41821
+P14	Usp7+/-	all	Choroid Plexus	0.25613	-0.21173	0.49117	0.14487	0.36053
+P14	Usp7+/-	all	Claustrum	0.53397	0.27525	0.89265	0.41843	0.7008
+P14	Usp7+/-	all	Ependyma	-0.6547	-0.8268	-0.3853	-0.77322	-0.46837
+P14	Usp7+/-	all	Hippocampus	-0.72214	-1.43645	0.27582	-1.39522	0.47767
+P14	Usp7+/-	all	Int Lamp5	-0.406	-0.84349	-0.15485	-0.53032	-0.20454
+P14	Usp7+/-	all	Int Pvalb	-0.10065	-0.68752	0.87307	-0.45906	0.35688
+P14	Usp7+/-	all	Int Sncg (Vip)	-0.32228	-0.40002	-0.19134	-0.4141	-0.16502
+P14	Usp7+/-	all	Int Sst	-0.60837	-1.07415	-0.12888	-0.78483	-0.21466
+P14	Usp7+/-	all	Int Vip	0.58545	0.47947	0.69844	0.48857	0.65752
+P14	Usp7+/-	all	Layer I (Cajal-Retzius)	-0.68744	-0.97809	-0.47546	-0.7579	-0.46827
+P14	Usp7+/-	all	Layer II/III	-0.72961	-1.86525	1.27526	-1.59288	-0.10525
+P14	Usp7+/-	all	Layer IV	-1.81476	-2.81228	-0.53445	-2.76604	-1.12243
+P14	Usp7+/-	all	Layer V	-0.19674	-0.58581	0.18244	-0.65899	0.07766
+P14	Usp7+/-	all	Layer V/VI ET	-0.74103	-0.99366	-0.40616	-1.13099	-0.28637
+P14	Usp7+/-	all	Layer V/VI NP	1.00055	0.12709	1.89518	0.6581	1.38049
+P14	Usp7+/-	all	Layer VI	-0.14518	-0.57764	0.32653	-0.40866	0.01954
+P14	Usp7+/-	all	Layer VI CThPN	0.04873	-0.69783	0.98608	-0.27252	0.36927
+P14	Usp7+/-	all	Microglia	1.73235	1.45299	1.95992	1.35913	2.05665
+P14	Usp7+/-	all	OPCs	1.47726	0.12621	2.75599	0.63664	2.7421
+P14	Usp7+/-	all	Oligo post-mitotic	0.50538	-0.23597	1.05995	0.32264	1.01003
+P14	Usp7+/-	all	Oligo pre-myelinated	-0.01763	-0.69265	0.65043	-0.33564	0.30738
+P14	Usp7+/-	all	Pericytes	0.25606	0.11648	0.37408	0.11418	0.33166
+P14	Usp7+/-	all	VLMC	-0.68879	-0.90369	-0.48302	-0.86671	-0.51204
+P14	Usp7+/-	all	Vend	-0.01935	-0.22105	0.15555	-0.10747	0.09513
+P14	Bckdk-/-	direct	Astrocytes	2.64762	0.92791	4.76417	NA	NA
+P14	Bckdk-/-	direct	CA1-Subiculum PN	0.04497	-0.26995	0.30083	NA	NA
+P14	Bckdk-/-	direct	Choroid Plexus	0.08717	-0.38776	0.6717	NA	NA
+P14	Bckdk-/-	direct	Claustrum	0.92021	0.20656	1.50004	NA	NA
+P14	Bckdk-/-	direct	Ependyma	0.47904	0.44708	0.50501	NA	NA
+P14	Bckdk-/-	direct	Hippocampus	0.94349	-2.50266	3.74349	NA	NA
+P14	Bckdk-/-	direct	Int Lamp5	0.39995	-0.29487	0.9645	NA	NA
+P14	Bckdk-/-	direct	Int Pvalb	0.00388	-0.28814	0.36329	NA	NA
+P14	Bckdk-/-	direct	Int Sncg (Vip)	-0.33785	-0.40364	-0.27681	NA	NA
+P14	Bckdk-/-	direct	Int Sst	-0.16113	-0.76453	0.32914	NA	NA
+P14	Bckdk-/-	direct	Int Vip	0.07904	-0.07622	0.27012	NA	NA
+P14	Bckdk-/-	direct	Layer I (Cajal-Retzius)	0.00395	-0.10885	0.09534	NA	NA
+P14	Bckdk-/-	direct	Layer II/III	1.33963	0.83821	1.95676	NA	NA
+P14	Bckdk-/-	direct	Layer IV	0.43596	0.02326	0.77128	NA	NA
+P14	Bckdk-/-	direct	Layer V	0.60428	0.2156	1.08266	NA	NA
+P14	Bckdk-/-	direct	Layer V/VI ET	-0.31942	-1.25762	0.83529	NA	NA
+P14	Bckdk-/-	direct	Layer V/VI NP	0.74995	0.63984	1.01457	NA	NA
+P14	Bckdk-/-	direct	Layer VI	-0.29814	-0.61622	0.09334	NA	NA
+P14	Bckdk-/-	direct	Layer VI CThPN	-2.02203	-2.743	-1.43625	NA	NA
+P14	Bckdk-/-	direct	Microglia	-1.79538	-2.19407	-1.47144	NA	NA
+P14	Bckdk-/-	direct	OPCs	-2.65226	-3.54653	-1.55163	NA	NA
+P14	Bckdk-/-	direct	Oligo post-mitotic	-0.79668	-1.3613	-0.33793	NA	NA
+P14	Bckdk-/-	direct	Oligo pre-myelinated	-1.87129	-2.36434	-1.47068	NA	NA
+P14	Bckdk-/-	direct	Pericytes	-0.29264	-0.5194	-0.01355	NA	NA
+P14	Bckdk-/-	direct	VLMC	1.14739	0.95047	1.35691	NA	NA
+P14	Bckdk-/-	direct	Vend	0.66029	0.02956	1.43657	NA	NA
+P14	Bckdk-/-	all	Astrocytes	0.74229	-0.23917	1.79	0.47635	1.44905
+P14	Bckdk-/-	all	CA1-Subiculum PN	0.95068	0.52811	1.33397	0.76358	1.08513
+P14	Bckdk-/-	all	Choroid Plexus	0.60967	0.40664	0.94691	0.52081	0.67493
+P14	Bckdk-/-	all	Claustrum	0.92734	0.7045	1.13025	0.8807	0.9772
+P14	Bckdk-/-	all	Ependyma	0.28725	0.18551	0.4666	0.23873	0.34525
+P14	Bckdk-/-	all	Hippocampus	2.4544	1.84564	3.7268	1.45127	2.83254
+P14	Bckdk-/-	all	Int Lamp5	0.2643	0.02148	0.48045	0.18963	0.32799
+P14	Bckdk-/-	all	Int Pvalb	-0.4369	-0.77192	0.14113	-0.58985	-0.24017
+P14	Bckdk-/-	all	Int Sncg (Vip)	-0.12427	-0.26183	-0.02743	-0.32613	-0.00536
+P14	Bckdk-/-	all	Int Sst	-0.22312	-0.57481	0.26551	-0.29577	-0.00673
+P14	Bckdk-/-	all	Int Vip	0.19134	0.11087	0.30321	0.07897	0.29278
+P14	Bckdk-/-	all	Layer I (Cajal-Retzius)	-0.0447	-0.31059	0.17402	-0.1459	0.06431
+P14	Bckdk-/-	all	Layer II/III	-1.57749	-2.73389	0.15552	-2.51571	-0.57491
+P14	Bckdk-/-	all	Layer IV	-1.1757	-1.86664	-0.26664	-1.50865	-0.67114
+P14	Bckdk-/-	all	Layer V	-0.39504	-0.73887	0.00016	-0.57109	-0.08095
+P14	Bckdk-/-	all	Layer V/VI ET	-0.80373	-1.21817	-0.52674	-1.05715	-0.65644
+P14	Bckdk-/-	all	Layer V/VI NP	2.79189	2.15473	3.40171	2.46203	3.07945
+P14	Bckdk-/-	all	Layer VI	-0.19653	-0.58318	-0.01471	-0.33748	-0.10655
+P14	Bckdk-/-	all	Layer VI CThPN	-1.11392	-2.03084	-0.70735	-1.61134	-0.57094
+P14	Bckdk-/-	all	Microglia	-0.68965	-1.26758	-0.31895	-0.8468	-0.66614
+P14	Bckdk-/-	all	OPCs	-1.4855	-2.07079	-0.53112	-1.92988	-1.02498
+P14	Bckdk-/-	all	Oligo post-mitotic	-0.89378	-1.08379	-0.7892	-0.99457	-0.78979
+P14	Bckdk-/-	all	Oligo pre-myelinated	-1.30444	-1.47918	-1.073	-1.46896	-1.2002
+P14	Bckdk-/-	all	Pericytes	0.05939	-0.17867	0.24055	-0.04041	0.15135
+P14	Bckdk-/-	all	VLMC	0.95139	0.2831	1.92781	0.7104	1.4267
+P14	Bckdk-/-	all	Vend	0.23482	-0.14938	0.71805	-0.01025	0.49437
+P14	Ptchd1-/y	all	Astrocytes	0.38095	-0.08101	1.04526	-0.18923	1.20202
+P14	Ptchd1-/y	all	CA1-Subiculum PN	0.54321	0.21032	0.88073	0.47745	0.62188
+P14	Ptchd1-/y	all	Choroid Plexus	0.50651	0.32594	0.72251	0.40609	0.61709
+P14	Ptchd1-/y	all	Claustrum	-0.35557	-0.48783	-0.16472	-0.53395	-0.16825
+P14	Ptchd1-/y	all	Ependyma	-0.35311	-0.47117	-0.22214	-0.44278	-0.26263
+P14	Ptchd1-/y	all	Hippocampus	1.28029	0.78787	1.85551	0.76447	1.83771
+P14	Ptchd1-/y	all	Int Lamp5	0.39689	-0.21467	0.94069	0.23756	0.57531
+P14	Ptchd1-/y	all	Int Pvalb	0.21755	-0.04216	0.53112	-0.10587	0.36423
+P14	Ptchd1-/y	all	Int Sncg (Vip)	-0.21384	-0.297	-0.14484	-0.27966	-0.17513
+P14	Ptchd1-/y	all	Int Sst	0.01452	-0.15821	0.27641	-0.24669	0.40708
+P14	Ptchd1-/y	all	Int Vip	0.47334	0.26597	0.71789	0.35814	0.60923
+P14	Ptchd1-/y	all	Layer I (Cajal-Retzius)	-0.18868	-0.40546	-0.00068	-0.34043	0.01259
+P14	Ptchd1-/y	all	Layer II/III	-0.62457	-1.33873	0.25417	-1.35549	-0.05284
+P14	Ptchd1-/y	all	Layer IV	0.57494	-1.11523	1.71313	-0.30125	1.06611
+P14	Ptchd1-/y	all	Layer V	0.25255	-0.26436	1.0634	-0.26921	0.71157
+P14	Ptchd1-/y	all	Layer V/VI ET	-0.94632	-1.4712	-0.60394	-1.14586	-0.67638
+P14	Ptchd1-/y	all	Layer V/VI NP	1.16135	-0.26209	2.72596	0.69005	1.30189
+P14	Ptchd1-/y	all	Layer VI	-0.17996	-0.88103	0.72099	-0.39792	0.16863
+P14	Ptchd1-/y	all	Layer VI CThPN	-0.9146	-1.29371	-0.42245	-1.14771	-0.48243
+P14	Ptchd1-/y	all	Microglia	0.70338	0.29066	1.06526	0.24	0.95808
+P14	Ptchd1-/y	all	OPCs	-0.01345	-0.82997	1.20979	-0.72572	1.2626
+P14	Ptchd1-/y	all	Oligo post-mitotic	-0.60563	-0.82787	-0.24263	-0.8801	-0.19974
+P14	Ptchd1-/y	all	Oligo pre-myelinated	-0.59759	-0.93358	-0.12248	-0.87538	-0.21349
+P14	Ptchd1-/y	all	Pericytes	0.12257	-0.03951	0.24855	0.05268	0.1849
+P14	Ptchd1-/y	all	VLMC	-1.72331	-2.34924	-1.33686	-1.87973	-1.49075
+P14	Ptchd1-/y	all	Vend	0.08858	-0.42297	0.33799	-0.07539	0.39557
