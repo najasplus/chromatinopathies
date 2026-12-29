@@ -1,8 +1,8 @@
-# 003B · Fewer recovered cells met the inhibitory marker rule in both Setd5 heterozygous samples
+# 003B · Historical prefix-level exploratory calculations — biological-unit gate blocked
 
-**Conditional exploratory analysis · 27 December 2026 · awaiting human review**
+**Current status: STOP — unverified biological units (30 December 2026).** The following calculations were executed on 27 December under v0.3 and are retained for transparency, not as verified fetal-sample results. [Amendment v0.4](protocol.md#14-amendment-v04--30-december-2026--post-outcome-review-correction) withdraws the execution exception. Throughout this historical report, W1/W2/H1/H2 and references to samples mean matrix prefix groups only; contrasts and means are descriptive at that level. They cannot establish animal-level effects. The published sample design motivated the grouping but cannot verify the crosswalk or independence.
 
-In the sorted E18.5 mouse cortical dataset, **22.72%** of recovered WT cells and **17.10%** of recovered heterozygous cells met the exclusive inhibitory marker rule, averaging the two samples in each group equally. Both heterozygous samples fell below both WT samples. The four comparisons reuse the same four samples.
+In the sorted E18.5 mouse cortical dataset, **22.72%** of recovered WT cells and **17.10%** of recovered heterozygous cells met the exclusive inhibitory marker rule, averaging the two prefix groups per genotype equally. Both heterozygous prefixes fell below both WT prefixes. The four comparisons reuse the same four prefixes.
 
 ![Coverage and sample fractions](results/composition.svg)
 
@@ -44,6 +44,6 @@ Across all cells, [differentiation, cycling and stress module](results/modules.t
 
 ## Interpretation and next test
 
-The composition observation motivates an independent check of H3 using separately identified animals and an orthogonal lineage measurement. H1, H2 and H4 remain unresolved. The normalized-only design excludes count modeling, Q, response ranking, candidate selection and Stages E–F. No animal-level significance or independent replication is claimed.
+The historical prefix-level composition observation motivates an independent check of H3 using separately identified animals and an orthogonal lineage measurement; it is not evidence of an animal-level effect. H1, H2 and H4 remain unresolved. The normalized-only design excludes count modeling, Q, response ranking, candidate selection and Stages E–F. No animal-level significance or independent replication is claimed.
 
 [Composition and all cross-comparisons](results/composition.tsv) · [QC](results/qc_summary.tsv) · [Measurement audit](results/matrix_audit.tsv) · [Evidence](provenance.md) · [Replay](README.md)

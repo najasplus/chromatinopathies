@@ -1,4 +1,4 @@
-"""Conditional normalized-only analysis. No inferred accession or litter order."""
+"""Normalized-only analysis; requires verified biological units and human review."""
 import csv
 import gzip
 import json
@@ -15,6 +15,7 @@ from fetch import CACHE
 SAMPLES = ("W1", "W2", "H1", "H2")
 NEURONS = ("excitatory", "inhibitory")
 OTHER = ("unknown", "ambiguous")
+VERIFIED_RESULTS = RESULTS / "verified"
 
 
 def prefixes(header):
@@ -27,11 +28,18 @@ def prefixes(header):
 
 
 def gate(settings, stats, summary):
-    if not (settings["assume_prefix_per_fetus"] and stats["lognormalize_compatible"]
-            and stats["fractional"] and stats["minimum"] >= 0
-            and stats["cells"] == settings["cells"] and stats["features"] == settings["features"]
-            and summary["candidate_bijections"] == 4 and summary["runs"] == 48):
-        raise ValueError("Conditional normalized analysis unsupported")
+    if not (summary.get("decision") == "PASS_verified_biological_units"
+            and summary.get("candidate_bijections") == 1
+            and summary.get("documented_animal_links") == 4
+            and summary.get("libraries") == 4
+            and summary.get("WT") == summary.get("Het") == 2
+            and summary.get("runs") == 48):
+        raise ValueError("STOP_unverified_biological_units: downstream analysis prohibited")
+    if not (stats.get("lognormalize_compatible") and stats.get("fractional")
+            and stats.get("minimum", -1) >= 0
+            and stats.get("cells") == settings["cells"]
+            and stats.get("features") == settings["features"]):
+        raise ValueError("Normalized analysis unsupported")
 
 
 def marker_hits(values, config):
@@ -107,7 +115,7 @@ def describe(labels, ids, modules, config):
                                          module=module, **contrasts(means)))
     for name, rows in [("qc_summary", qc), ("state_coverage", coverage),
                        ("composition", composition), ("modules", programs)]:
-        table(RESULTS / f"{name}.tsv", rows)
+        table(VERIFIED_RESULTS / f"{name}.tsv", rows)
     return eligible
 
 
@@ -122,7 +130,7 @@ def profiles(values, eligible):
 
 
 def effects(header, eligible):
-    with gzip.open(CACHE / "matrix", "rt") as source, (RESULTS / "effects.tsv").open("w") as out:
+    with gzip.open(CACHE / "matrix", "rt") as source, (VERIFIED_RESULTS / "effects.tsv").open("w") as out:
         rows = csv.reader(source)
         if next(rows) != header:
             raise ValueError("Column order changed")
@@ -147,7 +155,7 @@ def overlap(markers, ids, config):
     for state in dict.fromkeys(parents.get(c, c) for c in config["markers"]):
         pct = [100 * hits[state, s] / totals[s] for s in SAMPLES]
         rows.append(dict(state=state, **contrasts(pct)))
-    table(RESULTS / "posthoc_overlap.tsv", rows)
+    table(VERIFIED_RESULTS / "posthoc_overlap.tsv", rows)
 
 
 def main():
@@ -174,12 +182,13 @@ def main():
         for module, features in config["modules"].items():
             modules[module].append(fmean(values[g] for g in features))
     ids = prefixes(header)
+    VERIFIED_RESULTS.mkdir(parents=True, exist_ok=True)
     eligible = describe(labels, ids, modules, config)
     overlap(markers, ids, config)
     if not eligible:
         raise ValueError("No supported shared states")
     effects(header, eligible)
-    print("Conditional sample analysis, peak KiB", resource.getrusage(0).ru_maxrss)
+    print("Verified-unit normalized analysis, peak KiB", resource.getrusage(0).ru_maxrss)
 
 
 if __name__ == "__main__":

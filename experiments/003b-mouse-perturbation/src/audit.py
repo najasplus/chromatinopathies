@@ -10,7 +10,7 @@ import re
 import resource
 import time
 
-from fetch import acquire, CACHE
+from fetch import acquire, CACHE, digest
 
 RESULTS = Path("results")
 
@@ -109,20 +109,75 @@ def scan(rows, probe, expected, capture=None):
 def candidate_maps(counts, records):
     # Even granting the apparent genotype tokens, suffixes are not a crosswalk.
     return [order for order in permutations(records)
-            if all(p.startswith(r["genotype"]) for p, r in zip(counts, order))]
+            if all(p.startswith(r["genotype"]) and r.get("prefix", "unresolved") in
+                   ("unresolved", p) for p, r in zip(counts, order))]
 
 
-def design_summary(counts, records):
+def reviewed_records(counts, records, review):
+    """Validate an explicit crosswalk, not a permutation inferred from genotype."""
+    if not isinstance(review, dict) or review.get("human_approved") is not True or review.get("independence_verified") is not True:
+        raise ValueError("Missing human approval or independent unit verification")
+    for field in ("approved_by", "approved_on", "independence_verified_by", "independence_verified_on"):
+        if not isinstance(review.get(field), str) or not review[field].strip():
+            raise ValueError("Missing review provenance")
+    rows = review.get("mapping")
+    if not isinstance(rows, list) or len(rows) != len(records) or any(not isinstance(r, dict) for r in rows):
+        raise ValueError("Incomplete mapping")
+    for row in rows:
+        for field in ("prefix", "gsm", "fetus_id", "genotype"):
+            if not isinstance(row.get(field), str) or not row[field].strip() or row[field].strip().lower() in {"unknown", "unresolved", "ambiguous", "na", "n/a"}:
+                raise ValueError("Incomplete or ambiguous mapping")
+        if row.get("unit_type") != "individual_fetus":
+            raise ValueError("Pooling or unknown unit type")
+    if ({r["prefix"] for r in rows} != set(counts) or
+            {r["gsm"] for r in rows} != {r["gsm"] for r in records} or
+            len({r["fetus_id"] for r in rows}) != len(records)):
+        raise ValueError("Mapping must be a bijection of prefixes, libraries and distinct fetuses")
+    by_gsm = {r["gsm"]: r for r in rows}
+    linked = []
+    for record in records:
+        row = by_gsm[record["gsm"]]
+        if row["genotype"] != record["genotype"] or not row["prefix"].startswith(record["genotype"]):
+            raise ValueError("Mapping genotype disagrees with source labels")
+        linked.append(dict(record, prefix=row["prefix"], animal_or_pool=row["fetus_id"]))
+    return linked
+
+
+def load_review():
+    """Require locally retained, hash-pinned evidence and explicit human attestations.
+
+    Hashes establish evidence identity, not its biological truth. Reviewers must
+    independently verify unit independence from source records, not prefix counts.
+    """
+    path = CACHE / "unit_review.json"
+    if not path.exists():
+        return None
+    review = json.loads(path.read_text())
+    if not isinstance(review, dict) or review.get("matrix_sha256") != digest(CACHE / "matrix"):
+        raise ValueError("Review does not identify this matrix")
+    for field in ("mapping_evidence", "independence_evidence"):
+        evidence = review.get(field)
+        if not isinstance(evidence, dict) or any(not isinstance(evidence.get(k), str) or not evidence[k].strip() for k in ("path", "sha256", "reference")):
+            raise ValueError("Missing review evidence")
+        source = (CACHE / evidence["path"]).resolve()
+        if not source.is_relative_to(CACHE.resolve()) or source == path.resolve() or source == (CACHE / "matrix").resolve():
+            raise ValueError("Evidence must be a separate local source record")
+        if digest(source) != evidence["sha256"]:
+            raise ValueError("Review evidence hash mismatch")
+    return review
+
+
+def design_summary(counts, records, review=None):
+    if review is not None:
+        records = reviewed_records(counts, records, review)
     groups = Counter(r["genotype"] for r in records)
     maps = candidate_maps(counts, records)
     linked = {r["animal_or_pool"] for r in records if r["animal_or_pool"] != "unknown"}
-    if len(maps) != 1 or len(linked) != len(records):
-        decision = "STOP_unverified_biological_units"
-    else:
-        decision = "REVIEW_units_and_confounding"
+    passed = review is not None and len(maps) == 1 and len(linked) == len(records)
     return dict(libraries=len(records), runs=sum(r["runs"] for r in records),
                 WT=groups["WT"], Het=groups["Het"], candidate_bijections=len(maps),
-                documented_animal_links=len(linked), decision=decision)
+                documented_animal_links=len(linked),
+                decision="PASS_verified_biological_units" if passed else "STOP_unverified_biological_units")
 
 
 def main(capture=None):
@@ -133,7 +188,15 @@ def main(capture=None):
         raise ValueError("Unexpected design")
     with gzip.open(CACHE / "matrix", "rt", newline="") as f:
         counts, stats = scan(csv.reader(f, strict=True), config["probe_rows"], config["libraries"], capture)
-    summary = design_summary(counts, records)
+    try:
+        review = load_review()
+        summary = design_summary(counts, records, review)
+        if review is not None:
+            records = reviewed_records(counts, records, review)
+    except (ValueError, KeyError, TypeError, OSError):
+        # Do not publish identifiers or an invalid review's contents.
+        print("Invalid unit review: biological-unit gate remains STOP", flush=True)
+        summary = design_summary(counts, records)
     for record in records:
         record["candidate_prefixes"] = ",".join(sorted(
             p for p in counts if p.startswith(record["genotype"])))

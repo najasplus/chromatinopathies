@@ -1,16 +1,16 @@
 """Draw the coverage and recovered composition panel from the released tables."""
 import csv
-from normalized import RESULTS, SAMPLES
+from normalized import RESULTS, SAMPLES, VERIFIED_RESULTS
 
 
-def read(name):
-    with (RESULTS / f"{name}.tsv").open() as f:
+def read(name, directory=RESULTS):
+    with (directory / f"{name}.tsv").open() as f:
         return list(csv.DictReader(f, delimiter="\t"))
 
 
 def draw():
-    counts = [r for r in read("state_coverage") if r["resolution"] == "broad"]
-    fractions = {r["state"]: r for r in read("composition") if r["denominator"] == "all"}
+    counts = [r for r in read("state_coverage", VERIFIED_RESULTS) if r["resolution"] == "broad"]
+    fractions = {r["state"]: r for r in read("composition", VERIFIED_RESULTS) if r["denominator"] == "all"}
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420">',
              '<rect width="920" height="420" fill="white"/>',
              '<g font-family="sans-serif" fill="#192d41" font-size="15">']
@@ -19,7 +19,7 @@ def draw():
         parts.append(f'<text x="{x}" y="{y}" {style}>{value}</text>')
 
     label(22, 34, "Recovered cortical cells by marker group", 'font-size="23" font-weight="bold"')
-    label(22, 61, "GSE120960   /   E18.5   /   6,562 retained cells   /   two presumed fetuses per genotype")
+    label(22, 61, "GSE120960   /   E18.5   /   6,562 retained cells   /   two reviewed fetal units per genotype")
     label(22, 102, "Marker group")
     label(618, 102, "Het − WT (percentage points)")
     for i, sample in enumerate(SAMPLES):
@@ -42,7 +42,7 @@ def draw():
     parts.append('<path d="M719 110V362" stroke="#192d41"/>')
     label(22, 394, "Cells · % of sample. Darker shading indicates more cells. Differences weight each sample equally.")
     parts.append("</g></svg>")
-    (RESULTS / "composition.svg").write_text("\n".join(parts) + "\n")
+    (VERIFIED_RESULTS / "composition.svg").write_text("\n".join(parts) + "\n")
 
 
 if __name__ == "__main__":

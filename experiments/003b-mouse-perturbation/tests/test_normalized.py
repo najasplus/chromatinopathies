@@ -1,6 +1,9 @@
 import json
 from pathlib import Path
 import unittest
+from unittest.mock import patch
+
+import normalized
 
 from normalized import annotate, contrasts, delta, gate, prefixes, profiles, tier
 
@@ -25,6 +28,37 @@ class Normalized(unittest.TestCase):
             gate(CONFIG["conditional_normalized"], {"lognormalize_compatible": False}, {})
         with self.assertRaises(ValueError):
             prefixes(["", "WTa_X", "WTb_X", "WTc_X", "Hetd_X"])
+
+    def test_biological_unit_gate(self):
+        settings = CONFIG["conditional_normalized"]
+        stats = dict(lognormalize_compatible=True, fractional=1, minimum=0,
+                     cells=settings["cells"], features=settings["features"])
+        summary = dict(decision="PASS_verified_biological_units", candidate_bijections=1,
+                       documented_animal_links=4, libraries=4, WT=2, Het=2, runs=48)
+        gate(settings, stats, summary)
+        for changes in ({"decision": "STOP_unverified_biological_units"},
+                        {"candidate_bijections": 4}, {"documented_animal_links": 0},
+                        {"decision": "REVIEW_units_and_confounding"}, {"WT": 1}):
+            with self.subTest(changes=changes):
+                with self.assertRaisesRegex(ValueError, "STOP_unverified_biological_units"):
+                    gate(settings, stats, dict(summary, **changes))
+
+    def test_stop_prevents_downstream_execution(self):
+        settings = CONFIG["conditional_normalized"]
+        stats = dict(lognormalize_compatible=True, fractional=1, minimum=0,
+                     cells=settings["cells"], features=settings["features"])
+        summary = dict(decision="STOP_unverified_biological_units", candidate_bijections=4,
+                       documented_animal_links=0, libraries=4, WT=2, Het=2, runs=48)
+        for current in (summary, dict(summary, decision="PASS_verified_biological_units")):
+            with self.subTest(current=current):
+                with patch.object(normalized.audit, "main", return_value=(stats, current)), \
+                     patch.object(normalized, "describe") as describe, \
+                     patch.object(normalized, "overlap") as overlap, \
+                     patch.object(normalized, "effects") as effects:
+                    with self.assertRaisesRegex(ValueError, "STOP_unverified_biological_units"):
+                        normalized.main()
+                    for downstream in (describe, overlap, effects):
+                        downstream.assert_not_called()
 
     def test_equal_weight_and_same_sample_differences(self):
         groups = {"a": ("primary", [[0, 1], [2], [3], [4]]),
