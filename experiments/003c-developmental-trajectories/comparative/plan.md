@@ -1,0 +1,9 @@
+# Extending the 003C sample analysis to the other Mouseome models
+
+Exploratory extension after the Setd5 analysis. Pooled effects, article results and allocation are known. Reuse the cached labels, exact GEO matches and checks from the [sample follow-up](../followup/plan.md). Preserve its frozen endpoints, including Setd5 as a replay control. No new acquisition, trajectory inference or tests of significance.
+
+- Include every genotype. Emphasize Ash1l, Kdm6b and Kmt5b as histone modifiers. Show Wac and Hnrnpu as broader chromatin or transcription-associated genes. Present Cul3, Trip12, Usp7, Bckdk and Ptchd1 as contextual comparisons. Avoid assigning a clinical classification from this grouping.
+- E14.5 and P14 only for composition. For P4 report design using all portal samples and maintain the prior hold on biological interpretation. Preserve the full published labels. Highlight radial glia, cortical plate, intermediate progenitors and MGE interneurons at E14.5 and OPC, post-mitotic and pre-myelinating oligodendrocyte labels at P14.
+- For each mutant versus WT, compute pooled and equal-sample means, ranges, female and male contrasts, single-sample and single-multiplex deletion ranges on percentage points. Retain zero counts. Use male WT only for the male-only Ptchd1 comparison and mark unsupported strata unavailable.
+- Repeat direct and all-genotype additive adjustments for sex and multiplex. The latter uses all samples, including both sexes, assuming a common sex and multiplex effect. Check estimability and refit without each multiplex and each other genotype. Count failures separately. Keep the three-sample shared-multiplex threshold distinct from algebraic estimability.
+- Report whether the four E14.5 signs match Setd5 and whether any deletion changes them. Treat deletion ranges as sensitivity measures. Shared controls and dependent fractions preclude interpreting counts of concordant models as independent replication.
