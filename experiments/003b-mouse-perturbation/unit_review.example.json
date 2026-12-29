@@ -16,5 +16,13 @@
     "sha256": "",
     "reference": ""
   },
-  "mapping": []
+  "mapping": [
+    {
+      "prefix": "",
+      "gsm": "",
+      "fetus_id": "",
+      "genotype": "",
+      "unit_type": "individual_fetus"
+    }
+  ]
 }
