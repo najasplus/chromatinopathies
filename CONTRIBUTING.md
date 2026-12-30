@@ -7,7 +7,7 @@ Choose a scientific question, a claim to challenge or a result to check. Several
 1. Read the [programme](RESEARCH_PROGRAM.md), [roadmap](experiments/ROADMAP.md), [standards](RESEARCH_STANDARDS.md) and [public sharing concerns](READINESS.md). Choose a proposed challenge or an [open Issue](https://github.com/najasplus/chromatinopathies/issues). Some challenges are still drafts in Git. You can start with the linked brief alone.
 2. Decide whether you will audit feasibility, reproduce an estimate, test a new hypothesis or challenge a method. Read the relevant protocol, amendments and provenance. Record prior exposure. For a planned blind comparison, follow the procedure below before reading competing results.
 3. Fork or branch from current upstream main. Use a short name such as `plan/003d-reference`, `research/005a-switch` or `replication/001d-cohort`. Record your base SHA. An optional Issue comment can identify the scope and approach without reserving the question. Use the [issue templates](.github/ISSUE_TEMPLATE/) for new work. Propose a descriptive slug and coordinate a new ID with maintainers to avoid collisions.
-4. Start with a protocol and metadata or theoretical assumptions. Freeze the plan in a separate commit before outcomes. Run only the eligible stages. Submit one coherent PR against main for the contribution, including a plan alone or a documented stop when appropriate. Keep commits scoped, for example `001D: freeze paired cardiac contrast` and `001D: report coverage failure`. Reference related Issues without closing other investigators' work.
+4. Choose the [investigation lifecycle](#investigation-lifecycle) route. Use scoped commits and the [PR template](.github/pull_request_template.md). Reference related Issues without closing other investigators’ work.
 
 **Example from a clone of the upstream repository** (use the upstream remote name in a fork)
 
@@ -30,6 +30,45 @@ git rev-parse HEAD
 
 Use Issues for bounded questions and PRs for evidence and review. Discussions were disabled at the programme review. If enabled later, use them for debate and summarize consequential decisions in Git. Keep private concerns out of public threads. Maintainers can tag reviewed, rights-cleared snapshots as releases with limitations and credit.
 
+## Investigation lifecycle
+
+Use [scientific-investigation](.agents/skills/scientific-investigation/SKILL.md) to plan or execute and [scientific-review](.agents/skills/scientific-review/SKILL.md) to assess a submission. Both work as plain Markdown. The [standards](RESEARCH_STANDARDS.md) govern scientific claims. The states below describe workflow, per investigation and affected endpoint. They apply to new work. Retain historical evidence labels and unresolved gates on resumption.
+
+### Choose the route
+
+**Formal investigations**, including prospective replications, require separate protocol and results PRs against main. A plan alone is useful. A planning request authorizes no biological execution. Before approval, limit work to design, public metadata, literature, synthetic tests and disclosed feasibility exploration consistent with masking. Keep new target data and outcomes unseen. If screening itself tests the target, defer it too.
+
+**Exploration** can start without protocol approval within authorized scope, source permissions, budgets and existing gates. Inspect eligible public data, follow surprises and propose hypotheses freely. Use one exploration PR with a dated question, prior and new exposure, search space, selection and discarded paths, sources, commands or derivation, evidence, uncertainty and limits. Include a run record for computations. For feasibility give coverage and stop evidence, for theory give assumptions and counterexamples, for literature follow [literature-review](.agents/skills/literature-review/SKILL.md) and its audit procedure. For past work reconstruct what is known, mark gaps and date the reconstruction. Submit directly for results review proportionate to the claim. Never reopen a blocked analysis by renaming it exploration. Changes to a formal design follow the amendment route. Pursue validation in a new formal investigation on suitable independent evidence.
+
+### Reconstruct before acting
+
+Use the investigation directory relative to the repository as its stable ID. For a standalone literature review use the dated document path. Read its history on upstream main, open and closed PRs, reviews and responses, run logs, audit stops and later corrections. Reconcile each endpoint against the original design plus **all** merged amendments in order. Record the evidence links, current state, unresolved objections and next permitted action in the handoff. A README status is a hint. Missing, stale or conflicting evidence blocks the dependent action. Obtain clarification or submit a stop report. Never infer approval from a merge alone.
+
+**Review rule for every transition through review.** Require a separate methodological reviewer outside the investigation team and a [scoped decision](.agents/skills/scientific-review/references/review-template.md) on the final PR head. A separately conducted, attributable agent assessment can supply scientific criticism and a methodological verdict. An investigator posting a verdict under their own credentials cannot establish independent approval. Require verifiable reviewer provenance or stay pending. Request independent human review and retain all study-specific human gates. Require a separate human maintainer decision on that head before merge, linking the review and disposition of blockers. Owner integration authority alone cannot satisfy independent adjudication. Keep sensitive records private.
+
+- Preserve each verdict and append responses by finding ID with reasoning, changed paths and revision. REQUEST_CHANGES keeps the PR in review. Revise within scope and seek reassessment. Resolve every blocker with the reviewer. On **any** new head obtain renewed decisions, with full reassessment of material changes. Thread resolution alone closes nothing scientific.
+- Record PR URL, review permalink, full reviewed head SHA, merge UTC and resulting main SHA in the next record. Compare reviewed paths including config and manifest to their integrated versions. Verify the integrated commit is an ancestor of the run base, e.g. `git merge-base --is-ancestor "$integrated" "$base"`. Squash and rebase can change SHAs. Verify the PR association and content as well. Stop on mismatch or intervening material changes.
+- Use externally observable merge and review times alongside run logs and input receipts to check ordering. Disclose missing or inconsistent provenance and withhold prospective status if unsupported. Neither Git nor a timestamp proves absence of earlier exposure.
+
+### Formal transitions
+
+| From | Permitted action and evidence needed to advance | To |
+| --- | --- | --- |
+| New question | Record scope, rivals, disproof, prior knowledge, feasibility and independence plan in a unique package. Stop if unsafe. | PROPOSED |
+| PROPOSED | Open a design-only PR with [protocol](.agents/skills/scientific-investigation/references/protocol-template.md), manifest, sampling and config. Identify unknowns and hard stops. | PROTOCOL_UNDER_REVIEW |
+| PROTOCOL_UNDER_REVIEW | Apply the review rule, then verify merge to main. Freeze the integrated design permanently. | PROTOCOL_APPROVED |
+| PROTOCOL_APPROVED or AMENDMENT_APPROVED | Verify execution authority, applicable gates and ancestry. Branch from updated main, implement and test the approved version, start a dated [execution record](.agents/skills/scientific-investigation/references/execution-record-template.md). Stop before any ineligible stage. | EXECUTING |
+| EXECUTING or approved design needing change | Pause affected work immediately. Preserve the stop and prior outputs. Submit a separate [amendment](.agents/skills/scientific-investigation/references/amendment-template.md) PR with versioned replacements and cumulative comparison. | AMENDMENT_UNDER_REVIEW |
+| AMENDMENT_UNDER_REVIEW | Apply the review rule and verify merge. Recheck inherited gates before resuming. Approval of a change alone cannot clear a failed prerequisite. | AMENDMENT_APPROVED |
+| EXECUTING or documented stop | Open a distinct results PR with exact design chain, implementation, records, diagnostics, failures, deviations and bounded findings. Leave design files untouched. | RESULTS_UNDER_REVIEW |
+| RESULTS_UNDER_REVIEW | Apply the review rule to evidence and interpretation, then verify merge. Index the accepted record and retain all blockers. | ACCEPTED |
+
+Record the decision for each amendment in its PR and carry its permalink forward. A material change can affect eligibility, inputs, computation, interpretation or reportability, including bug fixes and cumulative small relaxations. If in doubt, pause and amend, even during results review. Resume with a new run record and fresh results review. For harmless spelling or layout changes use a linked erratum without replacing frozen bytes. Preserve accepted packages, review history and failed attempts. Link corrections or successor studies in both directions via the index.
+
+**Exceptions at any stage.** Record scope, date, reason, evidence and reopening criterion. BLOCKED follows a failed gate or blocked review. Return only to the last supported stage after documented resolution and required reassessment, or propose an amendment while the stop stands. INCOMPLETE marks interrupted work with a resume point and missing tasks. Reconstruct before continuing. Record REJECTED for explicit rejection, WITHDRAWN for author withdrawal and SUPERSEDED with a successor link. Close those versions and start a linked proposal for new work. Closing without explanation confers no decision. An accepted negative, incomplete or stop report leaves untested claims untested.
+
+See the [walkthrough and retrospective cases](research/lifecycle-cases.md) and [enforcement limits](.github/rulesets/README.md).
+
 ## Investigation package
 
 Keep existing study paths and historical files. The 001 series lives under `experiments/001-developmental-expression/`. Later studies use `experiments/<lowercase-id>-<slug>/`. The shared README holds the question and links to implementations. Add your own subdirectory, for example `experiments/005a-canalization/investigations/team-name-switch/`. Choose a unique, public-safe slug. Never replace another investigator's results.
@@ -37,7 +76,10 @@ Keep existing study paths and historical files. The 001 series lives under `expe
 ```text
 investigations/<team-or-handle>-<approach>/
   README.md           scope, issue, base SHA, status, commands and credit
-  protocol.md         frozen plan, decisions and amendment history
+  protocol.md         immutable approved design
+  manifest.*          input inventory and selection rules
+  amendments/A001.md  dated design change and versioned artifact links
+  runs/R001.md        execution record including failures
   config.*            sampling, thresholds, parameters and seeds
   provenance.md       sources, rights, hashes, resources and run history
   environment.*       pinned tools or lockfile
@@ -50,9 +92,11 @@ Adapt to the method. A proof may use derivations and counterexamples, a screen m
 
 ## Comparing independent investigations
 
-Agree on the target quantity, sign, eligibility, units, output schema, tolerances and comparison date before sharing predictions. Teams can independently freeze protocols and code in local Git, optionally post only a timestamped digest of a safe plan, then exchange frozen commits and signed-off summaries together. Public forks, Issues and PRs are visible. Keep interim work local if masking matters, including agent context. Never publish sensitive inputs or their identifying fingerprints. Record what each team saw and when, including shared code, AI prompts and prior reports. A digest alone cannot prove blinding.
+Agree on the target quantity, sign, eligibility, units, output schema, tolerances and comparison date before sharing predictions. Teams can independently draft protocols and code in local Git, optionally post only a timestamped digest of a safe plan, then exchange frozen commits and signed-off summaries together. Public forks, Issues and PRs are visible. Keep interim work local if masking matters, including agent context. Never publish sensitive inputs or their identifying fingerprints. Record what each team saw and when, including shared code, AI prompts and prior reports. A digest alone cannot prove blinding.
 
-After disclosure, compare inputs and exclusions first, then intermediate denominators, effect estimates, uncertainty and conclusions. Replay each implementation on a common permitted fixture. Publish a reconciliation table and preserve disagreements, including failures and unblinded follow-ups. Count shared datasets once when assessing biological support.
+For formal work, submit and merge reviewed designs before execution. If public review breaks masking, revise the masking plan or stop.
+
+After disclosure, compare inputs and exclusions first, then intermediate denominators, effect estimates, uncertainty and conclusions. Replay each implementation on a common permitted fixture. Publish a reconciliation table and preserve disagreements, including failures and unblinded follow-ups. Agreement between agents with common prompts, training material or sources may reflect shared bias. Count shared datasets once when assessing biological support.
 
 ## Research PR and credit
 
@@ -66,8 +110,9 @@ List contributors using agreed names or handles and roles such as conceptualizat
 Read AGENTS.md, RESEARCH_PROGRAM.md, RESEARCH_STANDARDS.md and CONTRIBUTING.md.
 Work on [ID] using [brief path or issue URL] from [base SHA]. Respect my
 masking plan [scope]. Identify prior exposure, competing hypotheses, units,
-access, costs and stop rules. Propose a discriminating test. Freeze a plan
-before outcomes. Use a new investigation directory and only authorized inputs.
+access, costs and stop rules. Propose a discriminating test. Reconstruct the current state and gates.
+For formal work submit a protocol PR and stop until reviewed, approved,
+merged and separately authorized to execute. Use a new investigation directory and only authorized inputs.
 Record commands, uncertainty, failures, negative results and AI assistance.
 Prepare a research PR for human review. Do not claim approval or merge.
 ```

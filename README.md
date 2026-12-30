@@ -18,7 +18,7 @@ This is a human-led, AI-assisted collaboration. Scientists, independent research
 | [001D · Cardiac expression replication](experiments/001-developmental-expression/001d/README.md) | Check whether independent fetal hearts support one paired comparison. |
 | [003E · Human neural perturbation](experiments/003e-human-neural-perturbation/README.md) | Audit which human organoid and cell models can be compared with mouse observations. |
 
-Start from a brief above or an [open Issue](https://github.com/najasplus/chromatinopathies/issues). Read the [roadmap](experiments/ROADMAP.md), [contributor guide](CONTRIBUTING.md) and [research standards](RESEARCH_STANDARDS.md). Work in your own branch or fork and submit a research PR. With Codex, Claude Code, a local model or another assistant, give it [AGENTS.md](AGENTS.md), the brief and the [starter prompt](CONTRIBUTING.md#starter-prompt). Humans remain responsible for evidence and interpretation.
+Start from a brief above or an [open Issue](https://github.com/najasplus/chromatinopathies/issues). Read the [roadmap](experiments/ROADMAP.md), [contributor guide](CONTRIBUTING.md) and [research standards](RESEARCH_STANDARDS.md). Work in your own branch or fork and follow the [formal or exploratory route](CONTRIBUTING.md#investigation-lifecycle). With Codex, Claude Code, a local model or another assistant, give it [AGENTS.md](AGENTS.md), the brief and the [starter prompt](CONTRIBUTING.md#starter-prompt). Humans remain responsible for evidence and interpretation.
 
 ## What the lab has measured
 

@@ -21,6 +21,6 @@ In [001B](../001b/findings.md), median donor pseudobulk expression was 371 versu
 
 ## Completion, limits and open questions
 
-Submit the cohort overlap and annotation audit, public-safe coverage, protocol freeze and resource ledger. If eligible, add reproducible code, pinned environment, commands, tests for pairing, duplicate specimens, CPM and missing features, aggregate contrasts, sensitivity figure and limitations. Stop for uncertain reuse, donor identity, label equivalence, age, denominator or pairing. A documented inability to replicate is complete even without counts.
+Submit the design, cohort overlap and annotation audit, public-safe feasibility coverage and resource budget in a [protocol PR](../../../CONTRIBUTING.md#investigation-lifecycle). After approval, merge and authorization, report the resource ledger and any stop in a separate results PR. If eligible, include reproducible code, pinned environment, commands, tests for pairing, duplicate specimens, CPM and missing features, aggregate contrasts, sensitivity figure and limitations. Stop for uncertain reuse, donor identity, label equivalence, age, denominator or pairing. A documented inability to replicate is complete even without counts.
 
 Start with a small metadata screen. Stream verified ranges or use authorized summaries within [shared limits](../../ROADMAP.md#shared-resource-limits). Do not fetch an oversized atlas. Can anatomical sampling explain the contrast? Is comparable exact-week nuclear material accessible independently of Cao?
