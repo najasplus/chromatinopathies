@@ -1,12 +1,16 @@
 # Default-branch integration protection
 
-[scientific-integrity-main.json](scientific-integrity-main.json) records the
-configuration of [repository ruleset 30901037](https://github.com/najasplus/chromatinopathies/rules/30901037).
+[scientific-integrity-main.json](scientific-integrity-main.json) proposes the
+single-maintainer policy for every PR targeting the default branch. Deployment
+requires separate owner authorization and verification of the controls below.
+
+[30901037-2026-12-30.json](30901037-2026-12-30.json) records the configuration
+observed for [repository ruleset 30901037](https://github.com/najasplus/chromatinopathies/rules/30901037).
 GitHub activated it on 30 December 2026 at 14:49:28 UTC. [PR #17](https://github.com/najasplus/chromatinopathies/pull/17)
 opened at 14:52:42 UTC to version it. **Do not import a second copy.** Editing or
 merging this file has no effect on GitHub settings.
 
-## Current review path
+## Existing protection and blocker
 
 Following [the advisory review](https://github.com/najasplus/chromatinopathies/pull/17#issuecomment-8226195006),
 we verified that the ruleset API and effective rules for main both showed one required approval,
@@ -22,21 +26,15 @@ The two fields omitted from the original snapshot are now explicit.
 unattributed Copilot PRs when the count is positive. It does not apply to
 owner-authored #17 merely because an agent assisted.
 
-GitHub's collaborator permission API returned a second user with write access,
-distinct from the author. Recheck permissions before relying on this route.
-The owner must confirm separate human control, availability and independence
-from the latest pusher. Have that eligible person review the final diff and
-submit a native approval. Verify GitHub counts it and all applicable rules
-pass. Write access alone proves neither human independence nor consent.
-If this route is unavailable, **leave the PR blocked**. A conflict-free diff,
-a top-level comment, another AI session under the same login or a bot standing
-in for a person cannot supply the missing human review.
+The project has one human maintainer. A collaborator's write access does
+not imply a commitment to maintain the repository or review PRs. No second
+maintainer is expected to supply approvals. **Leave #17 blocked** while the
+existing rule requires an unavailable approval. A top-level comment, another
+AI session under the same login or a bot cannot substitute for human review.
 
-## Proposed single-maintainer alternative — pending owner decision
+## Proposed single-maintainer policy — pending owner decision
 
-For a continuing sole-maintainer workflow, the only proposed edits to the
-pull request parameters are shown below. This would apply to every PR targeting
-the default branch. It is not a waiver for #17.
+The proposal changes only these two parameters across all default-branch PRs.
 
 | Parameter | Active | Proposed |
 | --- | --- | --- |
@@ -53,7 +51,8 @@ separate eligible reviewers are reliably available.
 1. Reserve upstream merge and administration for the human owner. Isolate owner
    sessions and tokens from agents. Use local work or isolated forks with no
    upstream write rights. A separate write login generally still permits merges.
-   Audit effective permissions, apps and tokens. This PR used an owner-connected
+   Check every collaborator's effective merge rights, apps and tokens. Resolve
+   any non-owner merge access before reducing the approval count. This PR used an owner-connected
    agent and does not demonstrate separation.
 2. Require a durable human-authored decision before merging. Record the exact
    reviewed head SHA, link to the attributed AI review, disposition of each
@@ -91,15 +90,18 @@ runs or exposure through other branches, tags, forks, public PRs or releases.
 
 Before changes, after deployment and periodically, read the current default
 branch, ruleset and effective rules with authorized credentials. From the
-repository root, use Bash with GitHub CLI and jq.
+repository root, use Bash with GitHub CLI and jq. Compare against the dated
+snapshot before the transition. After authorized deployment, set `expected` to
+`.github/rulesets/scientific-integrity-main.json` instead.
 
 ```bash
+expected=.github/rulesets/30901037-2026-12-30.json
 repo=najasplus/chromatinopathies
 branch=$(gh api "repos/$repo" --jq '.default_branch') &&
 gh api "repos/$repo/rules/branches/$branch"
 gh api "repos/$repo/rulesets/30901037" |
   jq -S 'del(.id,.node_id,.source,.source_type,.created_at,.updated_at,.current_user_can_bypass,._links)' |
-  diff -u <(jq -S . .github/rulesets/scientific-integrity-main.json) -
+  diff -u <(jq -S . "$expected") -
 ```
 
 Investigate any errors, differences or additional overlapping protections.
