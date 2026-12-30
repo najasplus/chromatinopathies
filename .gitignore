@@ -22,3 +22,5 @@ downloads/
 audit.json
 audit.md
 independent-review.json
+# 003C writes a sibling cache if replayed inside the checkout.
+/experiments/cache/
