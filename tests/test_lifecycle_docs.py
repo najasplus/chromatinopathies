@@ -9,8 +9,15 @@ SKILLS = ROOT / ".agents/skills"
 REFERENCES = {
     "scientific-investigation": ("protocol-template", "amendment-template",
                                  "execution-record-template"),
-    "scientific-review": ("protocol-review", "results-review", "review-template"),
+    "scientific-review": ("protocol-review", "results-review", "review-template",
+                          "maintainer-decision"),
 }
+
+
+def template_fields(name):
+    body = (SKILLS / "scientific-review/references" / name).read_text()
+    block = body.split("```yaml\n")[1].split("```")[0]
+    return dict(line.split(": ", 1) for line in block.splitlines())
 
 
 class LifecycleDocuments(unittest.TestCase):
@@ -27,15 +34,34 @@ class LifecycleDocuments(unittest.TestCase):
                 self.assertTrue((entry.parent / path).read_text().strip())
 
     def test_review_prompt(self):
-        template = SKILLS / "scientific-review/references/review-template.md"
-        example = template.read_text().split("```yaml\n")[1].split("```")[0]
-        fields = dict(line.split(": ", 1) for line in example.splitlines())
+        fields = template_fields("review-template.md")
         self.assertEqual(fields["verdict"], "APPROVE | REQUEST_CHANGES | BLOCKED")
         self.assertEqual(fields["review_type"], "protocol | amendment | results")
         self.assertEqual(fields["reviewer_type"], "human | agent")
         for key in ("reviewed_revision", "reviewer_identity", "model",
-                    "prior_exposure", "scope"):
+                    "prior_exposure", "scope", "base_revision", "posting_account",
+                    "provenance", "separation"):
             self.assertTrue(fields[key])
+
+    def test_separate_maintainer_comment(self):
+        decision = template_fields("maintainer-decision.md")
+        review = template_fields("review-template.md")
+        self.assertEqual(decision["decision"], "MERGE | HOLD")
+        self.assertNotIn("decision", review)
+        self.assertNotIn("verdict", decision)
+        for key in ("reviewed_revision", "scope", "date_utc"):
+            self.assertTrue(review[key] and decision[key])
+        for key in ("maintainer", "pr", "review", "reviewer_separation",
+                    "blocker_dispositions", "remaining_limits", "reason"):
+            self.assertRegex(decision[key], r"^<.+>$")
+
+    def test_single_maintainer_handoff(self):
+        for name in REFERENCES:
+            self.assertIn("CONTRIBUTING.md#single-maintainer-review",
+                          (SKILLS / name / "SKILL.md").read_text())
+        record = SKILLS / "scientific-investigation/references/execution-record-template.md"
+        self.assertIn("separate human execution authorization", record.read_text())
+        self.assertIn("reviewer-separation attestation", record.read_text())
 
     def test_local_destinations(self):
         docs = [ROOT / path for path in (

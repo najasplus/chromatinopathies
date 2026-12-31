@@ -15,3 +15,5 @@ Question or Issue, investigation path, upstream base SHA, stage, claim IDs, prio
 ## Verification and review requested
 
 Give replay commands, costs, failures, omissions, privacy and rights checks, credit, AI roles and human checks. Identify the strongest objection and request specific independent review on the current head. Append responses by finding ID and revision. Keep sensitive records private.
+
+For single-maintainer review, request an attributed AI assessment in a fresh context. Link the review and separate human decision comments when available. Follow the [procedure](https://github.com/najasplus/chromatinopathies/blob/main/CONTRIBUTING.md#single-maintainer-review). Leave the human attestation to the maintainer. Record formal execution authorization separately after integration.

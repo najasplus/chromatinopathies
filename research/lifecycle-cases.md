@@ -33,3 +33,17 @@ The external AI methodological review (METHOD_REVIEW.md, scope f140c54) motivate
 ## Negative rehearsal
 
 Try advancing a protocol directly to acceptance, starting from an unreviewed merge, using a review from a previous head, editing frozen config in a results PR or replacing a failed audit with an author declaration. In order, require separate results review, hold execution, renew review, restore the baseline and propose an amendment, or retain the stop. These are manual rejection cases. The documentation tests cannot prevent any of these actions.
+
+## Single-maintainer rehearsal
+
+Synthetic cases for the [review procedure](../CONTRIBUTING.md#single-maintainer-review). Assume all unrelated prerequisites hold. These examples confer no decisions.
+
+| Evidence | Expected action |
+|---|---|
+| A separate AI reviewer issues a scoped APPROVE on head A. The author account relays it. No human comment exists. | Hold for human attestation and decision. |
+| The maintainer personally documents how they started a fresh reviewer session, checked its unaltered report and resolved all blockers, then records MERGE on A. | Human integration may proceed on A under applicable branch rules. Verify the integrated design and obtain separate execution authority before a formal run. |
+| Same chat switches roles or an agent fills in the human comment. | Hold. Obtain genuine separation and a personal decision. |
+| Reviewer requests changes and the maintainer resolves the GitHub thread. | Hold for reviewer disposition and an approving reassessment. |
+| A typo fix moves A to B after both comments. | Renew both decisions on B. |
+| An older comment includes APPROVE but calls the recommendation advisory only. | Preserve it. Obtain reviewer clarification of scope or a fresh assessment before relying on it. |
+| Review and integration pass but a study requires independent human unit adjudication. | Keep that endpoint blocked until its own evidence passes. |

@@ -19,6 +19,10 @@ on investigators, separate reviewers and human maintainers. Study scripts
 and documentation tests cover limited local properties. GitHub does not
 currently enforce the scientific transitions or prevent local execution.
 
+## Single-maintainer decisions
+
+The [single-maintainer procedure](../../CONTRIBUTING.md#single-maintainer-review) allows a human decision comment and an attributed AI report under one login. These are procedural evidence. A native approval count cannot establish either authorship or session separation. The stronger credential isolation below remains a future proposal. No live rule changes follow from this documentation.
+
 ## Minimum future enforcement proposal
 
 1. Require a trusted GitHub Actions workflow or App check on every candidate,
