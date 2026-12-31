@@ -12,4 +12,4 @@ Create amendments/A001.md with a new sequential ID per proposal. Keep old versio
 
 Explain why any unaffected claims remain insulated. Preserve prior outputs and blockers. Identify new evidence needed to clear each stop. Outcome-informed choices remain exploratory.
 
-**Decision record** — append in the PR and reference in subsequent run records. Include reviewer decision URL, date, exact approved head SHA, human disposition, merge SHA and remaining restrictions. Leave pending until actual events exist. Never edit the merged amendment to insert its own SHA.
+**Decision record** — append in the PR and reference in subsequent run records. Include reviewer decision URL, date, exact approved head SHA, human decision permalink including any required separation attestation, merge SHA and remaining restrictions. Leave pending until actual events exist. Never edit the merged amendment to insert its own SHA.

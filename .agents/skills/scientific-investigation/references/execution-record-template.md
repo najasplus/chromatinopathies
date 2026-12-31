@@ -3,7 +3,8 @@
 Start runs/R001.md before execution. Use a new ID per attempt. Link shared provenance instead of copying it. For standalone exploration mark design references inapplicable and include the search log.
 
 - Operator, AI and human roles, authorization scope, UTC start and end, first target access, prior exposure and timing evidence or gaps
-- Protocol and ordered amendment IDs, each with PR, verdict link, reviewed SHA, human decision reference, integrated SHA and merge UTC. Record ancestry and content checks against run base SHA.
+- Protocol and ordered amendment IDs, each with PR, verdict link, reviewed SHA, human decision permalink and any reviewer-separation attestation, integrated SHA and merge UTC. Record ancestry and content checks against run base SHA.
+- For formal runs, separate human execution authorization reference, UTC, integrated revision and permitted stages. Stop on mismatch.
 - Exact code commit, clean tree or archived diff, manifest and config hashes, source versions, verification and rights, cache state, terms and safe reacquisition instructions
 - Environment lock, platform, commands from clean checkout, seeds, expected tolerances, tests, exit codes, CPU time, memory, disk, elapsed time and cumulative transfer ledger including failures
 

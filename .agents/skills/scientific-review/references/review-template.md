@@ -6,13 +6,19 @@ Post a new attributed review for each round. Replace alternatives with one value
 verdict: APPROVE | REQUEST_CHANGES | BLOCKED
 review_type: protocol | amendment | results
 reviewed_revision: <full PR head SHA>
-reviewer_identity: <verifiable account or service and provenance link, or unverified>
+base_revision: <full base SHA>
+reviewer_identity: <reviewer role or handle and provenance link if available>
+posting_account: <GitHub login and whether relayed>
+provenance: <independently verified, pending maintainer attestation, or unverified>
+separation: <fresh context, materials supplied, investigation roles and conflicts>
 reviewer_type: human | agent
 model: <provider and version if known, unknown or inapplicable>
 prior_exposure: <involvement, conflicts, shared context and outcomes seen>
 scope: <paths, claim IDs, applicable revisions and exclusions>
 date_utc: <timestamp>
 ```
+
+For [single-maintainer review](../../../../CONTRIBUTING.md#single-maintainer-review), distinguish your methodological verdict from its eligibility pending human attestation. State any advisory-only restriction explicitly. Leave the [separate decision](maintainer-decision.md) to the human.
 
 State the strongest supported claim, rival explanation, primary evidence inspected, independent calculation and limits. Include prior review links and what changed.
 
